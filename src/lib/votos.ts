@@ -7,7 +7,8 @@ import { idDispositivo, lerProgresso } from "./progresso";
 // "modo local": os placares mostram só as escolhas deste aparelho.
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+// Chave publicável (sb_publishable_...). Aceita o nome antigo por compatibilidade.
+const anonKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 
 let cliente: SupabaseClient | null = null;
 function sb(): SupabaseClient | null {

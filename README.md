@@ -41,8 +41,8 @@ mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).
 Copie `.env.example` para `.env.local` e preencha.
 
 1. **Supabase** — crie um projeto, rode `supabase/migrations/0001_votacao.sql` no SQL Editor e
-   copie `Project URL` e a chave `anon`/publishable para `NEXT_PUBLIC_SUPABASE_URL` e
-   `NEXT_PUBLIC_SUPABASE_ANON_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
+   copie a `Project URL` e a chave publicável (sb_publishable_...) para `NEXT_PUBLIC_SUPABASE_URL` e
+   `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
    `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.
 2. **Spotify** — em developer.spotify.com crie um app (Web API), cadastre os Redirect URIs
    `http://127.0.0.1:3000/spotify/callback` e `https://SEU-DOMINIO/spotify/callback`, e coloque o
