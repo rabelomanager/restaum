@@ -70,7 +70,7 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
   }
 
   return (
-    <div className="grid gap-4 lg:grid-cols-[1.25fr_1fr]">
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
       {tutorialPara && <Tutorial aoFechar={() => router.push(tutorialPara)} />}
       {/* Cartão principal: começar / continuar */}
       <section className="cartao p-5 sm:p-7" aria-live="polite">
@@ -122,7 +122,7 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
                 </div>
               </div>
             ) : (
-              <div className="mt-6 grid gap-2 sm:grid-cols-2">
+              <div className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
                 <Link
                   href={completo ? `/${modulo}/jogar?ano=${anos[0]}` : `/${modulo}/jogar?ano=${anoContinuar}`}
                   className="group flex items-start gap-3 rounded-2xl bg-roxo p-4 text-white transition hover:bg-roxo-claro"

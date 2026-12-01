@@ -77,8 +77,8 @@ export function PlayerBar() {
             target="_blank"
             rel="noopener noreferrer"
             className="botao-icone hidden sm:inline-flex"
-            aria-label="Ouvir completa no Deezer"
-            title="Ouvir completa no Deezer"
+            aria-label="Ouvir a música completa"
+            title="Ouvir a música completa"
           >
             <Icone nome="open_in_new" tamanho={20} />
           </a>

@@ -199,7 +199,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
         {mm && mm.rodadas.some((r) => r.some((c) => c.b && c.vencedor)) && (
           <section className="mt-10">
             <h2 className="text-xl font-bold">Seu chaveamento</h2>
-            <div className="mt-3 grid gap-3 md:grid-cols-2">
+            <div className="mt-3 grid grid-cols-1 gap-3 md:grid-cols-2">
               {mm.rodadas.map((r, i) => {
                 const feitos = r.filter((c) => c.b && c.vencedor);
                 if (!feitos.length) return null;

@@ -6,7 +6,7 @@ import type { Musica } from "./tipos";
 
 export type Faixa = { capa: string | null; previa: string | null; link: string | null };
 
-// ── Capa + prévia (via /api/faixa → Deezer) ───────────────────────
+// ── Capa + prévia (via /api/faixa → Deezer, Apple de reserva) ───────────────────────
 // O link da prévia do Deezer é assinado e expira em cerca de 1 h, por isso o cache dura 20 min.
 const cache = new Map<string, { quando: number; p: Promise<Faixa> }>();
 const VAZIA: Faixa = { capa: null, previa: null, link: null };
@@ -55,7 +55,7 @@ function corDaCapa(url: string): Promise<CorPlayer | null> {
       img.crossOrigin = "anonymous";
       img.onload = () => ok(img);
       img.onerror = erro;
-      img.src = url.replace(/\/\d+x\d+-/, "/120x120-"); // imagem pequena basta
+      img.src = capaNoTamanho(url, 120); // imagem pequena basta
     })
       .then(sourceColorFromImage)
       .then((argb) => {
@@ -285,7 +285,8 @@ export function preCarregar(m: Pick<Musica, "id">) {
   });
 }
 
-/** Versão menor da capa do Deezer (o endereço aceita o tamanho no caminho). */
+/** Capa no tamanho pedido (Deezer e Apple aceitam o tamanho no caminho). */
 export function capaNoTamanho(url: string, px: number): string {
-  return url.replace(/\/\d+x\d+-/, `/${px}x${px}-`);
+  // Deezer: .../250x250-000000-80-0-0.jpg · Apple: .../600x600bb.jpg
+  return url.replace(/\/\d+x\d+-/, `/${px}x${px}-`).replace(/\/\d+x\d+bb\./, `/${px}x${px}bb.`);
 }

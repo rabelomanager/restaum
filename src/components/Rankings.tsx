@@ -77,7 +77,7 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
       />
 
       <div className="mx-auto w-full max-w-5xl px-4">
-        <div className="mt-8 grid gap-4 lg:grid-cols-[1.4fr_1fr]">
+        <div className="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
           <section className="cartao p-4 sm:p-5" aria-labelledby="titulo-mais-salvas">
             <h2 id="titulo-mais-salvas" className="flex items-center gap-2 text-lg font-semibold">
               <Icone nome="leaderboard" tamanho={20} className="text-texto-2" /> Mais salvas de todos os tempos
@@ -152,7 +152,7 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
           ) : artistas.length === 0 ? (
             <p className="mt-4 text-sm text-texto-2">Ninguém votou ainda.</p>
           ) : (
-            <ol className="mt-3 grid gap-1 sm:grid-cols-2 sm:gap-x-4">
+            <ol className="mt-3 grid grid-cols-1 gap-1 sm:grid-cols-2 sm:gap-x-4">
               {artistas.map((a, i) => (
                 <li key={a.nome} className="flex items-center gap-3 rounded-xl px-1.5 py-1.5 hover:bg-sup-2">
                   <span className="w-6 text-right text-sm font-bold tabular-nums text-texto-3">{i + 1}</span>

@@ -144,7 +144,9 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   }
 
   async function salvar(m: Musica) {
-    pausarPrevia();
+    // no resultado, a música salva toca (no modo rápido vai direto para o próximo ano, em silêncio)
+    if (rapido) pausarPrevia();
+    else carregarFaixa(m).then((f) => tocarPrevia(m, f));
     setRevelando(false);
     setRevelados(musicas.length);
     const p = salvarEscolha(modulo, ano, m.id, proximo);
@@ -389,12 +391,17 @@ function Resultado({
   if (!m) return null;
 
   return (
-    <section className="mx-auto grid w-full max-w-5xl gap-6 px-4 pt-8 md:grid-cols-[280px_1fr]">
-      <div className="cartao self-start p-4">
+    <section className="mx-auto grid w-full min-w-0 max-w-5xl grid-cols-1 gap-4 px-4 pt-5 sm:gap-6 sm:pt-8 md:grid-cols-[280px_minmax(0,1fr)]">
+      <div className="cartao min-w-0 self-start p-4">
         <p className="mb-3 text-sm text-texto-3">Você salvou de {ano}</p>
-        <Capa musica={m} />
-        <p className="mt-3 text-xl font-bold leading-tight">{m.titulo}</p>
-        <p className="text-texto-2">{m.artista}</p>
+        {/* no celular a capa fica pequena ao lado do nome; a partir do tablet, grande em cima */}
+        <div className="flex items-center gap-4 md:block">
+          <Capa musica={m} className="w-28! md:w-full!" />
+          <div className="min-w-0">
+            <p className="text-lg font-bold leading-tight md:mt-3 md:text-xl">{m.titulo}</p>
+            <p className="text-texto-2">{m.artista}</p>
+          </div>
+        </div>
         <div className="mt-4 flex flex-col gap-2">
           <button type="button" onClick={aoAvancar} className="botao botao-cheio w-full">
             {ultimo ? "Ir ao mata-mata" : "Próximo ano"} <Icone nome="arrow_forward" tamanho={20} />

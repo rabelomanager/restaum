@@ -4,7 +4,7 @@ import type { Musica } from "@/lib/tipos";
 import { alternarPrevia, capaNoTamanho, useFaixa, usePlayer } from "@/lib/faixa";
 import { Icone } from "./Icone";
 
-/** Capa do álbum (via Deezer) com botão de prévia que alimenta o player fixo. */
+/** Capa do álbum (Deezer ou Apple) com botão de prévia que alimenta o player fixo. */
 export function Capa({
   musica,
   tamanho = "md",

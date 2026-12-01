@@ -41,7 +41,7 @@ export function RankingResumo({ modulo, musicas }: { modulo: string; musicas: Mu
       </div>
 
       {!top ? (
-        <div className="mt-3 grid gap-2 sm:grid-cols-5">
+        <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-5">
           {Array.from({ length: 5 }).map((_, i) => (
             <div key={i} className="h-20 animate-pulse rounded-2xl bg-sup-1" />
           ))}
@@ -49,7 +49,7 @@ export function RankingResumo({ modulo, musicas }: { modulo: string; musicas: Mu
       ) : top.length === 0 ? (
         <p className="cartao mt-3 p-5 text-sm text-texto-2">Ninguém votou ainda. Jogue e coloque a primeira música no ranking.</p>
       ) : (
-        <ol className="mt-3 grid gap-2 sm:grid-cols-5">
+        <ol className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-5">
           {top.map(({ m, votos }, i) => (
             <li key={m.id} className="cartao flex items-center gap-3 p-2.5 sm:flex-col sm:items-start">
               <div className="flex items-center gap-3 sm:w-full">
