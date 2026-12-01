@@ -2,6 +2,104 @@
   "genero": "eletronica-br",
   "origem": "brasil",
   "anos": {
+    "2016": {
+      "songs": [
+        {
+          "title": "Hear Me Now",
+          "artist": "Alok, Bruno Martini & Zeeba",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Byob",
+          "artist": "Alok & Sevenn",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Wild Kidz",
+          "artist": "Vintage Culture & Ricci",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "I Need the Bass",
+          "artist": "Alok & Sevenn",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Me & You",
+          "artist": "Alok & Iro",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Hollywood",
+          "artist": "Vintage Culture",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Bolum Back",
+          "artist": "Alok & Liu",
+          "released": "2016",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Never Let Me Go",
+          "artist": "Alok, Bruno Martini & Zeeba",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Big Jet Plane",
+          "artist": "Alok & Mathieu Koss",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Fuego",
+          "artist": "Alok & Bhaskar",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Sirene",
+          "artist": "Alok & Cat Dealers",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "VillaMix (Suave)",
+          "artist": "Alok, Matheus & Kauan",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Love Is a Temple",
+          "artist": "Alok & Iro",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Why Don't U Love",
+          "artist": "Vintage Culture, Selva & Lazy Bear",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Later",
+          "artist": "Vintage Culture & Ricci",
+          "released": "2017",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
     "2018": {
       "songs": [
         {
@@ -45,6 +143,24 @@
           "artist": "Alok & Conor Maynard",
           "released": "2018",
           "fonte": "Pro-Música Platina"
+        },
+        {
+          "title": "Bella Ciao",
+          "artist": "Alok, Bhaskar & Jetlag Music",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Cante por Nós",
+          "artist": "Vintage Culture & KVSH",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Epitáfio",
+          "artist": "Alok & Titãs",
+          "released": "2018",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -79,6 +195,36 @@
           "artist": "Alok & Timmy Trumpet",
           "released": "2019",
           "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "E Depois (Que Sorte a Minha)",
+          "artist": "Alok, Seu Jorge & Bid",
+          "released": "2019",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "On & On",
+          "artist": "Alok & Dynoro",
+          "released": "2019",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Do It Again",
+          "artist": "Alok & Steve Aoki",
+          "released": "2019",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Party Never Ends",
+          "artist": "Alok & Quintino",
+          "released": "2019",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tell Me Why",
+          "artist": "Alok & Harrison",
+          "released": "2019",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -131,6 +277,18 @@
           "artist": "Alok, KSHMR & MKLA",
           "released": "2020",
           "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Liberdade (Quando o Grave Bate Forte)",
+          "artist": "Alok, MC Don Juan & DJ GBR",
+          "released": "2020",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Free My Mind",
+          "artist": "Alok, Rooftime & Dubdogz",
+          "released": "2020",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -194,6 +352,166 @@
           "title": "Terrified",
           "artist": "Vintage Culture, KVSH, Bruno Be & The Beach",
           "released": "2021",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Headlights",
+          "artist": "Alok, Alan Walker & Kiddo",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "All by Myself",
+          "artist": "Alok, Sigala & Ellie Goulding",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Un Ratito",
+          "artist": "Alok, Luis Fonsi, Lunay, Lenny Tavárez & Juliette",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Run into Trouble",
+          "artist": "Alok & Bastille",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Under Pressure",
+          "artist": "Vintage Culture & Meduza",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Meu Amor",
+          "artist": "Alok & Ixã",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Amanhã",
+          "artist": "Vintage Culture",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Car Keys (Ayla)",
+          "artist": "Alok & Ava Max",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jungle",
+          "artist": "Alok, The Chainsmokers & Mae Stephens",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Work with My Love",
+          "artist": "Alok & James Arthur",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Boa Sorte",
+          "artist": "Alok, Cat Dealers & Vanessa da Mata",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Novela",
+          "artist": "Alok, Vinne & MC Lan",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Mami Mami",
+          "artist": "Alok",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Deep in Your Love",
+          "artist": "Alok & Bebe Rexha",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Looking for Love",
+          "artist": "Alok & Anitta",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Summer's Back",
+          "artist": "Alok & Jess Glynne",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Driven by Love",
+          "artist": "Alok & Ayrton Senna",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Never Letting Go",
+          "artist": "Alok, Gryffin & Julia Church",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Under the Sun",
+          "artist": "Alok, Ella Henderson & Switch Disco",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Last Night I Dreamt I Fell in Love",
+          "artist": "Alok & Kylie Minogue",
+          "released": "2025",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Euphoria",
+          "artist": "Alok, Armin van Buuren, Norma Jean Martine & Lawrent",
+          "released": "2025",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "To the Moon",
+          "artist": "Alok & Illenium",
+          "released": "2025",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Take Me (To the Sunrise)",
+          "artist": "Vintage Culture & Shouse",
+          "released": "2025",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Club Bizarre",
+          "artist": "Alok, Faithless, Sam Harper & Alex Christensen",
+          "released": "2025",
           "fonte": "Wikipedia"
         }
       ]

@@ -3075,6 +3075,134 @@
           "artist": "Greta Van Fleet",
           "released": "2018-07",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Zero",
+          "artist": "Imagine Dragons",
+          "released": "2018-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tongue Tied",
+          "artist": "Grouplove",
+          "released": "2018-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Hey Look Ma, I Made It",
+          "artist": "Panic! at the Disco",
+          "released": "2019-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Borderline",
+          "artist": "Tame Impala",
+          "released": "2019-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ready to Let Go",
+          "artist": "Cage the Elephant",
+          "released": "2019-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lo/Hi",
+          "artist": "The Black Keys",
+          "released": "2019-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "People",
+          "artist": "The 1975",
+          "released": "2019-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Father of All...",
+          "artist": "Green Day",
+          "released": "2019-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chlorine",
+          "artist": "Twenty One Pilots",
+          "released": "2019-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dear Future Self (Hands Up)",
+          "artist": "Fall Out Boy feat. Wyclef Jean",
+          "released": "2019-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Social Cues",
+          "artist": "Cage the Elephant",
+          "released": "2019-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Lost in Yesterday",
+          "artist": "Tame Impala",
+          "released": "2020-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Level of Concern",
+          "artist": "Twenty One Pilots",
+          "released": "2020-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shame Shame",
+          "artist": "Foo Fighters",
+          "released": "2020-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "If You're Too Shy (Let Me Know)",
+          "artist": "The 1975",
+          "released": "2020-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bad Decisions",
+          "artist": "The Strokes",
+          "released": "2020-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Adults Are Talking",
+          "artist": "The Strokes",
+          "released": "2020-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bloody Valentine",
+          "artist": "Machine Gun Kelly",
+          "released": "2020-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Ex's Best Friend",
+          "artist": "Machine Gun Kelly feat. Blackbear",
+          "released": "2020-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Is It True",
+          "artist": "Tame Impala",
+          "released": "2020-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -3127,6 +3255,12 @@
           "artist": "Wet Leg",
           "released": "2021-06",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Waiting on a War",
+          "artist": "Foo Fighters",
+          "released": "2021-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -3167,6 +3301,192 @@
           "artist": "Arctic Monkeys",
           "released": "2022-09",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Brightside",
+          "artist": "The Lumineers",
+          "released": "2022-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "C'est comme ça",
+          "artist": "Paramore",
+          "released": "2022-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "This Is Why",
+          "artist": "Paramore",
+          "released": "2022-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Rescued",
+          "artist": "Foo Fighters",
+          "released": "2023-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Gossip",
+          "artist": "Måneskin feat. Tom Morello",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Angry",
+          "artist": "The Rolling Stones",
+          "released": "2023-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Now and Then",
+          "artist": "The Beatles",
+          "released": "2023-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One More Time",
+          "artist": "Blink-182",
+          "released": "2023-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bad Idea Right?",
+          "artist": "Olivia Rodrigo",
+          "released": "2023-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Honey (Are U Coming?)",
+          "artist": "Måneskin",
+          "released": "2023-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Children of the Sky",
+          "artist": "Imagine Dragons",
+          "released": "2023-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nothing Matters",
+          "artist": "The Last Dinner Party",
+          "released": "2023-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Under You",
+          "artist": "Foo Fighters",
+          "released": "2023-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Back to Friends",
+          "artist": "sombr",
+          "released": "2024-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Overcompensate",
+          "artist": "Twenty One Pilots",
+          "released": "2024-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Next Semester",
+          "artist": "Twenty One Pilots",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The American Dream Is Killing Me",
+          "artist": "Green Day",
+          "released": "2024-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Starburster",
+          "artist": "Fontaines D.C.",
+          "released": "2024-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Favourite",
+          "artist": "Fontaines D.C.",
+          "released": "2024-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Beautiful People (Stay High)",
+          "artist": "The Black Keys",
+          "released": "2024-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Neon Pill",
+          "artist": "Cage the Elephant",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Murder on the Dancefloor",
+          "artist": "Royel Otis",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Undressed",
+          "artist": "sombr",
+          "released": "2025-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "12 to 12",
+          "artist": "sombr",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Contract",
+          "artist": "Twenty One Pilots",
+          "released": "2025-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One Thing",
+          "artist": "Lola Young",
+          "released": "2025-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Never Enough",
+          "artist": "Turnstile",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bloom Baby Bloom",
+          "artist": "Wolf Alice",
+          "released": "2025-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Relationships",
+          "artist": "Haim",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

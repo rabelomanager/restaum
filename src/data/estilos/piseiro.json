@@ -2,6 +2,40 @@
   "genero": "piseiro",
   "origem": "brasil",
   "anos": {
+    "2019": {
+      "songs": [
+        {
+          "title": "Tá Rocheda",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2019-09",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Já Que Me Ensinou a Beber",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2019-07",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Bebê Vem Me Procurar",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2019-07",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Cabeça Voando",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2019-09",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Quem Me Dera",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2019-09",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
     "2020": {
       "songs": [
         {
@@ -185,6 +219,12 @@
           "artist": "Henry Freitas",
           "released": "2022-06",
           "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Vaqueira",
+          "artist": "Eric Land & Iguinho e Lulinha",
+          "released": "2022-12",
+          "fonte": "Deezer (data de lançamento)"
         }
       ]
     },
@@ -225,6 +265,30 @@
           "artist": "Os Barões da Pisadinha",
           "released": "2023-07",
           "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Piloto",
+          "artist": "João Gomes",
+          "released": "2023-11",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Tem Café",
+          "artist": "Henry Freitas",
+          "released": "2023-11",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Mordidinha Safada",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2023-05",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Saudade Tem Gosto",
+          "artist": "Vitor Fernandes",
+          "released": "2023-02",
+          "fonte": "Deezer (data de lançamento)"
         }
       ]
     },

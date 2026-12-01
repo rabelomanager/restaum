@@ -2,6 +2,40 @@
   "genero": "rap-br",
   "origem": "brasil",
   "anos": {
+    "1990": {
+      "songs": [
+        {
+          "title": "Pânico na Zona Sul",
+          "artist": "Racionais MC's",
+          "released": "1990",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Racistas Otários",
+          "artist": "Racionais MC's",
+          "released": "1990",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Mulheres Vulgares",
+          "artist": "Racionais MC's",
+          "released": "1990",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Beco Sem Saída",
+          "artist": "Racionais MC's",
+          "released": "1990",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Tempos Difíceis",
+          "artist": "Racionais MC's",
+          "released": "1990",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
     "1993": {
       "songs": [
         {
@@ -38,6 +72,64 @@
           "title": "Lavagem Cerebral",
           "artist": "Gabriel o Pensador",
           "released": "1993",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mano na Porta do Bar",
+          "artist": "Racionais MC's",
+          "released": "1993",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Júri Racional",
+          "artist": "Racionais MC's",
+          "released": "1993",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Parte II",
+          "artist": "Racionais MC's",
+          "released": "1993",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "175 Nada Especial",
+          "artist": "Gabriel o Pensador",
+          "released": "1993",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Legalize Já",
+          "artist": "Planet Hemp",
+          "released": "1995",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Estudo Errado",
+          "artist": "Gabriel o Pensador",
+          "released": "1995",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Rabo de Saia",
+          "artist": "Gabriel o Pensador",
+          "released": "1995",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Phunky Buddha",
+          "artist": "Planet Hemp",
+          "released": "1995",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dig Dig Dig (Hempa)",
+          "artist": "Planet Hemp",
+          "released": "1995",
           "fonte": "conhecimento"
         }
       ]
@@ -97,6 +189,86 @@
           "artist": "Racionais MC's",
           "released": "1997",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Queimando Tudo",
+          "artist": "Planet Hemp",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Cachorrada",
+          "artist": "Gabriel o Pensador",
+          "released": "1999",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Soldado do Morro",
+          "artist": "MV Bill",
+          "released": "1999",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Astronauta",
+          "artist": "Gabriel o Pensador",
+          "released": "1999",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Brazuca",
+          "artist": "Gabriel o Pensador",
+          "released": "1999",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Traficando Informação",
+          "artist": "MV Bill",
+          "released": "1999",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Um Bom Lugar",
+          "artist": "Sabotage",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Respeito É pra Quem Tem",
+          "artist": "Sabotage",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Rap É Compromisso",
+          "artist": "Sabotage",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Ex-Quadrilha da Fumaça",
+          "artist": "Planet Hemp",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Na Zona Sul",
+          "artist": "Sabotage",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Vai Vendo",
+          "artist": "Marcelo D2",
+          "released": "2000",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -155,6 +327,46 @@
           "artist": "Racionais MC's",
           "released": "2002",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Crime Vai e Vem",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "A Maldição do Samba",
+          "artist": "Marcelo D2",
+          "released": "2004",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Loadeando",
+          "artist": "Marcelo D2",
+          "released": "2004",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Como Eu Te Quero",
+          "artist": "Black Alien",
+          "released": "2004",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mister Niterói",
+          "artist": "Black Alien",
+          "released": "2004",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Coração do Meu Mundo",
+          "artist": "Black Alien",
+          "released": "2004",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -189,6 +401,184 @@
           "artist": "Criolo",
           "released": "2011",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Então Toma!",
+          "artist": "Emicida",
+          "released": "2011",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Nova Ordem",
+          "artist": "Emicida, Projota & Rashid",
+          "released": "2011",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Sucrilhos",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Lion Man",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Grajauex",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Mil Faces de um Homem Leal (Marighella)",
+          "artist": "Racionais MC's",
+          "released": "2012",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Zica, Vai Lá",
+          "artist": "Emicida",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Dedo na Ferida",
+          "artist": "Emicida",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Rinha (Já Ouviu Falar?)",
+          "artist": "Emicida",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Surfista Solitário",
+          "artist": "Gabriel o Pensador & Jorge Ben Jor",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Para Quem a Carapuça Caiba",
+          "artist": "Black Alien",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Hoje Cedo",
+          "artist": "Emicida & Pitty",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Crisântemo",
+          "artist": "Emicida",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Demorô",
+          "artist": "Criolo & Emicida",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Duas de Cinco",
+          "artist": "Criolo",
+          "released": "2013",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Zoião",
+          "artist": "Emicida",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Gueto",
+          "artist": "Emicida & MC Guimê",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Levanta e Anda",
+          "artist": "Emicida & Rael",
+          "released": "2014",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Convoque Seu Buda",
+          "artist": "Criolo",
+          "released": "2014",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Compro",
+          "artist": "Racionais MC's",
+          "released": "2014",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cama de Casal",
+          "artist": "Hungria Hip Hop",
+          "released": "2014",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Cartão de Visita",
+          "artist": "Criolo & Tulipa Ruiz",
+          "released": "2014",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Mandume",
+          "artist": "Emicida, Drik Barbosa, Amiri, Rico Dalasam, Muzzike & Raphão Alaafin",
+          "released": "2016",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Sulicídio",
+          "artist": "Baco Exu do Blues & Diomedes Chinaski",
+          "released": "2016",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Lembranças",
+          "artist": "Hungria Hip Hop",
+          "released": "2016",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Dubai",
+          "artist": "Hungria Hip Hop",
+          "released": "2016",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Baiana",
+          "artist": "Emicida & Caetano Veloso",
+          "released": "2016",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -223,6 +613,24 @@
           "artist": "Choice, Juyè & Jean Tassy",
           "released": "2017-05",
           "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Coração de Aço",
+          "artist": "Hungria Hip Hop",
+          "released": "2017",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Pantera Negra",
+          "artist": "Emicida",
+          "released": "2017",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Eu Vou Te Buscar (Cha La La La La)",
+          "artist": "Hungria Hip Hop & Gusttavo Lima",
+          "released": "2017",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -263,6 +671,12 @@
           "artist": "Hodari, Ducon, Chris MC, Kayuá, Don L, Luccas Carlos & Maria",
           "released": "2018",
           "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Chovendo Inimigo",
+          "artist": "Hungria Hip Hop",
+          "released": "2018",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -297,6 +711,24 @@
           "artist": "Emicida",
           "released": "2019",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Um Pedido",
+          "artist": "Hungria Hip Hop",
+          "released": "2019",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Eminência Parda",
+          "artist": "Emicida, Dona Onete, Jé Santiago & Papillon",
+          "released": "2019",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Pequenas Alegrias da Vida Adulta",
+          "artist": "Emicida, Marcos Valle & Thiago Ventura",
+          "released": "2019",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     }

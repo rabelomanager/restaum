@@ -149,6 +149,236 @@
           "artist": "Deep Purple",
           "released": "1972-03",
           "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Never Before",
+          "artist": "Deep Purple",
+          "released": "1972-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wheels of Confusion",
+          "artist": "Black Sabbath",
+          "released": "1972-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tomorrow's Dream",
+          "artist": "Black Sabbath",
+          "released": "1972-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Smoke on the Water",
+          "artist": "Deep Purple",
+          "released": "1973-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sabbath Bloody Sabbath",
+          "artist": "Black Sabbath",
+          "released": "1973-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Woman from Tokyo",
+          "artist": "Deep Purple",
+          "released": "1973-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Killing Yourself to Live",
+          "artist": "Black Sabbath",
+          "released": "1973-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A National Acrobat",
+          "artist": "Black Sabbath",
+          "released": "1973-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stealin'",
+          "artist": "Uriah Heep",
+          "released": "1973-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Burn",
+          "artist": "Deep Purple",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stormbringer",
+          "artist": "Deep Purple",
+          "released": "1974-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mistreated",
+          "artist": "Deep Purple",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Deuce",
+          "artist": "Kiss",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Strutter",
+          "artist": "Kiss",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Working Man",
+          "artist": "Rush",
+          "released": "1974-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "It's a Long Way to the Top (If You Wanna Rock 'n' Roll)",
+          "artist": "AC/DC",
+          "released": "1975-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "T.N.T.",
+          "artist": "AC/DC",
+          "released": "1975-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "High Voltage",
+          "artist": "AC/DC",
+          "released": "1975-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Symptom of the Universe",
+          "artist": "Black Sabbath",
+          "released": "1975-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Man on the Silver Mountain",
+          "artist": "Rainbow",
+          "released": "1975-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock and Roll All Nite",
+          "artist": "Kiss",
+          "released": "1975-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hole in the Sky",
+          "artist": "Black Sabbath",
+          "released": "1975-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Dirty Deeds Done Dirt Cheap",
+          "artist": "AC/DC",
+          "released": "1976-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Detroit Rock City",
+          "artist": "Kiss",
+          "released": "1976-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Victim of Changes",
+          "artist": "Judas Priest",
+          "released": "1976-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stargazer",
+          "artist": "Rainbow",
+          "released": "1976-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Ripper",
+          "artist": "Judas Priest",
+          "released": "1976-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shout It Out Loud",
+          "artist": "Kiss",
+          "released": "1976-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tarot Woman",
+          "artist": "Rainbow",
+          "released": "1976-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Let There Be Rock",
+          "artist": "AC/DC",
+          "released": "1977-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Whole Lotta Rosie",
+          "artist": "AC/DC",
+          "released": "1977-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Gun",
+          "artist": "Kiss",
+          "released": "1977-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kill the King",
+          "artist": "Rainbow",
+          "released": "1977-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Motörhead",
+          "artist": "Motörhead",
+          "released": "1977-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Diamonds & Rust",
+          "artist": "Judas Priest",
+          "released": "1977-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -536,6 +766,46 @@
           "title": "The Last in Line",
           "artist": "Dio",
           "released": "1984-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Home Sweet Home",
+          "artist": "Mötley Crüe",
+          "released": "1985-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Smokin' in the Boys Room",
+          "artist": "Mötley Crüe",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Madhouse",
+          "artist": "Anthrax",
+          "released": "1985-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock 'n' Roll Children",
+          "artist": "Dio",
+          "released": "1985-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lay It Down",
+          "artist": "Ratt",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hell Awaits",
+          "artist": "Slayer",
+          "released": "1985-03",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
@@ -952,6 +1222,86 @@
           "title": "Sweating Bullets",
           "artist": "Megadeth",
           "released": "1993-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "I'm Broken",
+          "artist": "Pantera",
+          "released": "1994-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "5 Minutes Alone",
+          "artist": "Pantera",
+          "released": "1994-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Blind",
+          "artist": "Korn",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Davidian",
+          "artist": "Machine Head",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Tout le Monde",
+          "artist": "Megadeth",
+          "released": "1994-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mother",
+          "artist": "Danzig",
+          "released": "1994-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Refuse/Resist",
+          "artist": "Sepultura",
+          "released": "1994-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "More Human than Human",
+          "artist": "White Zombie",
+          "released": "1995-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Du riechst so gut",
+          "artist": "Rammstein",
+          "released": "1995-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sweet Dreams (Are Made of This)",
+          "artist": "Marilyn Manson",
+          "released": "1995-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Replica",
+          "artist": "Fear Factory",
+          "released": "1995-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Planet Caravan",
+          "artist": "Pantera",
+          "released": "1995-02",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
@@ -1670,6 +2020,74 @@
         }
       ]
     },
+    "2011": {
+      "songs": [
+        {
+          "title": "Mein Land",
+          "artist": "Rammstein",
+          "released": "2011-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Under and Over It",
+          "artist": "Five Finger Death Punch",
+          "released": "2011-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "In Waves",
+          "artist": "Trivium",
+          "released": "2011-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Not Ready to Die",
+          "artist": "Avenged Sevenfold",
+          "released": "2011-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Curl of the Burl",
+          "artist": "Mastodon",
+          "released": "2011-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Burn It Down",
+          "artist": "Linkin Park",
+          "released": "2012-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lost in the Echo",
+          "artist": "Linkin Park",
+          "released": "2012-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chalk Outline",
+          "artist": "Three Days Grace",
+          "released": "2012-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Bites (So Do I)",
+          "artist": "Halestorm",
+          "released": "2012-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Carry On",
+          "artist": "Avenged Sevenfold",
+          "released": "2012-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "2013": {
       "songs": [
         {
@@ -1704,6 +2122,390 @@
         }
       ]
     },
+    "2014": {
+      "songs": [
+        {
+          "title": "Wrong Side of Heaven",
+          "artist": "Five Finger Death Punch",
+          "released": "2014-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Drown",
+          "artist": "Bring Me the Horizon",
+          "released": "2014-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Devil in I",
+          "artist": "Slipknot",
+          "released": "2014-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Negative One",
+          "artist": "Slipknot",
+          "released": "2014-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Guilty All the Same",
+          "artist": "Linkin Park feat. Rakim",
+          "released": "2014-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Until It's Gone",
+          "artist": "Linkin Park",
+          "released": "2014-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Final Masquerade",
+          "artist": "Linkin Park",
+          "released": "2014-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "The Sound of Silence",
+          "artist": "Disturbed",
+          "released": "2015-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Throne",
+          "artist": "Bring Me the Horizon",
+          "released": "2015-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Happy Song",
+          "artist": "Bring Me the Horizon",
+          "released": "2015-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Light",
+          "artist": "Disturbed",
+          "released": "2015-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cirice",
+          "artist": "Ghost",
+          "released": "2015-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Follow You",
+          "artist": "Bring Me the Horizon",
+          "released": "2015-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Square Hammer",
+          "artist": "Ghost",
+          "released": "2016-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Avalanche",
+          "artist": "Bring Me the Horizon",
+          "released": "2016-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Stage",
+          "artist": "Avenged Sevenfold",
+          "released": "2016-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hardwired",
+          "artist": "Metallica",
+          "released": "2016-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Moth into Flame",
+          "artist": "Metallica",
+          "released": "2016-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Atlas, Rise!",
+          "artist": "Metallica",
+          "released": "2016-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Silvera",
+          "artist": "Gojira",
+          "released": "2016-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Rats",
+          "artist": "Ghost",
+          "released": "2018-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dance Macabre",
+          "artist": "Ghost",
+          "released": "2018-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mantra",
+          "artist": "Bring Me the Horizon",
+          "released": "2018-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Are You Ready",
+          "artist": "Disturbed",
+          "released": "2018-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All Out Life",
+          "artist": "Slipknot",
+          "released": "2018-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Reason to Fight",
+          "artist": "Disturbed",
+          "released": "2018-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Deutschland",
+          "artist": "Rammstein",
+          "released": "2019-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Radio",
+          "artist": "Rammstein",
+          "released": "2019-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ausländer",
+          "artist": "Rammstein",
+          "released": "2019-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Unsainted",
+          "artist": "Slipknot",
+          "released": "2019-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mary on a Cross",
+          "artist": "Ghost",
+          "released": "2019-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ludens",
+          "artist": "Bring Me the Horizon",
+          "released": "2019-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Parasite Eve",
+          "artist": "Bring Me the Horizon",
+          "released": "2020-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Obey",
+          "artist": "Bring Me the Horizon & Yungblud",
+          "released": "2020-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Teardrops",
+          "artist": "Bring Me the Horizon",
+          "released": "2020-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Holy Roller",
+          "artist": "Spiritbox",
+          "released": "2020-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kingslayer",
+          "artist": "Bring Me the Horizon feat. Babymetal",
+          "released": "2020-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "DiE4u",
+          "artist": "Bring Me the Horizon",
+          "released": "2021-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Born for One Thing",
+          "artist": "Gojira",
+          "released": "2021-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Amazonia",
+          "artist": "Gojira",
+          "released": "2021-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Circle with Me",
+          "artist": "Spiritbox",
+          "released": "2021-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Chapeltown Rag",
+          "artist": "Slipknot",
+          "released": "2021-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hunter's Moon",
+          "artist": "Ghost",
+          "released": "2021-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Call Me Little Sunshine",
+          "artist": "Ghost",
+          "released": "2022-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Spillways",
+          "artist": "Ghost",
+          "released": "2022-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lux Æterna",
+          "artist": "Metallica",
+          "released": "2022-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Zeit",
+          "artist": "Rammstein",
+          "released": "2022-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Strangers",
+          "artist": "Bring Me the Horizon",
+          "released": "2022-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Dying Song (Time to Sing)",
+          "artist": "Slipknot",
+          "released": "2022-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Zick Zack",
+          "artist": "Rammstein",
+          "released": "2022-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Lost",
+          "artist": "Linkin Park",
+          "released": "2023-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Summoning",
+          "artist": "Sleep Token",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Granite",
+          "artist": "Sleep Token",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Screaming Suicide",
+          "artist": "Metallica",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "72 Seasons",
+          "artist": "Metallica",
+          "released": "2023-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "If Darkness Had a Son",
+          "artist": "Metallica",
+          "released": "2023-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "AmEN!",
+          "artist": "Bring Me the Horizon feat. Lil Uzi Vert & Daryl Palumbo",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Take Me Back to Eden",
+          "artist": "Sleep Token",
+          "released": "2023-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "2024": {
       "songs": [
         {
@@ -1735,6 +2537,58 @@
           "artist": "Bring Me the Horizon",
           "released": "2024-04",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Suffocate",
+          "artist": "Knocked Loose feat. Poppy",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Two Faced",
+          "artist": "Linkin Park",
+          "released": "2024-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Emergence",
+          "artist": "Sleep Token",
+          "released": "2025-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Caramel",
+          "artist": "Sleep Token",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Damocles",
+          "artist": "Sleep Token",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Satanized",
+          "artist": "Ghost",
+          "released": "2025-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Up from the Bottom",
+          "artist": "Linkin Park",
+          "released": "2025-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lachryma",
+          "artist": "Ghost",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

@@ -621,6 +621,18 @@
           "artist": "Funkadelic",
           "released": "1979-09",
           "fonte": "Billboard R&B"
+        },
+        {
+          "title": "I Don't Know If It's Right",
+          "artist": "Evelyn \"Champagne\" King",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Boogie Wonderland",
+          "artist": "Earth, Wind & Fire with The Emotions",
+          "released": "1979-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -667,6 +679,24 @@
           "artist": "The Gap Band",
           "released": "1980-09",
           "fonte": "Billboard R&B"
+        },
+        {
+          "title": "More Bounce to the Ounce",
+          "artist": "Zapp",
+          "released": "1980-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fantastic Voyage",
+          "artist": "Lakeside",
+          "released": "1980-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Oops Up Side Your Head",
+          "artist": "The Gap Band",
+          "released": "1980-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -725,6 +755,12 @@
           "artist": "Luther Vandross",
           "released": "1981-08",
           "fonte": "Billboard R&B"
+        },
+        {
+          "title": "She's a Bad Mama Jama (She's Built, She's Stacked)",
+          "artist": "Carl Carlton",
+          "released": "1981-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -777,6 +813,542 @@
           "artist": "The Gap Band",
           "released": "1982-05",
           "fonte": "Billboard R&B"
+        },
+        {
+          "title": "Outstanding",
+          "artist": "The Gap Band",
+          "released": "1982-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Ain't Nobody",
+          "artist": "Rufus and Chaka Khan",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cold Blooded",
+          "artist": "Rick James",
+          "released": "1983-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Freak-a-Zoid",
+          "artist": "Midnight Star",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Let's Stay Together",
+          "artist": "Tina Turner",
+          "released": "1983-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Can Make You Dance",
+          "artist": "Zapp",
+          "released": "1983-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No Parking (On the Dance Floor)",
+          "artist": "Midnight Star",
+          "released": "1983-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Save the Overtime (For Me)",
+          "artist": "Gladys Knight & the Pips",
+          "released": "1983-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Ghostbusters",
+          "artist": "Ray Parker Jr.",
+          "released": "1984-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Glamorous Life",
+          "artist": "Sheila E.",
+          "released": "1984-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jungle Love",
+          "artist": "The Time",
+          "released": "1984-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Your Love Is King",
+          "artist": "Sade",
+          "released": "1984-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Operator",
+          "artist": "Midnight Star",
+          "released": "1984-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "She's Strange",
+          "artist": "Cameo",
+          "released": "1984-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Holding Back the Years",
+          "artist": "Simply Red",
+          "released": "1985-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Money's Too Tight (to Mention)",
+          "artist": "Simply Red",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Freeway of Love",
+          "artist": "Aretha Franklin",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Single Life",
+          "artist": "Cameo",
+          "released": "1985-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pop Life",
+          "artist": "Prince",
+          "released": "1985-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fresh",
+          "artist": "Kool & the Gang",
+          "released": "1985-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Living in America",
+          "artist": "James Brown",
+          "released": "1985-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Kiss",
+          "artist": "Prince",
+          "released": "1986-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lessons in Love",
+          "artist": "Level 42",
+          "released": "1986-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Candy",
+          "artist": "Cameo",
+          "released": "1986-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mountains",
+          "artist": "Prince",
+          "released": "1986-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Girls and Boys",
+          "artist": "Prince",
+          "released": "1986-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "I Could Never Take the Place of Your Man",
+          "artist": "Prince",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Back and Forth",
+          "artist": "Cameo",
+          "released": "1987-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dance Little Sister",
+          "artist": "Terence Trent D'Arby",
+          "released": "1987-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Running in the Family",
+          "artist": "Level 42",
+          "released": "1987-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Living in a Box",
+          "artist": "Living in a Box",
+          "released": "1987-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Sign Your Name",
+          "artist": "Terence Trent D'Arby",
+          "released": "1988-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Alphabet St.",
+          "artist": "Prince",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Paradise",
+          "artist": "Sade",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Is Stronger Than Pride",
+          "artist": "Sade",
+          "released": "1988-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kiss",
+          "artist": "Art of Noise feat. Tom Jones",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "If You Don't Know Me by Now",
+          "artist": "Simply Red",
+          "released": "1989-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Batdance",
+          "artist": "Prince",
+          "released": "1989-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All Around the World",
+          "artist": "Lisa Stansfield",
+          "released": "1989-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Partyman",
+          "artist": "Prince",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Get a Life",
+          "artist": "Soul II Soul",
+          "released": "1989-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "This Is the Right Time",
+          "artist": "Lisa Stansfield",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Groove Is in the Heart",
+          "artist": "Deee-Lite",
+          "released": "1990-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Thieves in the Temple",
+          "artist": "Prince",
+          "released": "1990-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Dream's a Dream",
+          "artist": "Soul II Soul",
+          "released": "1990-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Live Together",
+          "artist": "Lisa Stansfield",
+          "released": "1990-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Power of Love",
+          "artist": "Deee-Lite",
+          "released": "1990-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Gett Off",
+          "artist": "Prince and The New Power Generation",
+          "released": "1991-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "It Ain't Over 'til It's Over",
+          "artist": "Lenny Kravitz",
+          "released": "1991-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Never Stop",
+          "artist": "The Brand New Heavies feat. N'Dea Davenport",
+          "released": "1991-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Always There",
+          "artist": "Incognito feat. Jocelyn Brown",
+          "released": "1991-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Something Got Me Started",
+          "artist": "Simply Red",
+          "released": "1991-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Change",
+          "artist": "Lisa Stansfield",
+          "released": "1991-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stars",
+          "artist": "Simply Red",
+          "released": "1991-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "When You Gonna Learn",
+          "artist": "Jamiroquai",
+          "released": "1992-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "7",
+          "artist": "Prince and The New Power Generation",
+          "released": "1992-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sexy M.F.",
+          "artist": "Prince and The New Power Generation",
+          "released": "1992-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Name Is Prince",
+          "artist": "Prince and The New Power Generation",
+          "released": "1992-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Money Don't Matter 2 Night",
+          "artist": "Prince and The New Power Generation",
+          "released": "1992-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Too Young to Die",
+          "artist": "Jamiroquai",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Blow Your Mind",
+          "artist": "Jamiroquai",
+          "released": "1993-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Emergency on Planet Earth",
+          "artist": "Jamiroquai",
+          "released": "1993-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Are You Gonna Go My Way",
+          "artist": "Lenny Kravitz",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Believe",
+          "artist": "Lenny Kravitz",
+          "released": "1993-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "The Most Beautiful Girl in the World",
+          "artist": "Prince",
+          "released": "1994-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dream On Dreamer",
+          "artist": "The Brand New Heavies",
+          "released": "1994-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Midnight at the Oasis",
+          "artist": "The Brand New Heavies",
+          "released": "1994-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Space Cowboy",
+          "artist": "Jamiroquai",
+          "released": "1994-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Half the Man",
+          "artist": "Jamiroquai",
+          "released": "1994-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "I Try",
+          "artist": "Macy Gray",
+          "released": "1999-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Canned Heat",
+          "artist": "Jamiroquai",
+          "released": "1999-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Do Something",
+          "artist": "Macy Gray",
+          "released": "1999-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Supersonic",
+          "artist": "Jamiroquai",
+          "released": "1999-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "King for a Day",
+          "artist": "Jamiroquai",
+          "released": "1999-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Rehab",
+          "artist": "Amy Winehouse",
+          "released": "2006-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crazy",
+          "artist": "Gnarls Barkley",
+          "released": "2006-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Put Your Records On",
+          "artist": "Corinne Bailey Rae",
+          "released": "2006-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Give Me Something",
+          "artist": "James Morrison",
+          "released": "2006-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wonderful World",
+          "artist": "James Morrison",
+          "released": "2006-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Me & Mr Jones",
+          "artist": "Amy Winehouse",
+          "released": "2006-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -817,6 +1389,240 @@
           "artist": "Duffy",
           "released": "2007-11",
           "fonte": "UK"
+        },
+        {
+          "title": "Tell Me 'bout It",
+          "artist": "Joss Stone",
+          "released": "2007-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Mercy",
+          "artist": "Duffy",
+          "released": "2008-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Warwick Avenue",
+          "artist": "Duffy",
+          "released": "2008-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chasing Pavements",
+          "artist": "Adele",
+          "released": "2008-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Just Friends",
+          "artist": "Amy Winehouse",
+          "released": "2008-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stepping Stone",
+          "artist": "Duffy",
+          "released": "2008-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Run",
+          "artist": "Gnarls Barkley",
+          "released": "2008-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "100 Yard Dash",
+          "artist": "Raphael Saadiq",
+          "released": "2008-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Forget You",
+          "artist": "CeeLo Green",
+          "released": "2010-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Need a Dollar",
+          "artist": "Aloe Blacc",
+          "released": "2010-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tightrope",
+          "artist": "Janelle Monáe feat. Big Boi",
+          "released": "2010-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "She Said",
+          "artist": "Plan B",
+          "released": "2010-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "MoneyGrabber",
+          "artist": "Fitz and the Tantrums",
+          "released": "2010-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Prayin'",
+          "artist": "Plan B",
+          "released": "2010-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Uptown Funk",
+          "artist": "Mark Ronson feat. Bruno Mars",
+          "released": "2014-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Busy Earnin'",
+          "artist": "Jungle",
+          "released": "2014-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Time",
+          "artist": "Jungle",
+          "released": "2014-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stay with Me",
+          "artist": "Sam Smith",
+          "released": "2014-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I'm Not the Only One",
+          "artist": "Sam Smith",
+          "released": "2014-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Human",
+          "artist": "Rag'n'Bone Man",
+          "released": "2016-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cold Little Heart",
+          "artist": "Michael Kiwanuka",
+          "released": "2016-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dean Town",
+          "artist": "Vulfpeck",
+          "released": "2016-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Come Down",
+          "artist": "Anderson .Paak",
+          "released": "2016-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "River",
+          "artist": "Leon Bridges",
+          "released": "2016-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chunky",
+          "artist": "Bruno Mars",
+          "released": "2016-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Juice",
+          "artist": "Lizzo",
+          "released": "2019-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Make It Better",
+          "artist": "Anderson .Paak feat. Smokey Robinson",
+          "released": "2019-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cuz I Love You",
+          "artist": "Lizzo",
+          "released": "2019-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tints",
+          "artist": "Anderson .Paak feat. Kendrick Lamar",
+          "released": "2019-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Keep Moving",
+          "artist": "Jungle",
+          "released": "2019-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "The Door",
+          "artist": "Teddy Swims",
+          "released": "2024-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bad Dreams",
+          "artist": "Teddy Swims",
+          "released": "2024-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Floating Parade",
+          "artist": "Michael Kiwanuka",
+          "released": "2024-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Die with a Smile",
+          "artist": "Lady Gaga & Bruno Mars",
+          "released": "2024-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Some Things I'll Never Know",
+          "artist": "Teddy Swims",
+          "released": "2024-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

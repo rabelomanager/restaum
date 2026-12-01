@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
-import { anosDoModulo, getModulo } from "@/lib/catalogo";
+import { useEffect, useMemo, useState } from "react";
+import { agruparPorAno, type Musica } from "@/lib/tipos";
 import {
   anosSelecionados,
   decadasDosAnos,
@@ -22,9 +22,9 @@ function rotuloDecadas(decadas: number[] | null | undefined, todas: number[]): s
     .join(" · ");
 }
 
-export function MenuModulo({ modulo }: { modulo: string }) {
+export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Musica[] }) {
   const router = useRouter();
-  const todosAnos = anosDoModulo(getModulo(modulo)!);
+  const todosAnos = useMemo(() => [...agruparPorAno(musicas).keys()], [musicas]);
   const todasDecadas = decadasDosAnos(todosAnos);
   const [prog, setProg] = useState<Progresso | null>(null);
   const [verAnos, setVerAnos] = useState(false);

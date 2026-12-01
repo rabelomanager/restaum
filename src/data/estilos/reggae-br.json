@@ -2,6 +2,46 @@
   "genero": "reggae-br",
   "origem": "brasil",
   "anos": {
+    "2000": {
+      "songs": [
+        {
+          "title": "Girassol",
+          "artist": "Cidade Negra",
+          "released": "2000",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "A Flecha e o Vulcão",
+          "artist": "Cidade Negra",
+          "released": "2000",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Podes Crer",
+          "artist": "Cidade Negra",
+          "released": "2000",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Carcará e a Rosa",
+          "artist": "Natiruts",
+          "released": "2000",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Eu e Ela",
+          "artist": "Natiruts",
+          "released": "2000",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Voz do Excluído",
+          "artist": "Cidade Negra",
+          "released": "2000",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
     "2002": {
       "songs": [
         {
@@ -31,6 +71,12 @@
         {
           "title": "Outra Noite Que Se Vai",
           "artist": "Armandinho",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Bob Falou",
+          "artist": "Natiruts",
           "released": "2002",
           "fonte": "Wikipedia"
         }
@@ -99,6 +145,12 @@
         {
           "title": "Nova Ordem",
           "artist": "Chimarruts",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Não Chore Meu Amor",
+          "artist": "Natiruts",
           "released": "2005",
           "fonte": "Wikipedia"
         }
@@ -173,6 +225,12 @@
         {
           "title": "Tá Todo Mundo Aí",
           "artist": "Armandinho",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Groove Bom",
+          "artist": "Natiruts",
           "released": "2009",
           "fonte": "Wikipedia"
         }

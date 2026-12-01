@@ -1170,6 +1170,92 @@
         }
       ]
     },
+    "2003": {
+      "songs": [
+        {
+          "title": "Make Luv",
+          "artist": "Room 5 feat. Oliver Cheatham",
+          "released": "2003-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Such Great Heights",
+          "artist": "The Postal Service",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Traffic",
+          "artist": "Tiësto",
+          "released": "2003-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Slow",
+          "artist": "Kylie Minogue",
+          "released": "2003-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Somebody to Love",
+          "artist": "Boogie Pimps",
+          "released": "2003-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Move Your Feet",
+          "artist": "Junior Senior",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Call on Me",
+          "artist": "Eric Prydz",
+          "released": "2004-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lola's Theme",
+          "artist": "The Shapeshifters",
+          "released": "2004-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dragostea Din Tei",
+          "artist": "O-Zone",
+          "released": "2004-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Flashdance",
+          "artist": "Deep Dish",
+          "released": "2004-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Comes Again",
+          "artist": "Tiësto feat. BT",
+          "released": "2004-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Out of Touch",
+          "artist": "Uniting Nations",
+          "released": "2004-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pump It Up!",
+          "artist": "Danzel",
+          "released": "2004-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "2005": {
       "songs": [
         {
@@ -2053,6 +2139,30 @@
           "artist": "Clean Bandit & Mabel feat. 24kGoldn",
           "released": "2020-09",
           "fonte": "UK"
+        },
+        {
+          "title": "Rain on Me",
+          "artist": "Lady Gaga & Ariana Grande",
+          "released": "2020-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kings & Queens",
+          "artist": "Ava Max",
+          "released": "2020-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Savage Love (Laxed - Siren Beat)",
+          "artist": "Jawsh 685 & Jason Derulo",
+          "released": "2020-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lonely",
+          "artist": "Joel Corry",
+          "released": "2020-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2099,6 +2209,12 @@
           "artist": "Joel Corry, Raye & David Guetta",
           "released": "2021-02",
           "fonte": "UK"
+        },
+        {
+          "title": "Ferrari",
+          "artist": "James Hype & Miggy Dela Rosa",
+          "released": "2021-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2203,6 +2319,128 @@
           "artist": "Tiësto",
           "released": "2023-01",
           "fonte": "Spotify"
+        },
+        {
+          "title": "Rumble",
+          "artist": "Skrillex, Fred again.. & Flowdan",
+          "released": "2023-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stumblin' In",
+          "artist": "Cyril",
+          "released": "2023-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mwaki",
+          "artist": "Zerb & Sofiya Nzau",
+          "released": "2023-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Miles on It",
+          "artist": "Marshmello & Kane Brown",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "360",
+          "artist": "Charli xcx",
+          "released": "2024-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Von dutch",
+          "artist": "Charli xcx",
+          "released": "2024-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Don't Wanna Wait",
+          "artist": "David Guetta & OneRepublic",
+          "released": "2024-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Places to Be",
+          "artist": "Fred again.., Anderson .Paak & CHIKA",
+          "released": "2024-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pedro",
+          "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Adore You",
+          "artist": "Hugel, Topic & Arash feat. Daecolm",
+          "released": "2024-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Forever Young",
+          "artist": "David Guetta, Alphaville & Ava Max",
+          "released": "2024-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Apple",
+          "artist": "Charli xcx",
+          "released": "2024-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "No Broke Boys",
+          "artist": "Disco Lines & Tinashe",
+          "released": "2025-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dracula",
+          "artist": "Tame Impala",
+          "released": "2025-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Blessings",
+          "artist": "Calvin Harris & Clementine Douglas",
+          "released": "2025-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Beautiful People",
+          "artist": "David Guetta & Sia",
+          "released": "2025-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Gone Gone Gone",
+          "artist": "David Guetta, Teddy Swims & Tones and I",
+          "released": "2025-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Won't Be Possible",
+          "artist": "Tiësto, Odd Mob & Goodboys",
+          "released": "2025-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Victory Lap",
+          "artist": "Fred again.., Skepta & PlaqueBoyMax",
+          "released": "2025-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

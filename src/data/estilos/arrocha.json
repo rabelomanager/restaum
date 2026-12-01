@@ -1,5 +1,354 @@
 {
   "genero": "arrocha",
   "origem": "brasil",
-  "anos": {}
+  "anos": {
+    "2020": {
+      "songs": [
+        {
+          "title": "Rita",
+          "artist": "Tierry",
+          "released": "2020-07",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Hackearam-Me",
+          "artist": "Tierry & Marília Mendonça",
+          "released": "2020-03",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "HB20",
+          "artist": "Tierry",
+          "released": "2020-03",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Cracudo",
+          "artist": "Tierry",
+          "released": "2020-03",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Nega Chegando",
+          "artist": "O Boy da Seresta",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Tantinho",
+          "artist": "Silvanno Salles",
+          "released": "2020-07",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Cabeça Branca",
+          "artist": "Tierry",
+          "released": "2021-08",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Carinha de Neném",
+          "artist": "Japãozin",
+          "released": "2021-08",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Chovendo na Minha Bochecha",
+          "artist": "Tierry",
+          "released": "2021-07",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Formosa",
+          "artist": "Kaio Viana",
+          "released": "2021-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Acertou na Mosca",
+          "artist": "Tierry",
+          "released": "2021-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Amava Porra Nenhuma",
+          "artist": "Tierry",
+          "released": "2021-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Condenado",
+          "artist": "Unha Pintada",
+          "released": "2021-05",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Catarina",
+          "artist": "Unha Pintada & Silvanno Salles",
+          "released": "2021-03",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Mentes Tão Bem",
+          "artist": "Silvanno Salles",
+          "released": "2021-12",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "O Que Que Você Viu em Mim",
+          "artist": "Thiago Aquino",
+          "released": "2021-07",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Erro Que Dá Certo",
+          "artist": "Thiago Aquino",
+          "released": "2022-10",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Senta Amorzão",
+          "artist": "Nadson O Ferinha",
+          "released": "2022-02",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Lara",
+          "artist": "Tierry",
+          "released": "2022-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Me Chama de Amor (Arrochadeira Remix)",
+          "artist": "O Tubarão",
+          "released": "2022-06",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Some ou Me Assume",
+          "artist": "Unha Pintada",
+          "released": "2022-08",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Cisco no Olho",
+          "artist": "Unha Pintada & Thiago Aquino",
+          "released": "2022-10",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Águas de Chuva",
+          "artist": "Silvanno Salles",
+          "released": "2022-07",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Diferente das Diferentes",
+          "artist": "Japãozin",
+          "released": "2022-05",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Sinal",
+          "artist": "Nadson O Ferinha & João Gomes",
+          "released": "2023-04",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Cadê Seu Namorado Moça?",
+          "artist": "Nadson O Ferinha",
+          "released": "2023-05",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Não Digita",
+          "artist": "Nadson O Ferinha",
+          "released": "2023-01",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Lá Ele",
+          "artist": "Tierry",
+          "released": "2023-01",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Posta Aí",
+          "artist": "Nadson O Ferinha",
+          "released": "2023-09",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Pião de Vida Louca",
+          "artist": "Japãozin",
+          "released": "2023-04",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Sete Bilhões",
+          "artist": "Nadson O Ferinha",
+          "released": "2023-07",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Não Mudo",
+          "artist": "Devinho Novaes",
+          "released": "2023-12",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Mesmo Sem Estar",
+          "artist": "Devinho Novaes",
+          "released": "2023-12",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Cuidado",
+          "artist": "Thiago Aquino",
+          "released": "2023-01",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Resenha do Arrocha",
+          "artist": "J. Eskine & Alef Donk",
+          "released": "2024-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Quero Te Encontrar",
+          "artist": "Silvanno Salles",
+          "released": "2024-02",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Arrasada",
+          "artist": "Heitor Costa",
+          "released": "2024-05",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Bebo, Eu Bebo",
+          "artist": "Devinho Novaes",
+          "released": "2024-09",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Lapada de Saudade",
+          "artist": "Devinho Novaes & Unha Pintada",
+          "released": "2024-07",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Pele na Pele",
+          "artist": "Devinho Novaes & Nadson O Ferinha",
+          "released": "2024-06",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Eu Sou o Assunto",
+          "artist": "Nadson O Ferinha",
+          "released": "2024-02",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Morena",
+          "artist": "Japãozin",
+          "released": "2024-09",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Romance",
+          "artist": "Silvanno Salles",
+          "released": "2024-03",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Mãozinha",
+          "artist": "Devinho Novaes",
+          "released": "2024-10",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Resenha de Ex-Love",
+          "artist": "J. Eskine",
+          "released": "2025-01",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Amor Bandido",
+          "artist": "J. Eskine",
+          "released": "2025-06",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Resenha do Arrocha 4.0",
+          "artist": "J. Eskine",
+          "released": "2025-11",
+          "fonte": "Spotify BR (kworb) / Deezer"
+        },
+        {
+          "title": "Felizes 10%",
+          "artist": "Nadson O Ferinha & Thiago Aquino",
+          "released": "2025-01",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Tadala",
+          "artist": "J. Eskine",
+          "released": "2025-02",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Vou Começar a Não Prestar",
+          "artist": "Nadson O Ferinha",
+          "released": "2025-05",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Eu Era",
+          "artist": "Nadson O Ferinha",
+          "released": "2025-04",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Amor Não Vai Faltar",
+          "artist": "Silvanno Salles",
+          "released": "2025-01",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Resenha do Arrocha 3.0",
+          "artist": "J. Eskine",
+          "released": "2025-01",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Auge da Saudade",
+          "artist": "Thiago Aquino",
+          "released": "2025-01",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    }
+  }
 }

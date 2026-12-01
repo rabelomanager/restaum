@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Hct, TonalPalette, hexFromArgb, sourceColorFromImage } from "@material/material-color-utilities";
-import type { Musica } from "./catalogo";
+import type { Musica } from "./tipos";
 
 export type Faixa = { capa: string | null; previa: string | null; link: string | null };
 

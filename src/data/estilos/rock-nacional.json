@@ -2,6 +2,40 @@
   "genero": "rock-nacional",
   "origem": "brasil",
   "anos": {
+    "1972": {
+      "songs": [
+        {
+          "title": "Balada do Louco",
+          "artist": "Os Mutantes",
+          "released": "1972",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Let Me Sing, Let Me Sing",
+          "artist": "Raul Seixas",
+          "released": "1972",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Sou uma Criança, Não Entendo Nada",
+          "artist": "Erasmo Carlos",
+          "released": "1972",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "A Hora e a Vez do Cabelo Nascer",
+          "artist": "Os Mutantes",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dune Buggy",
+          "artist": "Os Mutantes",
+          "released": "1972",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
     "1973": {
       "songs": [
         {
@@ -198,6 +232,80 @@
         }
       ]
     },
+    "1979": {
+      "songs": [
+        {
+          "title": "Abri a Porta",
+          "artist": "A Cor do Som",
+          "released": "1979",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Beleza Pura",
+          "artist": "A Cor do Som",
+          "released": "1979",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Swingue Menina",
+          "artist": "A Cor do Som",
+          "released": "1979",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Por Quem os Sinos Dobram",
+          "artist": "Raul Seixas",
+          "released": "1979",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Movido a Álcool",
+          "artist": "Raul Seixas",
+          "released": "1979",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Você Não Soube Me Amar",
+          "artist": "Blitz",
+          "released": "1982",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Todo Amor Que Houver Nessa Vida",
+          "artist": "Barão Vermelho",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Linda Juventude",
+          "artist": "14 Bis",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Down em Mim",
+          "artist": "Barão Vermelho",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cena de Cinema",
+          "artist": "Lobão",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Uma Velha Canção Rock'n'Roll",
+          "artist": "14 Bis",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
     "1983": {
       "songs": [
         {
@@ -241,6 +349,12 @@
           "artist": "Ultraje a Rigor",
           "released": "1983",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Todo Azul do Mar",
+          "artist": "14 Bis",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },

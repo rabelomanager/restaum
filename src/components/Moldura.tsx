@@ -16,7 +16,7 @@ export function Logo() {
 }
 
 /** Barra superior com a logo e os módulos (botões segmentados do M3). */
-export function BarraTopo({ atual }: { atual: string }) {
+export function BarraTopo({ origem }: { origem: "internacional" | "brasil" }) {
   const principais = MODULOS.filter((m) => m.tipo === "principal" && m.ativo);
   return (
     <header className="sticky top-0 z-40 border-b border-contorno/60 bg-fundo/85 backdrop-blur-md">
@@ -24,7 +24,7 @@ export function BarraTopo({ atual }: { atual: string }) {
         <Logo />
         <nav className="flex rounded-full border border-contorno-forte p-0.5" aria-label="Módulos">
           {principais.map((m) => {
-            const ativo = m.slug === atual;
+            const ativo = m.origem === origem;
             return (
               <Link
                 key={m.slug}
@@ -42,20 +42,5 @@ export function BarraTopo({ atual }: { atual: string }) {
         </nav>
       </div>
     </header>
-  );
-}
-
-/** Cabeçalho simples das telas internas (voltar + título). */
-export function CabecalhoTela({ voltar, titulo, subtitulo }: { voltar: string; titulo: string; subtitulo?: string }) {
-  return (
-    <div className="mx-auto flex w-full max-w-5xl items-center gap-2 px-4 pt-4">
-      <Link href={voltar} className="botao-icone -ml-2" aria-label="Voltar">
-        <Icone nome="arrow_back" />
-      </Link>
-      <div>
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{titulo}</h1>
-        {subtitulo && <p className="text-sm text-texto-2">{subtitulo}</p>}
-      </div>
-    </div>
   );
 }

@@ -2,6 +2,290 @@
   "genero": "funk",
   "origem": "brasil",
   "anos": {
+    "1995": {
+      "songs": [
+        {
+          "title": "Rap do Silva",
+          "artist": "MC Bob Rum",
+          "released": "1995",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Rap das Armas",
+          "artist": "MC Júnior & MC Leonardo",
+          "released": "1995",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Endereço dos Bailes",
+          "artist": "MC Júnior & MC Leonardo",
+          "released": "1995",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rap do Borel",
+          "artist": "William & Duda",
+          "released": "1995",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rap do Solitário",
+          "artist": "MC Marcinho",
+          "released": "1995",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Nosso Sonho",
+          "artist": "Claudinho & Buchecha",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Quero Te Encontrar",
+          "artist": "Claudinho & Buchecha",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Fuzuê",
+          "artist": "Claudinho & Buchecha",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Tempos Modernos",
+          "artist": "Claudinho & Buchecha",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Chance",
+          "artist": "Claudinho & Buchecha",
+          "released": "1997",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Só Love",
+          "artist": "Claudinho & Buchecha",
+          "released": "1998",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Som de Preto",
+          "artist": "Amilcka & Chocolate",
+          "released": "1998",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Garota Nota 100",
+          "artist": "MC Marcinho",
+          "released": "1998",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Enquanto Eu Viver",
+          "artist": "Claudinho & Buchecha",
+          "released": "1998",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Meu Compromisso",
+          "artist": "Claudinho & Buchecha",
+          "released": "1998",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Cerol na Mão",
+          "artist": "Bonde do Tigrão",
+          "released": "2001",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Tchutchuca",
+          "artist": "Bonde do Tigrão",
+          "released": "2001",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Um Tapinha Não Dói",
+          "artist": "MC Naldinho & Bella",
+          "released": "2001",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Só as Cachorras",
+          "artist": "Bonde do Tigrão",
+          "released": "2001",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Baile Todo",
+          "artist": "Bonde do Tigrão",
+          "released": "2001",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Males",
+          "artist": "Claudinho & Buchecha",
+          "released": "2001",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Boladona",
+          "artist": "Tati Quebra Barraco",
+          "released": "2004",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Injeção",
+          "artist": "Deize Tigrona",
+          "released": "2004",
+          "fonte": "Billboard Brasil 25 funks / conhecimento"
+        },
+        {
+          "title": "Sou Feia, Mas Tô na Moda",
+          "artist": "Tati Quebra Barraco",
+          "released": "2004",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Tô Ficando Atoladinha",
+          "artist": "MC Bola de Fogo & As Foguentas",
+          "released": "2004",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dako É Bom",
+          "artist": "Tati Quebra Barraco",
+          "released": "2004",
+          "fonte": "Wikipédia / conhecimento"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Ela Só Pensa em Beijar",
+          "artist": "MC Leozinho",
+          "released": "2006",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Glamurosa",
+          "artist": "MC Marcinho",
+          "released": "2006",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Tremendo Vacilão",
+          "artist": "Perlla",
+          "released": "2006",
+          "fonte": "Wikipédia (Brasil Hot 100 #1)"
+        },
+        {
+          "title": "Adultério",
+          "artist": "Mr. Catra",
+          "released": "2006",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Totalmente Demais",
+          "artist": "Perlla",
+          "released": "2006",
+          "fonte": "Wikipédia (Brasil Hot 100 #5)"
+        },
+        {
+          "title": "Eu Vou",
+          "artist": "Perlla",
+          "released": "2006",
+          "fonte": "Wikipédia (Brasil Hot 100 #5)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Late Que Eu Tô Passando",
+          "artist": "Gaiola das Popozudas",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Agora Eu Sou Solteira",
+          "artist": "Gaiola das Popozudas",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Depois do Amor",
+          "artist": "Perlla & Belo",
+          "released": "2007",
+          "fonte": "Wikipédia (Brasil Hot 100 #2)"
+        },
+        {
+          "title": "Como Mágica",
+          "artist": "Naldo",
+          "released": "2007",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Carrapato",
+          "artist": "Perlla",
+          "released": "2007",
+          "fonte": "Wikipédia (Brasil Hot 100 #15)"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Dança do Créu",
+          "artist": "MC Créu",
+          "released": "2008",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Menina Chapa-Quente",
+          "artist": "Perlla",
+          "released": "2008",
+          "fonte": "Wikipédia (Brasil Hot 100 #4)"
+        },
+        {
+          "title": "Sente a Pegada",
+          "artist": "MC Leozinho",
+          "released": "2008",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Tanta Solidão",
+          "artist": "Perlla",
+          "released": "2008",
+          "fonte": "Wikipédia (Brasil Hot 100 #9)"
+        },
+        {
+          "title": "Bonde da Juju",
+          "artist": "MC Backdi & MC Bio G3",
+          "released": "2008",
+          "fonte": "Wikipédia (funk ostentação)"
+        }
+      ]
+    },
     "2012": {
       "songs": [
         {
@@ -39,6 +323,30 @@
           "artist": "MC Guimê",
           "released": "2012",
           "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Como É Bom Ser Vida Loka",
+          "artist": "MC Rodolfinho",
+          "released": "2012",
+          "fonte": "Wikipédia (top YouTube 2012)"
+        },
+        {
+          "title": "Isso Que É Vida",
+          "artist": "MC Guimê",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Meu Namorado É Mó Otário",
+          "artist": "MC Carol",
+          "released": "2012",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ostentação Fora do Normal",
+          "artist": "MC Daleste & MC Léo da Baixada",
+          "released": "2012",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -73,6 +381,36 @@
           "artist": "MC Marcelly",
           "released": "2013",
           "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Show das Poderosas",
+          "artist": "Anitta",
+          "released": "2013",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Na Pista Eu Arraso",
+          "artist": "MC Guimê",
+          "released": "2013",
+          "fonte": "Wikipédia (top YouTube 2013)"
+        },
+        {
+          "title": "Mais Amor, Menos Recalque",
+          "artist": "MC Daleste",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Fase Boa",
+          "artist": "MC Daleste",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
+        },
+        {
+          "title": "Os Muleke É Liso",
+          "artist": "MC Rodolfinho & MC Guimê",
+          "released": "2013",
+          "fonte": "Wikipédia / conhecimento"
         }
       ]
     },
@@ -239,6 +577,18 @@
           "artist": "MC Jhowzinho & MC Kadinho",
           "released": "2017",
           "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Você Partiu Meu Coração",
+          "artist": "Nego do Borel & Anitta & Wesley Safadão",
+          "released": "2017",
+          "fonte": "catálogo brasil.json"
+        },
+        {
+          "title": "Sentou e Gostou",
+          "artist": "MC Jottapê",
+          "released": "2017",
+          "fonte": "conhecimento"
         }
       ]
     },

@@ -109,6 +109,24 @@
           "artist": "America",
           "released": "1971-11",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Take Me Home, Country Roads",
+          "artist": "John Denver",
+          "released": "1971-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Night They Drove Old Dixie Down",
+          "artist": "Joan Baez",
+          "released": "1971-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "River",
+          "artist": "Joni Mitchell",
+          "released": "1971-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -213,6 +231,18 @@
           "artist": "Jim Croce",
           "released": "1973-09",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "American Tune",
+          "artist": "Paul Simon",
+          "released": "1973-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Desperado",
+          "artist": "Eagles",
+          "released": "1973-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -253,6 +283,30 @@
           "artist": "Bob Dylan",
           "released": "1974-01",
           "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Annie's Song",
+          "artist": "John Denver",
+          "released": "1974-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Free Man in Paris",
+          "artist": "Joni Mitchell",
+          "released": "1974-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Help Me",
+          "artist": "Joni Mitchell",
+          "released": "1974-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Streets of London",
+          "artist": "Ralph McTell",
+          "released": "1974-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -299,6 +353,456 @@
           "artist": "Joan Baez",
           "released": "1975-04",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Thank God I'm a Country Boy",
+          "artist": "John Denver",
+          "released": "1975-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rainy Day People",
+          "artist": "Gordon Lightfoot",
+          "released": "1975-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "The Wreck of the Edmund Fitzgerald",
+          "artist": "Gordon Lightfoot",
+          "released": "1976-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Year of the Cat",
+          "artist": "Al Stewart",
+          "released": "1976-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Still Crazy After All These Years",
+          "artist": "Paul Simon",
+          "released": "1976-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shower the People",
+          "artist": "James Taylor",
+          "released": "1976-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Coyote",
+          "artist": "Joni Mitchell",
+          "released": "1976-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One More Cup of Coffee",
+          "artist": "Bob Dylan",
+          "released": "1976-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mozambique",
+          "artist": "Bob Dylan",
+          "released": "1976-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Slip Slidin' Away",
+          "artist": "Paul Simon",
+          "released": "1977-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Handy Man",
+          "artist": "James Taylor",
+          "released": "1977-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mull of Kintyre",
+          "artist": "Wings",
+          "released": "1977-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Margaritaville",
+          "artist": "Jimmy Buffett",
+          "released": "1977-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Your Smiling Face",
+          "artist": "James Taylor",
+          "released": "1977-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "On and On",
+          "artist": "Stephen Bishop",
+          "released": "1977-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Bright Eyes",
+          "artist": "Art Garfunkel",
+          "released": "1979-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Gotta Serve Somebody",
+          "artist": "Bob Dylan",
+          "released": "1979-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Song on the Radio",
+          "artist": "Al Stewart",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My My, Hey Hey (Out of the Blue)",
+          "artist": "Neil Young",
+          "released": "1979-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Longer",
+          "artist": "Dan Fogelberg",
+          "released": "1979-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Come On Eileen",
+          "artist": "Dexys Midnight Runners",
+          "released": "1982-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Theme from Harry's Game",
+          "artist": "Clannad",
+          "released": "1982-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Atlantic City",
+          "artist": "Bruce Springsteen",
+          "released": "1982-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Run for the Roses",
+          "artist": "Dan Fogelberg",
+          "released": "1982-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wake Up Little Susie",
+          "artist": "Simon & Garfunkel",
+          "released": "1982-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "The Whole of the Moon",
+          "artist": "The Waterboys",
+          "released": "1985-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Marlene on the Wall",
+          "artist": "Suzanne Vega",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dirty Old Town",
+          "artist": "The Pogues",
+          "released": "1985-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Pair of Brown Eyes",
+          "artist": "The Pogues",
+          "released": "1985-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A New England",
+          "artist": "Kirsty MacColl",
+          "released": "1985-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "You Can Call Me Al",
+          "artist": "Paul Simon",
+          "released": "1986-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Graceland",
+          "artist": "Paul Simon",
+          "released": "1986-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Diamonds on the Soles of Her Shoes",
+          "artist": "Paul Simon",
+          "released": "1986-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Boy in the Bubble",
+          "artist": "Paul Simon",
+          "released": "1986-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Left of Center",
+          "artist": "Suzanne Vega",
+          "released": "1986-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Luka",
+          "artist": "Suzanne Vega",
+          "released": "1987-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fairytale of New York",
+          "artist": "The Pogues feat. Kirsty MacColl",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Letter from America",
+          "artist": "The Proclaimers",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tom's Diner",
+          "artist": "Suzanne Vega",
+          "released": "1987-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Like the Weather",
+          "artist": "10,000 Maniacs",
+          "released": "1987-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Fast Car",
+          "artist": "Tracy Chapman",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I'm Gonna Be (500 Miles)",
+          "artist": "The Proclaimers",
+          "released": "1988-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Talkin' 'bout a Revolution",
+          "artist": "Tracy Chapman",
+          "released": "1988-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Baby Can I Hold You",
+          "artist": "Tracy Chapman",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "What I Am",
+          "artist": "Edie Brickell & New Bohemians",
+          "released": "1988-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Orinoco Flow",
+          "artist": "Enya",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fisherman's Blues",
+          "artist": "The Waterboys",
+          "released": "1988-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Foolish Games",
+          "artist": "Jewel",
+          "released": "1997-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sunny Came Home",
+          "artist": "Shawn Colvin",
+          "released": "1997-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Building a Mystery",
+          "artist": "Sarah McLachlan",
+          "released": "1997-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Where Have All the Cowboys Gone?",
+          "artist": "Paula Cole",
+          "released": "1997-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Don't Want to Wait",
+          "artist": "Paula Cole",
+          "released": "1997-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Banana Pancakes",
+          "artist": "Jack Johnson",
+          "released": "2005-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Better Together",
+          "artist": "Jack Johnson",
+          "released": "2005-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sitting, Waiting, Wishing",
+          "artist": "Jack Johnson",
+          "released": "2005-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chicago",
+          "artist": "Sufjan Stevens",
+          "released": "2005-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Funeral",
+          "artist": "Band of Horses",
+          "released": "2005-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Upside Down",
+          "artist": "Jack Johnson",
+          "released": "2006-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heartbeats",
+          "artist": "José González",
+          "released": "2006-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crosses",
+          "artist": "José González",
+          "released": "2006-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "New Soul",
+          "artist": "Yael Naim",
+          "released": "2006-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Flake",
+          "artist": "Jack Johnson",
+          "released": "2006-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Falling Slowly",
+          "artist": "Glen Hansard & Markéta Irglová",
+          "released": "2007-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Flightless Bird, American Mouth",
+          "artist": "Iron & Wine",
+          "released": "2007-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bubbly",
+          "artist": "Colbie Caillat",
+          "released": "2007-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "1234",
+          "artist": "Feist",
+          "released": "2007-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lua",
+          "artist": "Bright Eyes",
+          "released": "2007-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -333,6 +837,30 @@
           "artist": "Bon Iver",
           "released": "2008-02",
           "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Ragged Wood",
+          "artist": "Fleet Foxes",
+          "released": "2008-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "5 Years Time",
+          "artist": "Noah and the Whale",
+          "released": "2008-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ghosts",
+          "artist": "Laura Marling",
+          "released": "2008-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "If I Had Eyes",
+          "artist": "Jack Johnson",
+          "released": "2008-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -367,6 +895,58 @@
           "artist": "Mumford & Sons",
           "released": "2009-12",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Poison & Wine",
+          "artist": "The Civil Wars",
+          "released": "2009-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I and Love and You",
+          "artist": "The Avett Brothers",
+          "released": "2009-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "40 Day Dream",
+          "artist": "Edward Sharpe & the Magnetic Zeros",
+          "released": "2009-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "The Cave",
+          "artist": "Mumford & Sons",
+          "released": "2010-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Big Jet Plane",
+          "artist": "Angus & Julia Stone",
+          "released": "2010-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rivers and Roads",
+          "artist": "The Head and the Heart",
+          "released": "2010-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lost in My Mind",
+          "artist": "The Head and the Heart",
+          "released": "2010-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rambling Man",
+          "artist": "Laura Marling",
+          "released": "2010-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -401,6 +981,24 @@
           "artist": "Ben Howard",
           "released": "2011-03",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dirty Paws",
+          "artist": "Of Monsters and Men",
+          "released": "2011-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Only Love",
+          "artist": "Ben Howard",
+          "released": "2011-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Calamity Song",
+          "artist": "The Decemberists",
+          "released": "2011-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -462,6 +1060,46 @@
         }
       ]
     },
+    "2013": {
+      "songs": [
+        {
+          "title": "Riptide",
+          "artist": "Vance Joy",
+          "released": "2013-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stolen Dance",
+          "artist": "Milky Chance",
+          "released": "2013-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hopeless Wanderer",
+          "artist": "Mumford & Sons",
+          "released": "2013-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Gone, Gone, Gone",
+          "artist": "Phillip Phillips",
+          "released": "2013-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Big Black Car",
+          "artist": "Gregory Alan Isakov",
+          "released": "2013-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "From Eden",
+          "artist": "Hozier",
+          "released": "2013-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "2014": {
       "songs": [
         {
@@ -493,6 +1131,24 @@
           "artist": "Mumford & Sons",
           "released": "2014-09",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Work Song",
+          "artist": "Hozier",
+          "released": "2014-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Saturn",
+          "artist": "Sleeping at Last",
+          "released": "2014-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Someone New",
+          "artist": "Hozier",
+          "released": "2014-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -527,6 +1183,18 @@
           "artist": "George Ezra",
           "released": "2015-02",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sedona",
+          "artist": "Houndmouth",
+          "released": "2015-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Believe",
+          "artist": "Mumford & Sons",
+          "released": "2015-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -561,6 +1229,310 @@
           "artist": "The Lumineers",
           "released": "2016-08",
           "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "8 (circle)",
+          "artist": "Bon Iver",
+          "released": "2016-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Better Love",
+          "artist": "Hozier",
+          "released": "2016-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Galway Girl",
+          "artist": "Ed Sheeran",
+          "released": "2017-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mystery of Love",
+          "artist": "Sufjan Stevens",
+          "released": "2017-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Visions of Gideon",
+          "artist": "Sufjan Stevens",
+          "released": "2017-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Matter Now",
+          "artist": "George Ezra",
+          "released": "2017-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lay It on Me",
+          "artist": "Vance Joy",
+          "released": "2017-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Motion Sickness",
+          "artist": "Phoebe Bridgers",
+          "released": "2017-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nancy Mulligan",
+          "artist": "Ed Sheeran",
+          "released": "2017-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Shotgun",
+          "artist": "George Ezra",
+          "released": "2018-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Paradise",
+          "artist": "George Ezra",
+          "released": "2018-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Saturday Sun",
+          "artist": "Vance Joy",
+          "released": "2018-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Guiding Light",
+          "artist": "Mumford & Sons",
+          "released": "2018-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nina Cried Power",
+          "artist": "Hozier feat. Mavis Staples",
+          "released": "2018-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Movement",
+          "artist": "Hozier",
+          "released": "2018-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Gloria",
+          "artist": "The Lumineers",
+          "released": "2019-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hey, Ma",
+          "artist": "Bon Iver",
+          "released": "2019-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Almost (Sweet Music)",
+          "artist": "Hozier",
+          "released": "2019-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Outnumbered",
+          "artist": "Dermot Kennedy",
+          "released": "2019-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Power Over Me",
+          "artist": "Dermot Kennedy",
+          "released": "2019-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Life in the City",
+          "artist": "The Lumineers",
+          "released": "2019-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "cardigan",
+          "artist": "Taylor Swift",
+          "released": "2020-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "exile",
+          "artist": "Taylor Swift feat. Bon Iver",
+          "released": "2020-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "willow",
+          "artist": "Taylor Swift",
+          "released": "2020-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "champagne problems",
+          "artist": "Taylor Swift",
+          "released": "2020-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kyoto",
+          "artist": "Phoebe Bridgers",
+          "released": "2020-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Know the End",
+          "artist": "Phoebe Bridgers",
+          "released": "2020-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Garden Song",
+          "artist": "Phoebe Bridgers",
+          "released": "2020-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Stick Season",
+          "artist": "Noah Kahan",
+          "released": "2022-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Something in the Orange",
+          "artist": "Zach Bryan",
+          "released": "2022-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Brightside",
+          "artist": "The Lumineers",
+          "released": "2022-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "ceilings",
+          "artist": "Lizzy McAlpine",
+          "released": "2022-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Carolina",
+          "artist": "Taylor Swift",
+          "released": "2022-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dial Drunk",
+          "artist": "Noah Kahan",
+          "released": "2022-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Northern Attitude",
+          "artist": "Noah Kahan & Hozier",
+          "released": "2023-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Francesca",
+          "artist": "Hozier",
+          "released": "2023-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Eat Your Young",
+          "artist": "Hozier",
+          "released": "2023-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dawns",
+          "artist": "Zach Bryan feat. Maggie Rogers",
+          "released": "2023-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Remember Everything",
+          "artist": "Zach Bryan feat. Kacey Musgraves",
+          "released": "2023-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Not Strong Enough",
+          "artist": "boygenius",
+          "released": "2023-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Everywhere, Everything",
+          "artist": "Noah Kahan & Gracie Abrams",
+          "released": "2023-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Too Sweet",
+          "artist": "Hozier",
+          "released": "2024-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stargazing",
+          "artist": "Myles Smith",
+          "released": "2024-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sailor Song",
+          "artist": "Gigi Perez",
+          "released": "2024-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pink Skies",
+          "artist": "Zach Bryan",
+          "released": "2024-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nice to Meet You",
+          "artist": "Myles Smith",
+          "released": "2024-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

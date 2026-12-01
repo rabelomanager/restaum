@@ -5,9 +5,10 @@ escolhas se enfrentam num **mata-mata** até sobrar a última. Rankings mostram 
 público mais salvou em cada ano e década.
 
 - **Módulos principais:** `/internacionais` (gringas) e `/brasileiras`, de 1970 a 2025, 10 músicas por ano.
-- **Estilos musicais:** toda música tem um `genero` (veja `src/lib/generos.ts`). Os módulos por
-  estilo já estão declarados em `src/lib/catalogo.ts` (`MODULOS`) com `ativo: false`. Para lançar
-  um (ex.: Sertanejo), basta mudar para `true`. Ele ganha rota, placar e mata-mata próprios.
+- **Módulos por estilo:** cada estilo (ou grupo de estilos parecidos, como Pagode & Samba) vira um
+  jogo com placar próprio, em `/<slug>`. As listas ficam em `src/data/estilos/` e os grupos em
+  `GRUPOS` (`src/lib/catalogo.ts`). Um módulo só fica ativo com pelo menos 10 anos de músicas; os
+  outros aparecem como "em breve" e passam a valer sozinhos quando as listas crescerem.
 - **Playlist:** em "Suas escolhas" o jogador exporta as músicas salvas para o **Spotify** (login
   PKCE, cria a playlist na conta dele) ou para o **YouTube** (playlist temporária com até 50
   vídeos por link, que ele pode salvar).
@@ -36,8 +37,9 @@ O ano é sempre o do lançamento do single (ou do álbum, se não houve single),
 O `id` de cada música é gerado de `ano + título + artista`; trocar a ordem não embaralha votos,
 mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).
 
-Sempre que mudar `src/data/*.json`, rode `node scripts/gerar-catalogo-sql.mjs` e aplique de novo o
-`0003_catalogo_dados.sql` no Supabase. O banco só aceita votos em músicas dessa lista.
+Sempre que mudar `src/data` (listas ou grupos), rode `npm run catalogo:sql` e aplique o
+`0006_catalogo_dados.sql` gerado no Supabase. O banco só aceita votos em músicas do próprio módulo.
+Para conferir as listas de estilo: `npm run estilos:validar`.
 
 ## Segurança
 
@@ -54,7 +56,8 @@ Sempre que mudar `src/data/*.json`, rode `node scripts/gerar-catalogo-sql.mjs` e
 Copie `.env.example` para `.env.local` e preencha.
 
 1. **Supabase**: crie um projeto, rode no SQL Editor, em ordem, `0001_votacao.sql`, `0002_seguranca.sql`,
-   `0003_catalogo_dados.sql` e `0004_sem_limite_ip.sql` (pasta `supabase/migrations`), e
+   `0003_catalogo_dados.sql`, `0004_sem_limite_ip.sql`,
+   `0005_catalogo_por_modulo.sql` e `0006_catalogo_dados.sql` (pasta `supabase/migrations`), e
    copie a `Project URL` e a chave publicável (sb_publishable_...) para `NEXT_PUBLIC_SUPABASE_URL` e
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
    `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.

@@ -2,6 +2,40 @@
   "genero": "reggae",
   "origem": "internacional",
   "anos": {
+    "1972": {
+      "songs": [
+        {
+          "title": "I Can See Clearly Now",
+          "artist": "Johnny Nash",
+          "released": "1972-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Harder They Come",
+          "artist": "Jimmy Cliff",
+          "released": "1972-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Many Rivers to Cross",
+          "artist": "Jimmy Cliff",
+          "released": "1972-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stir It Up",
+          "artist": "Johnny Nash",
+          "released": "1972-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pressure Drop",
+          "artist": "Toots and the Maytals",
+          "released": "1972-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "1973": {
       "songs": [
         {
@@ -33,6 +67,86 @@
           "artist": "Bob Marley & The Wailers",
           "released": "1973-10",
           "fonte": "Spotify"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "No Woman, No Cry",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Shot the Sheriff",
+          "artist": "Eric Clapton",
+          "released": "1974-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lively Up Yourself",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rebel Music (3 O'Clock Roadblock)",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Them Belly Full (But We Hungry)",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "So Jah Seh",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Roots, Rock, Reggae",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1976-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "War",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1976-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Legalize It",
+          "artist": "Peter Tosh",
+          "released": "1976-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Police and Thieves",
+          "artist": "Junior Murvin",
+          "released": "1976-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Positive Vibration",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1976-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Who the Cap Fit",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1976-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -73,6 +187,30 @@
           "artist": "Althea & Donna",
           "released": "1977-10",
           "fonte": "UK"
+        },
+        {
+          "title": "Punky Reggae Party",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Two Sevens Clash",
+          "artist": "Culture",
+          "released": "1977-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Guiltiness",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "So Much Things to Say",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -107,6 +245,76 @@
           "artist": "Peter Tosh feat. Mick Jagger",
           "released": "1978-09",
           "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Dreadlock Holiday",
+          "artist": "10cc",
+          "released": "1978-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kaya",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Running Away",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Misty Morning",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bush Doctor",
+          "artist": "Peter Tosh",
+          "released": "1978-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Africa Unite",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Zimbabwe",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "So Much Trouble in the World",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wake Up and Live",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Money in My Pocket",
+          "artist": "Dennis Brown",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One Drop",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -147,6 +355,30 @@
           "artist": "UB40",
           "released": "1980-02",
           "fonte": "UK"
+        },
+        {
+          "title": "Zion Train",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Work",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pimper's Paradise",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "King",
+          "artist": "UB40",
+          "released": "1980-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -181,6 +413,138 @@
           "artist": "UB40",
           "released": "1983-10",
           "fonte": "UK"
+        },
+        {
+          "title": "Zungguzungguguzungguzeng",
+          "artist": "Yellowman",
+          "released": "1983-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Blackman Redemption",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Give Thanks & Praises",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rastaman Live Up!",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jump Nyabinghi",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "One Love/People Get Ready",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1984-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cherry Oh Baby",
+          "artist": "UB40",
+          "released": "1984-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "If It Happens Again",
+          "artist": "UB40",
+          "released": "1984-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Romancing the Stone",
+          "artist": "Eddy Grant",
+          "released": "1984-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Riddle Me",
+          "artist": "UB40",
+          "released": "1984-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Don't Turn Around",
+          "artist": "Aswad",
+          "released": "1988-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wild World",
+          "artist": "Maxi Priest",
+          "released": "1988-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Breakfast in Bed",
+          "artist": "UB40 feat. Chrissie Hynde",
+          "released": "1988-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tomorrow People",
+          "artist": "Ziggy Marley and the Melody Makers",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tumblin' Down",
+          "artist": "Ziggy Marley and the Melody Makers",
+          "released": "1988-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Sweat (A La La La La Long)",
+          "artist": "Inner Circle",
+          "released": "1992-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Informer",
+          "artist": "Snow",
+          "released": "1992-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mr. Loverman",
+          "artist": "Shabba Ranks",
+          "released": "1992-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Murder She Wrote",
+          "artist": "Chaka Demus & Pliers",
+          "released": "1992-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Slow and Sexy",
+          "artist": "Shabba Ranks feat. Johnny Gill",
+          "released": "1992-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -221,6 +585,24 @@
           "artist": "Apache Indian",
           "released": "1993-08",
           "fonte": "UK"
+        },
+        {
+          "title": "Bad Boys",
+          "artist": "Inner Circle",
+          "released": "1993-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "It Keeps Rainin' (Tears from My Eyes)",
+          "artist": "Bitty McLean",
+          "released": "1993-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Murder She Wrote (Remix)",
+          "artist": "Chaka Demus & Pliers",
+          "released": "1993-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -255,6 +637,98 @@
           "artist": "China Black",
           "released": "1994-07",
           "fonte": "UK"
+        },
+        {
+          "title": "Baby Come Back",
+          "artist": "Pato Banton feat. Ali & Robin Campbell",
+          "released": "1994-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shine",
+          "artist": "Aswad",
+          "released": "1994-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Get Busy",
+          "artist": "Sean Paul",
+          "released": "2003-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Like Glue",
+          "artist": "Sean Paul",
+          "released": "2003-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I'm Still in Love with You",
+          "artist": "Sean Paul feat. Sasha",
+          "released": "2003-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pon de River, Pon de Bank",
+          "artist": "Elephant Man",
+          "released": "2003-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No Letting Go",
+          "artist": "Wayne Wonder",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Turn Me On",
+          "artist": "Kevin Lyttle",
+          "released": "2003-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dude",
+          "artist": "Beenie Man feat. Ms. Thing",
+          "released": "2003-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Temperature",
+          "artist": "Sean Paul",
+          "released": "2006-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Give It Up to Me",
+          "artist": "Sean Paul feat. Keyshia Cole",
+          "released": "2006-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Never Gonna Be the Same",
+          "artist": "Sean Paul",
+          "released": "2006-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "King Without a Crown",
+          "artist": "Matisyahu",
+          "released": "2006-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Youth",
+          "artist": "Matisyahu",
+          "released": "2006-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

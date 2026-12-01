@@ -219,6 +219,12 @@
           "artist": "Gal Costa",
           "released": "1973",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Só Quero um Xodó",
+          "artist": "Gilberto Gil",
+          "released": "1973",
+          "fonte": "catálogo / conhecimento"
         }
       ]
     },
@@ -817,6 +823,12 @@
           "artist": "Caetano Veloso",
           "released": "1983",
           "fonte": "conhecimento (Uns)"
+        },
+        {
+          "title": "Banho de Cheiro",
+          "artist": "Elba Ramalho",
+          "released": "1983",
+          "fonte": "catálogo / conhecimento"
         }
       ]
     },
@@ -857,6 +869,58 @@
           "artist": "Simone & Chico Buarque",
           "released": "1984",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Vai Passar",
+          "artist": "Chico Buarque",
+          "released": "1984",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Vamos Fugir",
+          "artist": "Gilberto Gil",
+          "released": "1984",
+          "fonte": "catálogo / conhecimento"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Um Dia de Domingo",
+          "artist": "Gal Costa & Tim Maia",
+          "released": "1985",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Sorte",
+          "artist": "Gal Costa & Caetano Veloso",
+          "released": "1985",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "De Volta pro Aconchego",
+          "artist": "Elba Ramalho",
+          "released": "1985",
+          "fonte": "trilha de novela / conhecimento"
+        },
+        {
+          "title": "Mistérios da Meia-Noite",
+          "artist": "Zé Ramalho",
+          "released": "1985",
+          "fonte": "trilha de novela / conhecimento"
+        },
+        {
+          "title": "Encontros e Despedidas",
+          "artist": "Milton Nascimento",
+          "released": "1985",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Nos Barracos da Cidade",
+          "artist": "Gilberto Gil",
+          "released": "1985",
+          "fonte": "conhecimento"
         }
       ]
     },
@@ -891,6 +955,12 @@
           "artist": "Marisa Monte",
           "released": "1989",
           "fonte": "conhecimento (MM)"
+        },
+        {
+          "title": "Avião",
+          "artist": "Djavan",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -1036,6 +1106,86 @@
         }
       ]
     },
+    "1999": {
+      "songs": [
+        {
+          "title": "A Força Que Nunca Seca",
+          "artist": "Maria Bethânia",
+          "released": "1999",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Garganta",
+          "artist": "Ana Carolina",
+          "released": "1999",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Paciência",
+          "artist": "Lenine",
+          "released": "1999",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Suave Veneno",
+          "artist": "Nana Caymmi",
+          "released": "1999",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Tô Saindo",
+          "artist": "Ana Carolina",
+          "released": "1999",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Nada pra Mim",
+          "artist": "Ana Carolina",
+          "released": "1999",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Amor I Love You",
+          "artist": "Marisa Monte",
+          "released": "2000",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Esperando na Janela",
+          "artist": "Gilberto Gil",
+          "released": "2000",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Zera a Reza",
+          "artist": "Caetano Veloso",
+          "released": "2000",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Não Vá Embora",
+          "artist": "Marisa Monte",
+          "released": "2000",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sou Seu Sabiá",
+          "artist": "Caetano Veloso",
+          "released": "2000",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Gentileza",
+          "artist": "Marisa Monte",
+          "released": "2000",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
     "2001": {
       "songs": [
         {
@@ -1067,6 +1217,18 @@
           "artist": "Djavan",
           "released": "2001",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Vá Morar com o Diabo",
+          "artist": "Cássia Eller",
+          "released": "2001",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "A Sua",
+          "artist": "Marisa Monte",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -1141,6 +1303,18 @@
           "artist": "Maria Rita",
           "released": "2003",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Você Não Me Ensinou a Te Esquecer",
+          "artist": "Caetano Veloso",
+          "released": "2003",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Uma Louca Tempestade",
+          "artist": "Ana Carolina",
+          "released": "2003",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -1175,6 +1349,64 @@
           "artist": "Marisa Monte",
           "released": "2006",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Carvão",
+          "artist": "Ana Carolina",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "O Bonde do Dom",
+          "artist": "Marisa Monte",
+          "released": "2006",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Não Me Arrependo",
+          "artist": "Caetano Veloso",
+          "released": "2006",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Ainda Bem",
+          "artist": "Vanessa da Mata",
+          "released": "2007",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Boa Sorte / Good Luck",
+          "artist": "Vanessa da Mata & Ben Harper",
+          "released": "2007",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Burguesinha",
+          "artist": "Seu Jorge",
+          "released": "2007",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Ela Une Todas as Coisas",
+          "artist": "Jorge Vercillo",
+          "released": "2007",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Mina do Condomínio",
+          "artist": "Seu Jorge",
+          "released": "2007",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Vermelho",
+          "artist": "Vanessa da Mata",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -1209,6 +1441,212 @@
           "artist": "Maria Gadú",
           "released": "2009",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Entreolhares (The Way You're Looking at Me)",
+          "artist": "Ana Carolina",
+          "released": "2009",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Mais que a Mim",
+          "artist": "Ana Carolina & Maria Gadú",
+          "released": "2009",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Ainda Bem",
+          "artist": "Marisa Monte",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Problemas",
+          "artist": "Ana Carolina",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Axé Acappella",
+          "artist": "Maria Gadú",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Depois",
+          "artist": "Marisa Monte",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "As Palavras",
+          "artist": "Vanessa da Mata",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Querido Diário",
+          "artist": "Chico Buarque",
+          "released": "2011",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Mais Perfumado",
+          "artist": "Adriana Calcanhotto",
+          "released": "2011",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "A Doida",
+          "artist": "Seu Jorge",
+          "released": "2012",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Vive",
+          "artist": "Djavan & Maria Bethânia",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Um Abraçaço",
+          "artist": "Caetano Veloso",
+          "released": "2012",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Bangalô",
+          "artist": "Djavan",
+          "released": "2012",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Verdade, uma Ilusão",
+          "artist": "Marisa Monte",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Música Inédita",
+          "artist": "Tiago Iorc & Maria Gadú",
+          "released": "2013",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Quando Bate Aquela Saudade",
+          "artist": "Rubel",
+          "released": "2013",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Combustível",
+          "artist": "Ana Carolina",
+          "released": "2013",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Fotografia",
+          "artist": "Vanessa da Mata",
+          "released": "2013",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Forasteiro",
+          "artist": "Tiago Iorc & Silva",
+          "released": "2013",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Segue o Som",
+          "artist": "Vanessa da Mata",
+          "released": "2014",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "A Noite",
+          "artist": "Tiê",
+          "released": "2014",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mais Ninguém",
+          "artist": "Banda do Mar",
+          "released": "2014",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Ninguém É Igual a Ninguém (Desilusão)",
+          "artist": "Vanessa da Mata",
+          "released": "2014",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Maledeto",
+          "artist": "Djavan",
+          "released": "2014",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Coisa Linda",
+          "artist": "Tiago Iorc",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Zero",
+          "artist": "Liniker e os Caramelows",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Alexandria",
+          "artist": "Tiago Iorc",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vidas pra Contar",
+          "artist": "Djavan",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Maria da Vila Matilde",
+          "artist": "Elza Soares",
+          "released": "2015",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Obloco",
+          "artist": "Maria Gadú",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Simples Assim",
+          "artist": "Lenine",
+          "released": "2015",
+          "fonte": "Grammy Latino / conhecimento"
         }
       ]
     },
@@ -1249,6 +1687,114 @@
           "artist": "Tribalistas",
           "released": "2017-08",
           "fonte": "Spotify"
+        },
+        {
+          "title": "As Caravanas",
+          "artist": "Chico Buarque",
+          "released": "2017",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Pra Me Refazer",
+          "artist": "Sandy & Anavitória",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Clareiamô",
+          "artist": "Anavitória & Saulo",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vesúvio",
+          "artist": "Djavan",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Lava",
+          "artist": "Liniker e os Caramelows",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Partilhar",
+          "artist": "Rubel",
+          "released": "2018",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Desconstrução",
+          "artist": "Tiago Iorc",
+          "released": "2019",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Pupila",
+          "artist": "Anavitória & Vitor Kley",
+          "released": "2019",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Perdoa",
+          "artist": "Anavitória",
+          "released": "2019",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Mundo Líquido",
+          "artist": "Maria Gadú",
+          "released": "2019",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Etérea",
+          "artist": "Criolo",
+          "released": "2019",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Você pra Sempre em Mim",
+          "artist": "Tiago Iorc",
+          "released": "2020",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Me Conta da Tua Janela",
+          "artist": "Anavitória",
+          "released": "2020",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Psiu",
+          "artist": "Liniker",
+          "released": "2020",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Espera a Primavera",
+          "artist": "Nando Reis",
+          "released": "2020",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Amores e Flores",
+          "artist": "Melim",
+          "released": "2020",
+          "fonte": "Grammy Latino / conhecimento"
         }
       ]
     },
@@ -1283,6 +1829,92 @@
           "artist": "Marisa Monte",
           "released": "2021",
           "fonte": "Spotify"
+        },
+        {
+          "title": "Me Toca",
+          "artist": "Marina Sena",
+          "released": "2021",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vento Sardo",
+          "artist": "Marisa Monte & Jorge Drexler",
+          "released": "2021",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Meu Coco",
+          "artist": "Caetano Veloso",
+          "released": "2021",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Tudo o Que a Fé Pode Tocar",
+          "artist": "Tiago Iorc",
+          "released": "2022",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Num Mundo de Paz",
+          "artist": "Djavan",
+          "released": "2022",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Que Tal um Samba?",
+          "artist": "Chico Buarque & Hamilton de Holanda",
+          "released": "2022",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Iluminado",
+          "artist": "Djavan",
+          "released": "2022",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Algoritmo Íntimo",
+          "artist": "Criolo & Ney Matogrosso",
+          "released": "2022",
+          "fonte": "Grammy Latino / conhecimento"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Tudo",
+          "artist": "Liniker",
+          "released": "2024",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Caju",
+          "artist": "Liniker",
+          "released": "2024",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Veludo Marrom",
+          "artist": "Liniker",
+          "released": "2024",
+          "fonte": "Grammy Latino / conhecimento"
+        },
+        {
+          "title": "Numa Ilha",
+          "artist": "Marina Sena",
+          "released": "2024",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Ao Teu Lado",
+          "artist": "Liniker",
+          "released": "2024",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     }

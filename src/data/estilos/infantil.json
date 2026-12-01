@@ -82,6 +82,40 @@
         }
       ]
     },
+    "1982": {
+      "songs": [
+        {
+          "title": "A Galinha Magricela",
+          "artist": "Turma do Balão Mágico",
+          "released": "1982",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Baile dos Passarinhos",
+          "artist": "Turma do Balão Mágico",
+          "released": "1982",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Trenzinho",
+          "artist": "Turma do Balão Mágico",
+          "released": "1982",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Charleston",
+          "artist": "Turma do Balão Mágico",
+          "released": "1982",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tem Gato na Tuba",
+          "artist": "Turma do Balão Mágico",
+          "released": "1982",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
     "1983": {
       "songs": [
         {
@@ -112,6 +146,122 @@
           "title": "Juntos",
           "artist": "Turma do Balão Mágico & Baby Consuelo",
           "released": "1983",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Ai! Meu Nariz",
+          "artist": "Turma do Balão Mágico",
+          "released": "1983",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Mãe-Iê",
+          "artist": "Turma do Balão Mágico",
+          "released": "1983",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Amigo e Companheiro",
+          "artist": "Turma do Balão Mágico",
+          "released": "1983",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Amigos do Peito",
+          "artist": "Turma do Balão Mágico",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "É Tão Lindo",
+          "artist": "Turma do Balão Mágico & Roberto Carlos",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Lápis de Cor",
+          "artist": "Xuxa",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Se Enamora",
+          "artist": "Turma do Balão Mágico",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Carrossel de Esperança",
+          "artist": "Trem da Alegria",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Me Dá um Dinheirinho",
+          "artist": "Turma do Balão Mágico",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "É de Chocolate",
+          "artist": "Trem da Alegria",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quadrinhas e um Refrão",
+          "artist": "Turma do Balão Mágico",
+          "released": "1984",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Uni, Duni, Tê",
+          "artist": "Trem da Alegria",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Barato Bom É da Barata",
+          "artist": "Turma do Balão Mágico",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Caderno",
+          "artist": "Xuxa",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tic Tac",
+          "artist": "Turma do Balão Mágico",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Dona Felicidade",
+          "artist": "Trem da Alegria",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Não Dá pra Parar a Música",
+          "artist": "Turma do Balão Mágico",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Chega Mais um Pouco",
+          "artist": "Turma do Balão Mágico",
+          "released": "1985",
           "fonte": "Wikipedia"
         }
       ]
@@ -163,6 +313,18 @@
         {
           "title": "Tic-Tac do Amor",
           "artist": "Trem da Alegria",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Roda Roda Pião",
+          "artist": "Turma do Balão Mágico",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Turma da Xuxa",
+          "artist": "Xuxa",
           "released": "1986",
           "fonte": "Wikipedia"
         }
@@ -321,6 +483,18 @@
           "artist": "Trem da Alegria",
           "released": "1989",
           "fonte": "Wikipedia"
+        },
+        {
+          "title": "Macarrone",
+          "artist": "Trem da Alegria",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Coração Encantado",
+          "artist": "Angélica",
+          "released": "1989",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -354,6 +528,356 @@
           "title": "Lambada da Alegria",
           "artist": "Trem da Alegria",
           "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Lambada Danada",
+          "artist": "Trem da Alegria",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Ooh La La (Eu Vou Ganhar Você)",
+          "artist": "Angélica",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Amigo Planeta",
+          "artist": "Turma do Balão Mágico",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "O Xou da Xuxa Começou",
+          "artist": "Xuxa",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Maria Chiquinha",
+          "artist": "Sandy & Junior",
+          "released": "1991",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dança do Coco",
+          "artist": "Xuxa",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Marquei um X",
+          "artist": "Xuxa",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Lobisomem",
+          "artist": "Trem da Alegria",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Aniversário do Tatu",
+          "artist": "Sandy & Junior",
+          "released": "1991",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Novo Planeta",
+          "artist": "Xuxa",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tartaruga Ninja",
+          "artist": "Trem da Alegria",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "É de Chocolate",
+          "artist": "Xuxa",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pop Pop",
+          "artist": "Eliana",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pipoca",
+          "artist": "Xuxa",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jogo da Rima",
+          "artist": "Xuxa",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Grito de Guerra",
+          "artist": "Xuxa",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Brasileira",
+          "artist": "Xuxa",
+          "released": "1994",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Olha o Passarinho",
+          "artist": "Eliana",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Melocoton",
+          "artist": "Eliana",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Borboletinha",
+          "artist": "Eliana",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Salada Mista",
+          "artist": "Xuxa",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Ritmos",
+          "artist": "Xuxa",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Valeu",
+          "artist": "Xuxa",
+          "released": "1995",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "A Dança dos Bichos",
+          "artist": "Eliana",
+          "released": "1996",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tô de Bem com a Vida",
+          "artist": "Xuxa",
+          "released": "1996",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Xuxaxé",
+          "artist": "Xuxa",
+          "released": "1996",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Huppa-Hule",
+          "artist": "Xuxa",
+          "released": "1996",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quadrilha Brasileira",
+          "artist": "Xuxa",
+          "released": "1996",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Libera Geral",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Planeta Xuxa",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Serenata do Grilo",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Amarelinha",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Eu Tô Feliz",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Festa do Interior",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Xuxalelê",
+          "artist": "Xuxa",
+          "released": "1997",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Só o Nosso Amor",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pagoxu",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Planeta Vira, Vira",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Efeito Dominó",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Giro do Planeta",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Batatinha Bem Quentinha",
+          "artist": "Xuxa",
+          "released": "1999",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "A Barata",
+          "artist": "Galinha Pintadinha",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tumbalacatumba",
+          "artist": "Xuxa",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Dez Indiozinhos",
+          "artist": "Galinha Pintadinha",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Marcha Soldado",
+          "artist": "Galinha Pintadinha",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Escravos de Jó",
+          "artist": "Galinha Pintadinha",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Olha a Música",
+          "artist": "Xuxa",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Atirei o Pau no Gato",
+          "artist": "Galinha Pintadinha",
+          "released": "2010-07",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Sapo Cururu",
+          "artist": "Galinha Pintadinha",
+          "released": "2010-07",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Alecrim Dourado",
+          "artist": "Galinha Pintadinha",
+          "released": "2010-07",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Se Essa Rua Fosse Minha",
+          "artist": "Galinha Pintadinha",
+          "released": "2010-07",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Choco Chocolate",
+          "artist": "Xuxa",
+          "released": "2010-08",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Dança do Pinguim",
+          "artist": "Xuxa",
+          "released": "2010-08",
           "fonte": "Wikipedia"
         }
       ]

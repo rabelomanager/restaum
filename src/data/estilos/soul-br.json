@@ -267,6 +267,98 @@
           "artist": "Tim Maia",
           "released": "1978",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Pais e Filhos",
+          "artist": "Tim Maia",
+          "released": "1978",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Gafieira Universal",
+          "artist": "Banda Black Rio",
+          "released": "1978",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Marrom Glacê",
+          "artist": "Ronaldo Resedá",
+          "released": "1979",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Reencontro",
+          "artist": "Tim Maia",
+          "released": "1979",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Lábios de Mel",
+          "artist": "Tim Maia",
+          "released": "1979",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Boogie Esperto",
+          "artist": "Tim Maia",
+          "released": "1979",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Salve Simpatia",
+          "artist": "Jorge Ben",
+          "released": "1979",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Do Leme ao Pontal",
+          "artist": "Tim Maia",
+          "released": "1986",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Retratos e Canções",
+          "artist": "Sandra de Sá",
+          "released": "1986",
+          "fonte": "Wikipedia / Qobuz"
+        },
+        {
+          "title": "Solidão",
+          "artist": "Sandra de Sá",
+          "released": "1986",
+          "fonte": "Wikipedia / Qobuz"
+        },
+        {
+          "title": "Telefone",
+          "artist": "Tim Maia",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Joga Fora",
+          "artist": "Sandra de Sá",
+          "released": "1986",
+          "fonte": "Qobuz"
+        },
+        {
+          "title": "Pede a Ela",
+          "artist": "Tim Maia",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Uma Estrela a Mais",
+          "artist": "Tim Maia",
+          "released": "1986",
+          "fonte": "Wikipedia"
         }
       ]
     }

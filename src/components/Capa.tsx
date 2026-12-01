@@ -1,6 +1,6 @@
 "use client";
 
-import type { Musica } from "@/lib/catalogo";
+import type { Musica } from "@/lib/tipos";
 import { alternarPrevia, useFaixa, usePlayer } from "@/lib/faixa";
 import { Icone } from "./Icone";
 

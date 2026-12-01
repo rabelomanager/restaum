@@ -2,6 +2,154 @@
   "genero": "pagode",
   "origem": "brasil",
   "anos": {
+    "1985": {
+      "songs": [
+        {
+          "title": "Bagaço da Laranja",
+          "artist": "Jovelina Pérola Negra",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Feirinha da Pavuna",
+          "artist": "Jovelina Pérola Negra",
+          "released": "1985",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Parabéns pra Você",
+          "artist": "Fundo de Quintal",
+          "released": "1985",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "Divina Luz (Clareou)",
+          "artist": "Fundo de Quintal",
+          "released": "1985",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "Poesia de Nós Dois",
+          "artist": "Fundo de Quintal",
+          "released": "1985",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "E Eu Não Fui Convidado",
+          "artist": "Fundo de Quintal",
+          "released": "1985",
+          "fonte": "Discogs (tracklist)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Só pra Contrariar",
+          "artist": "Fundo de Quintal",
+          "released": "1986",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "O Mapa da Mina",
+          "artist": "Fundo de Quintal",
+          "released": "1986",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "Mais uma Aventura",
+          "artist": "Fundo de Quintal",
+          "released": "1986",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "Ô Irene",
+          "artist": "Fundo de Quintal",
+          "released": "1986",
+          "fonte": "Discogs (tracklist)"
+        },
+        {
+          "title": "Primeira Dama",
+          "artist": "Fundo de Quintal",
+          "released": "1986",
+          "fonte": "Discogs (tracklist)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Cheia de Manias",
+          "artist": "Raça Negra",
+          "released": "1991",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Cigana",
+          "artist": "Raça Negra",
+          "released": "1991",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Caroline",
+          "artist": "Raça Negra",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quero Ver Você Chorar",
+          "artist": "Raça Negra",
+          "released": "1991",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Somente Você",
+          "artist": "Raça Negra",
+          "released": "1991",
+          "fonte": "Letras (discografia)"
+        },
+        {
+          "title": "Seja Mais Você",
+          "artist": "Grupo Raça",
+          "released": "1991",
+          "fonte": "maistocadas.mus.br"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "É o Amor",
+          "artist": "Raça Negra",
+          "released": "1992",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Teu Chamego",
+          "artist": "Raça Negra",
+          "released": "1992",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jeito de Seduzir",
+          "artist": "Negritude Júnior",
+          "released": "1992",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Feito pra Você",
+          "artist": "Grupo Raça",
+          "released": "1992",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Será",
+          "artist": "Raça Negra",
+          "released": "1992",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
     "1993": {
       "songs": [
         {
@@ -45,6 +193,24 @@
           "artist": "Art Popular",
           "released": "1993",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Tô Legal",
+          "artist": "Grupo Raça",
+          "released": "1993",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Amor Impossível",
+          "artist": "Raça Negra",
+          "released": "1993",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Carência",
+          "artist": "Raça Negra",
+          "released": "1993",
+          "fonte": "maistocadas.mus.br"
         }
       ]
     },
@@ -103,6 +269,12 @@
           "artist": "Exaltasamba",
           "released": "1994",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Lá Vem o Negão",
+          "artist": "Cravo e Canela",
+          "released": "1994",
+          "fonte": "maistocadas.mus.br"
         }
       ]
     },
@@ -292,6 +464,70 @@
         }
       ]
     },
+    "1998": {
+      "songs": [
+        {
+          "title": "Inaraí",
+          "artist": "Katinguelê",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Cartão Postal",
+          "artist": "Exaltasamba",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Pagode da Amarelinha",
+          "artist": "Art Popular",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Mundo de Oz",
+          "artist": "Soweto",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Preciso Dar um Tempo",
+          "artist": "Raça Negra",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Só no Sapatinho",
+          "artist": "SNS",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Maçã do Amor",
+          "artist": "Soweto",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Desliga e Vem",
+          "artist": "Exaltasamba",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Tô Dentro, Tô Fora",
+          "artist": "Os Morenos",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Pertinho",
+          "artist": "Katinguelê",
+          "released": "1998",
+          "fonte": "maistocadas.mus.br"
+        }
+      ]
+    },
     "1999": {
       "songs": [
         {
@@ -329,6 +565,30 @@
           "artist": "Só Pra Contrariar",
           "released": "1999",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Mina de Fé",
+          "artist": "Os Morenos",
+          "released": "1999",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Pela Vida Inteira",
+          "artist": "Kiloucura",
+          "released": "1999",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Nunca Vou Deixar Você",
+          "artist": "Karametade",
+          "released": "1999",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Não Foi à Toa",
+          "artist": "Soweto",
+          "released": "1999",
+          "fonte": "maistocadas.mus.br"
         }
       ]
     },
@@ -427,6 +687,36 @@
           "artist": "Exaltasamba & Zeca Pagodinho",
           "released": "2001",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Faça o Que Eu Digo",
+          "artist": "Exaltasamba",
+          "released": "2001",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Tua Cara",
+          "artist": "Vavá",
+          "released": "2001",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Idem",
+          "artist": "Pixote",
+          "released": "2001",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Um Dia pra Nós Dois",
+          "artist": "Os Travessos",
+          "released": "2001",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Beijando",
+          "artist": "Grupo Gamação",
+          "released": "2001",
+          "fonte": "maistocadas.mus.br"
         }
       ]
     },
@@ -467,6 +757,18 @@
           "artist": "Art Popular",
           "released": "2002",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "O Grande Amor da Minha Vida (Convite de Casamento)",
+          "artist": "Vavá",
+          "released": "2002",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Grades do Coração",
+          "artist": "Grupo Revelação",
+          "released": "2002",
+          "fonte": "maistocadas.mus.br"
         }
       ]
     },
@@ -507,6 +809,220 @@
           "artist": "Só Pra Contrariar",
           "released": "2003",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Nada de Pensar em Despedida",
+          "artist": "Sorriso Maroto",
+          "released": "2003",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Me Espera",
+          "artist": "Sorriso Maroto",
+          "released": "2003",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Alô",
+          "artist": "Os Travessos",
+          "released": "2003",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Tá Doendo Demais Essa Saudade",
+          "artist": "Art Popular",
+          "released": "2003",
+          "fonte": "maistocadas.mus.br"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Talvez",
+          "artist": "Grupo Revelação",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Horizonte de Emoção",
+          "artist": "Grupo Revelação",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Shortinho Saint Tropez",
+          "artist": "Bokaloka",
+          "released": "2004",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Diz Que Quer Ficar",
+          "artist": "Sorriso Maroto",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jogo de Sedução",
+          "artist": "Grupo Revelação",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Eternamente Feliz",
+          "artist": "Art Popular",
+          "released": "2004",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Cadê Você",
+          "artist": "Sorriso Maroto",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Altas Horas",
+          "artist": "Grupo Revelação",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Me Olha nos Olhos",
+          "artist": "Sorriso Maroto",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Compasso do Amor",
+          "artist": "Grupo Revelação",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Duvido",
+          "artist": "Bokaloka",
+          "released": "2005",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Inconformado",
+          "artist": "Exaltasamba",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Disfarça",
+          "artist": "Sorriso Maroto",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Verdadeira Paixão",
+          "artist": "Grupo Revelação",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Me Apaixonei pela Pessoa Errada",
+          "artist": "Exaltasamba",
+          "released": "2007",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Livre pra Voar",
+          "artist": "Exaltasamba",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tenho Medo",
+          "artist": "Sorriso Maroto",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Baixa Essa Guarda",
+          "artist": "Grupo Revelação",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Em Suas Mãos",
+          "artist": "Sorriso Maroto",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Pureza da Flor",
+          "artist": "Grupo Revelação",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Que Tinha de Dar",
+          "artist": "Sorriso Maroto",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Capaz de Tudo",
+          "artist": "Grupo Revelação",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Faz Assim",
+          "artist": "Sorriso Maroto",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Nuvens de Algodão",
+          "artist": "Exaltasamba",
+          "released": "2008",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Medo de Amar",
+          "artist": "Jeito Moleque",
+          "released": "2008",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Anjo Meu",
+          "artist": "Exaltasamba",
+          "released": "2008",
+          "fonte": "maistocadas.mus.br"
+        },
+        {
+          "title": "Aventureiro",
+          "artist": "Grupo Revelação",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Fica Combinado Assim",
+          "artist": "Sorriso Maroto",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Primeira Namorada",
+          "artist": "Sorriso Maroto",
+          "released": "2008",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -541,6 +1057,24 @@
           "artist": "Grupo Revelação",
           "released": "2009",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Valeu",
+          "artist": "Exaltasamba",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quando Ela Souber",
+          "artist": "Turma do Pagode",
+          "released": "2009",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Abandonado",
+          "artist": "Exaltasamba",
+          "released": "2009",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -575,6 +1109,24 @@
           "artist": "Sorriso Maroto",
           "released": "2010",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Camisa 10",
+          "artist": "Turma do Pagode",
+          "released": "2010",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Coração Blindado",
+          "artist": "Grupo Revelação",
+          "released": "2010",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Saudade do Amor",
+          "artist": "Grupo Revelação",
+          "released": "2010",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -673,6 +1225,12 @@
           "artist": "Péricles",
           "released": "2012",
           "fonte": "Billboard Brasil Hot 100 Airplay"
+        },
+        {
+          "title": "Lancinho",
+          "artist": "Turma do Pagode",
+          "released": "2012",
+          "fonte": "Wikipedia (discografia)"
         }
       ]
     },
@@ -719,6 +1277,18 @@
           "artist": "Péricles",
           "released": "2013",
           "fonte": "Billboard Brasil Hot 100 Airplay"
+        },
+        {
+          "title": "A Gente Tem Tudo a Ver",
+          "artist": "Turma do Pagode",
+          "released": "2013",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Horário de Verão",
+          "artist": "Turma do Pagode",
+          "released": "2013",
+          "fonte": "Wikipedia (discografia)"
         }
       ]
     },
@@ -905,6 +1475,12 @@
           "artist": "Péricles",
           "released": "2016",
           "fonte": "Billboard Brasil Hot 100 Airplay"
+        },
+        {
+          "title": "Deixa em Off",
+          "artist": "Turma do Pagode",
+          "released": "2016",
+          "fonte": "Wikipedia (discografia)"
         }
       ]
     },
@@ -1091,6 +1667,12 @@
           "artist": "Sorriso Maroto",
           "released": "2019",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Muito Cedo",
+          "artist": "Turma do Pagode",
+          "released": "2019",
+          "fonte": "Wikipedia (discografia)"
         }
       ]
     },
@@ -1141,6 +1723,12 @@
         {
           "title": "Balanço do Meu Coração",
           "artist": "Grupo Revelação",
+          "released": "2020",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "O Brasil Tem Que Ver",
+          "artist": "Turma do Pagode & Kevinho",
           "released": "2020",
           "fonte": "Wikipedia (discografia)"
         }
@@ -1241,6 +1829,52 @@
           "artist": "Thiaguinho",
           "released": "2022",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Me Perdoa",
+          "artist": "Ferrugem & Iza",
+          "released": "2022-09",
+          "fonte": "Metrópoles"
+        },
+        {
+          "title": "Saudade na Terra",
+          "artist": "Grupo Menos É Mais",
+          "released": "2022-12",
+          "fonte": "Jornal de Brasília"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Lapada Dela",
+          "artist": "Grupo Menos É Mais & Matheus Fernandes",
+          "released": "2023-01",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Diferentão",
+          "artist": "Dilsinho",
+          "released": "2023-02",
+          "fonte": "Diário do Nordeste"
+        },
+        {
+          "title": "Interessante",
+          "artist": "Ferrugem",
+          "released": "2023-05",
+          "fonte": "CNN Brasil (top 2023)"
+        },
+        {
+          "title": "Ninguém Merece Amar Sozinho",
+          "artist": "Sorriso Maroto & Ludmilla",
+          "released": "2023",
+          "fonte": "CNN Brasil (top 2023)"
+        },
+        {
+          "title": "Segredos",
+          "artist": "Sorriso Maroto",
+          "released": "2023",
+          "fonte": "CNN Brasil (top 2023)"
         }
       ]
     },
@@ -1293,6 +1927,46 @@
           "artist": "Só Pra Contrariar",
           "released": "2024",
           "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "P do Pecado",
+          "artist": "Grupo Menos É Mais & Simone Mendes",
+          "released": "2025",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Coração Partido (Corazón Partío)",
+          "artist": "Grupo Menos É Mais",
+          "released": "2025",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Apagar (Fundo Raso)",
+          "artist": "Ferrugem",
+          "released": "2025",
+          "fonte": "Prêmio Multishow 2025"
+        },
+        {
+          "title": "Duvido",
+          "artist": "Turma do Pagode, Ferrugem & Mumuzinho",
+          "released": "2025",
+          "fonte": "Prêmio Multishow 2025"
+        },
+        {
+          "title": "Fica com Deus",
+          "artist": "Yan & Sorriso Maroto",
+          "released": "2025",
+          "fonte": "Prêmio Multishow 2025"
+        },
+        {
+          "title": "Pela Última Vez",
+          "artist": "Grupo Menos É Mais & Nattan",
+          "released": "2025",
+          "fonte": "Prêmio Multishow 2025"
         }
       ]
     }

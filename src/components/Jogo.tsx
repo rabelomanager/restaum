@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { getModulo, musicasPorAno, type Musica } from "@/lib/catalogo";
+import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import { carregarFaixa, pausarPrevia } from "@/lib/faixa";
 import {
@@ -18,9 +18,9 @@ import { modoOnline, totaisDoAno, votar, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 
-export function Jogo({ modulo, anoInicial }: { modulo: string; anoInicial: number | null }) {
+export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; musicas: Musica[]; anoInicial: number | null }) {
   const router = useRouter();
-  const porAno = useMemo(() => musicasPorAno(getModulo(modulo)!), [modulo]);
+  const porAno = useMemo(() => agruparPorAno(todas), [todas]);
   const anos = useMemo(() => [...porAno.keys()], [porAno]);
 
   const [ano, setAno] = useState<number>(anoInicial && porAno.has(anoInicial) ? anoInicial : anos[0]);

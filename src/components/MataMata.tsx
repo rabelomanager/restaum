@@ -1,15 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { getMusica, type Musica } from "@/lib/catalogo";
+import { useEffect, useMemo, useState } from "react";
+import type { Musica } from "@/lib/tipos";
 import { pausarPrevia } from "@/lib/faixa";
 import { nomeGenero } from "@/lib/generos";
 import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMata as MM } from "@/lib/progresso";
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
-import { CabecalhoTela } from "./Moldura";
+import { CabecalhoTela } from "./CabecalhoTela";
 
 function embaralhar<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -33,7 +33,9 @@ function novoMataMata(ids: string[]): MM {
   return { rodadas: [montarRodada(embaralhar(ids))] };
 }
 
-export function MataMata({ modulo }: { modulo: string }) {
+export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[] }) {
+  const porId = useMemo(() => new Map(musicas.map((m) => [m.id, m])), [musicas]);
+  const getMusica = (id: string) => porId.get(id);
   const [mm, setMm] = useState<MM | null>(null);
   const [escolhas, setEscolhas] = useState<string[] | null>(null);
   const [ranking, setRanking] = useState<{ musica_id: string; vitorias: number }[] | null>(null);
@@ -42,7 +44,7 @@ export function MataMata({ modulo }: { modulo: string }) {
     const ids = Object.entries(lerProgresso(modulo).escolhas)
       .sort((a, b) => Number(a[0]) - Number(b[0]))
       .map(([, id]) => id)
-      .filter((id) => getMusica(id));
+      .filter((id) => porId.has(id));
     let atual = lerMataMata(modulo);
     if (ids.length >= 2 && !atual) {
       atual = novoMataMata(ids);
@@ -53,7 +55,7 @@ export function MataMata({ modulo }: { modulo: string }) {
     setMm(atual);
     /* eslint-enable react-hooks/set-state-in-effect */
     rankingMataMata(modulo).then(setRanking);
-  }, [modulo]);
+  }, [modulo, porId]);
 
   async function escolher(vencedor: string) {
     if (!mm) return;
@@ -207,9 +209,9 @@ export function MataMata({ modulo }: { modulo: string }) {
                     <ul className="flex flex-col gap-1.5">
                       {feitos.map((c, j) => (
                         <li key={j} className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-[13px]">
-                          <Lado id={c.a} venceu={c.vencedor === c.a} />
+                          <Lado m={getMusica(c.a)} venceu={c.vencedor === c.a} />
                           <span className="text-texto-3">vs</span>
-                          <Lado id={c.b!} venceu={c.vencedor === c.b} />
+                          <Lado m={getMusica(c.b!)} venceu={c.vencedor === c.b} />
                         </li>
                       ))}
                     </ul>
@@ -240,8 +242,7 @@ function Lutador({ musica, aoEscolher }: { musica: Musica; aoEscolher: () => voi
   );
 }
 
-function Lado({ id, venceu }: { id: string; venceu: boolean }) {
-  const m = getMusica(id);
+function Lado({ m, venceu }: { m: Musica | undefined; venceu: boolean }) {
   if (!m) return <span />;
   return (
     <span className={`flex min-w-0 items-center gap-1 ${venceu ? "text-texto" : "text-texto-3 line-through"}`}>

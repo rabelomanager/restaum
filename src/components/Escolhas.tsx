@@ -2,17 +2,17 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { getModulo, getMusica, musicasPorAno, type Musica } from "@/lib/catalogo";
+import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import { anosSelecionados, lerProgresso } from "@/lib/progresso";
 import { iniciarExportacaoSpotify, spotifyConfigurado } from "@/lib/spotify";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
-import { CabecalhoTela } from "./Moldura";
+import { CabecalhoTela } from "./CabecalhoTela";
 
-export function Escolhas({ modulo }: { modulo: string }) {
-  const mod = getModulo(modulo)!;
-  const todosAnos = useMemo(() => [...musicasPorAno(mod).keys()], [mod]);
+export function Escolhas({ modulo, nome, musicas }: { modulo: string; nome: string; musicas: Musica[] }) {
+  const todosAnos = useMemo(() => [...agruparPorAno(musicas).keys()], [musicas]);
+  const porId = useMemo(() => new Map(musicas.map((m) => [m.id, m])), [musicas]);
   const [escolhas, setEscolhas] = useState<Musica[] | null>(null);
   const [decadas, setDecadas] = useState<number[] | null>(null);
   const anos = anosSelecionados(todosAnos, decadas);
@@ -24,17 +24,17 @@ export function Escolhas({ modulo }: { modulo: string }) {
     setEscolhas(
       Object.entries(p.escolhas)
         .sort((a, b) => Number(a[0]) - Number(b[0]))
-        .map(([, id]) => getMusica(id))
+        .map(([, id]) => porId.get(id))
         .filter((m): m is Musica => Boolean(m)),
     );
     /* eslint-enable react-hooks/set-state-in-effect */
-  }, [modulo]);
+  }, [modulo, porId]);
 
   if (!escolhas) return null;
 
   return (
     <main className="flex flex-1 flex-col pb-32">
-      <CabecalhoTela voltar={`/${modulo}`} titulo="Suas escolhas" subtitulo={`${mod.nome} · ${escolhas.length}/${anos.length} anos`} />
+      <CabecalhoTela voltar={`/${modulo}`} titulo="Suas escolhas" subtitulo={`${nome} · ${escolhas.length}/${anos.length} anos`} />
 
       <div className="mx-auto w-full max-w-5xl px-4">
         {escolhas.length === 0 ? (
@@ -67,7 +67,7 @@ export function Escolhas({ modulo }: { modulo: string }) {
                 </li>
               ))}
             </ul>
-            <ExportarPlaylist modulo={modulo} nomeModulo={mod.nome} musicas={escolhas} />
+            <ExportarPlaylist modulo={modulo} nomeModulo={nome} musicas={escolhas} />
           </div>
         )}
       </div>

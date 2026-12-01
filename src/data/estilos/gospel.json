@@ -2,6 +2,108 @@
   "genero": "gospel",
   "origem": "brasil",
   "anos": {
+    "2005": {
+      "songs": [
+        {
+          "title": "Deus de Promessas",
+          "artist": "Toque no Altar",
+          "released": "2005-03",
+          "fonte": "Letras / Qobuz"
+        },
+        {
+          "title": "Ainda Existe Uma Cruz",
+          "artist": "Diante do Trono",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quero Seguir-Te",
+          "artist": "Diante do Trono",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Coração Todo Teu",
+          "artist": "Diante do Trono",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Abundante Chuva",
+          "artist": "Fernandinho",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Cordeiro e Leão",
+          "artist": "Diante do Trono",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Marca da Promessa",
+          "artist": "Trazendo a Arca",
+          "released": "2007",
+          "fonte": "Troféu Talento 2008 / conhecimento"
+        },
+        {
+          "title": "Caminho de Milagres",
+          "artist": "Aline Barros",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Mais Que Vencedor",
+          "artist": "Diante do Trono",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Sede de Justiça",
+          "artist": "Fernandinho",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Faz um Milagre em Mim",
+          "artist": "Regis Danese",
+          "released": "2008-07",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Sabor de Mel",
+          "artist": "Damares",
+          "released": "2008",
+          "fonte": "Qobuz"
+        },
+        {
+          "title": "A Canção do Amor",
+          "artist": "Diante do Trono",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Apocalipse",
+          "artist": "Damares",
+          "released": "2008",
+          "fonte": "Qobuz"
+        },
+        {
+          "title": "Porque Te Amo",
+          "artist": "Diante do Trono",
+          "released": "2008",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
     "2009": {
       "songs": [
         {
@@ -32,6 +134,46 @@
           "title": "Arde Outra Vez",
           "artist": "Thalles Roberto",
           "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Encontro das Águas",
+          "artist": "Diante do Trono",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Diamante",
+          "artist": "Damares",
+          "released": "2010",
+          "fonte": "Qobuz / Troféu Promessas 2011"
+        },
+        {
+          "title": "Um Novo Vencedor",
+          "artist": "Damares",
+          "released": "2010",
+          "fonte": "Troféu Promessas 2011"
+        },
+        {
+          "title": "Pavão Pavãozinho",
+          "artist": "Fernanda Brum",
+          "released": "2010",
+          "fonte": "Troféu Promessas 2011"
+        },
+        {
+          "title": "Canção do Apocalipse",
+          "artist": "Diante do Trono",
+          "released": "2010",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Este É o Dia",
+          "artist": "Diante do Trono",
+          "released": "2010",
           "fonte": "Wikipedia"
         }
       ]
@@ -66,6 +208,154 @@
           "title": "Escrita pelo Dedo de Deus",
           "artist": "Thalles Roberto",
           "released": "2011",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Teus Sonhos",
+          "artist": "Fernandinho",
+          "released": "2012",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Creio",
+          "artist": "Diante do Trono",
+          "released": "2012",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Nosso Deus",
+          "artist": "Gui Rebustini",
+          "released": "2012",
+          "fonte": "Troféu Promessas 2013"
+        },
+        {
+          "title": "Canta Minh'alma",
+          "artist": "Diante do Trono",
+          "released": "2012",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jesus",
+          "artist": "Gabriela Rocha",
+          "released": "2012",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Raridade",
+          "artist": "Anderson Freire",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Maior Troféu",
+          "artist": "Damares",
+          "released": "2013-04",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Igreja Vem",
+          "artist": "Anderson Freire",
+          "released": "2013",
+          "fonte": "Grammy Latino 2013"
+        },
+        {
+          "title": "A Dracma e o Seu Dono",
+          "artist": "Damares & Thalles Roberto",
+          "released": "2013-04",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rasga os Céus",
+          "artist": "Diante do Trono",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Fogo Não Descansa",
+          "artist": "Aline Barros",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Lugar Secreto",
+          "artist": "Gabriela Rocha",
+          "released": "2018",
+          "fonte": "Wikipedia / Crowley 2018"
+        },
+        {
+          "title": "Ousado Amor",
+          "artist": "Isaias Saad",
+          "released": "2018-03",
+          "fonte": "Billboard BR"
+        },
+        {
+          "title": "Céu",
+          "artist": "Gabriela Rocha",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Eternidade",
+          "artist": "Aline Barros",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Contagem Regressiva",
+          "artist": "Anderson Freire",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Redenção",
+          "artist": "Aline Barros",
+          "released": "2018",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Todavia Me Alegrarei",
+          "artist": "Samuel Messias",
+          "released": "2019",
+          "fonte": "Apple Music / MK Music"
+        },
+        {
+          "title": "A Casa É Sua",
+          "artist": "Casa Worship",
+          "released": "2019-02",
+          "fonte": "Qobuz"
+        },
+        {
+          "title": "Autor da Vida",
+          "artist": "Aline Barros",
+          "released": "2019",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Algo Novo",
+          "artist": "Kemuel & Lukas Agustinho",
+          "released": "2019",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Outra Vez",
+          "artist": "Diante do Trono",
+          "released": "2019",
           "fonte": "Wikipedia"
         }
       ]

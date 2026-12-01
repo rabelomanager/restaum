@@ -2139,6 +2139,18 @@
           "artist": "Beyoncé",
           "released": "2014-06",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Post to Be",
+          "artist": "Omarion feat. Chris Brown & Jhené Aiko",
+          "released": "2014-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Tell 'Em",
+          "artist": "Jeremih feat. YG",
+          "released": "2014-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2191,6 +2203,18 @@
           "artist": "Leon Bridges",
           "released": "2015-02",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Back to Sleep",
+          "artist": "Chris Brown",
+          "released": "2015-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Can't Feel My Face",
+          "artist": "The Weeknd",
+          "released": "2015-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2441,6 +2465,12 @@
           "artist": "Lucky Daye",
           "released": "2019-03",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Blinding Lights",
+          "artist": "The Weeknd",
+          "released": "2019-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2627,6 +2657,12 @@
           "artist": "Brent Faiyaz",
           "released": "2022-05",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Virgo's Groove",
+          "artist": "Beyoncé",
+          "released": "2022-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2685,6 +2721,12 @@
           "artist": "Doja Cat",
           "released": "2023-09",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Moonlight",
+          "artist": "Kali Uchis",
+          "released": "2023-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2737,6 +2779,18 @@
           "artist": "Tyla",
           "released": "2024-10",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Made for Me",
+          "artist": "Muni Long",
+          "released": "2024-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Whatever She Wants",
+          "artist": "Bryson Tiller",
+          "released": "2024-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2777,6 +2831,30 @@
           "artist": "The Weeknd",
           "released": "2025-01",
           "fonte": "Spotify/Billboard YE"
+        },
+        {
+          "title": "Heart of a Woman",
+          "artist": "Summer Walker",
+          "released": "2025-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nice to Each Other",
+          "artist": "Olivia Dean",
+          "released": "2025-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Somebody Loves Me",
+          "artist": "PartyNextDoor & Drake",
+          "released": "2025-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Worst Behaviour",
+          "artist": "Kwn",
+          "released": "2025-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     }

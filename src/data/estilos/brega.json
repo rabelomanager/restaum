@@ -109,6 +109,172 @@
           "fonte": "conhecimento / Carnaval"
         }
       ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Sandra Rosa Madalena, a Cigana",
+          "artist": "Sidney Magal",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Você Não Me Ensinou a Te Esquecer",
+          "artist": "Fernando Mendes",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Tenho",
+          "artist": "Sidney Magal",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Gosto de Maçã",
+          "artist": "Wando",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Desisto",
+          "artist": "Amado Batista",
+          "released": "1978",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Temporal",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Pra Te Esquecer",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Cúmbia do Amor",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Imagino",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Chamo por Você",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Como uma Virgem",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Maridos e Esposas",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Nenê",
+          "artist": "Banda Calypso",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Acelerou",
+          "artist": "Banda Calypso",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Nessa Balada",
+          "artist": "Banda Calypso",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Louca Sedução",
+          "artist": "Banda Calypso",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Arrepiou",
+          "artist": "Banda Calypso",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Muito Além do Prazer",
+          "artist": "Banda Calypso",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Ex Mai Love",
+          "artist": "Gaby Amarantos",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Chuva",
+          "artist": "Gaby Amarantos",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Lelezinha",
+          "artist": "Banda Calypso",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Blackout",
+          "artist": "Banda Calypso",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Quem Ama Não Deixa de Amar",
+          "artist": "Banda Calypso",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Me Beija Agora",
+          "artist": "Banda Calypso",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "The End",
+          "artist": "Banda Calypso",
+          "released": "2012",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
     }
   }
 }

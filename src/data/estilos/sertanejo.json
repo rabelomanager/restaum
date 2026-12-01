@@ -2,6 +2,434 @@
   "genero": "sertanejo",
   "origem": "brasil",
   "anos": {
+    "1973": {
+      "songs": [
+        {
+          "title": "O Menino da Porteira",
+          "artist": "Sérgio Reis",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "De Longe Também Se Ama",
+          "artist": "Milionário & José Rico",
+          "released": "1973",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Filha de Jesus",
+          "artist": "João Mineiro & Marciano",
+          "released": "1973",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Inversão de Valores",
+          "artist": "Milionário & José Rico",
+          "released": "1973",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Chuvisco da Madrugada",
+          "artist": "João Mineiro & Marciano",
+          "released": "1973",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Castelo de Amor",
+          "artist": "Trio Parada Dura",
+          "released": "1975",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Ilusão Perdida",
+          "artist": "Milionário & José Rico",
+          "released": "1975",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Saudade da Minha Terra",
+          "artist": "Sérgio Reis",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dê Amor pra Quem Te Ama",
+          "artist": "Milionário & José Rico",
+          "released": "1975",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Chorarei ao Amanhecer",
+          "artist": "João Mineiro & Marciano",
+          "released": "1975",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Blusa Vermelha",
+          "artist": "Trio Parada Dura",
+          "released": "1980",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Esta Noite Como Lembrança",
+          "artist": "João Mineiro & Marciano",
+          "released": "1980",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Sincero Amor",
+          "artist": "Trio Parada Dura",
+          "released": "1980",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Avião das Nove",
+          "artist": "Trio Parada Dura",
+          "released": "1980",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Canção de um Patriota",
+          "artist": "Milionário & José Rico",
+          "released": "1980",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Fuscão Preto",
+          "artist": "Almir Rogério",
+          "released": "1981",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Amante Amada",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1981",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Último Adeus",
+          "artist": "Trio Parada Dura",
+          "released": "1981",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Aguenta Coração",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1981",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Arapuca",
+          "artist": "Trio Parada Dura",
+          "released": "1981",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Fio de Cabelo",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1982",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Amor à Três (Uma Mulher e Dois Homens)",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Luz da Minha Vida",
+          "artist": "Trio Parada Dura",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Bicho Bom É Mulher",
+          "artist": "Trio Parada Dura",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Tribunal do Amor",
+          "artist": "Milionário & José Rico",
+          "released": "1982",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Telefone Mudo",
+          "artist": "Trio Parada Dura",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Viciado em Você",
+          "artist": "João Mineiro & Marciano",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Alto Astral",
+          "artist": "Trio Parada Dura",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Quebradas da Noite",
+          "artist": "Chrystian & Ralf",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Folia de Reis",
+          "artist": "Trio Parada Dura",
+          "released": "1983",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Amante",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Amor Proibido",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Barco de Papel",
+          "artist": "Trio Parada Dura",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "As Paredes Azuis",
+          "artist": "João Mineiro & Marciano",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Noite de Tortura",
+          "artist": "Chrystian & Ralf",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Biquíni Bordô",
+          "artist": "Trio Parada Dura",
+          "released": "1984",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Matriz ou Filial",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1985",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "As Andorinhas",
+          "artist": "Trio Parada Dura",
+          "released": "1985",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Ela Chora, Chora",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1985",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Camisa Manchada",
+          "artist": "Chrystian & Ralf",
+          "released": "1985",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Passa Lá",
+          "artist": "Trio Parada Dura",
+          "released": "1985",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Se Deus Me Ouvisse",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Seu Amor Ainda É Tudo",
+          "artist": "João Mineiro & Marciano",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "São Tantas Coisas",
+          "artist": "Roberta Miranda",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Contradições",
+          "artist": "Leandro & Leonardo",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Chora Peito",
+          "artist": "Chrystian & Ralf",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Coração Quebrado",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Espinheira",
+          "artist": "Duduca & Dalvan",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Meu Dengo",
+          "artist": "Roberta Miranda",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Não Desligue o Rádio",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Estrada",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1986",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Fogão de Lenha",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1987",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vá com Deus",
+          "artist": "Roberta Miranda",
+          "released": "1987",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Meu Disfarce",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1987",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Solidão",
+          "artist": "Leandro & Leonardo",
+          "released": "1987",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Terra Tombada",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1987",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Ausência",
+          "artist": "Chrystian & Ralf",
+          "released": "1987",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Me Mata de uma Vez",
+          "artist": "Trio Parada Dura",
+          "released": "1987",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Entre Tapas e Beijos",
+          "artist": "Leandro & Leonardo",
+          "released": "1989",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "No Rancho Fundo",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Nova York",
+          "artist": "Chrystian & Ralf",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "De Coração pra Coração",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Faz um Ano",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Nascemos pra Cantar",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1989",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
     "1990": {
       "songs": [
         {
@@ -31,6 +459,30 @@
         {
           "title": "Caçador de Corações",
           "artist": "Gian & Giovani",
+          "released": "1990",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Cowboy do Asfalto",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1990",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Chalana",
+          "artist": "Almir Sater",
+          "released": "1990",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Um Violeiro Toca",
+          "artist": "Almir Sater",
+          "released": "1990",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Somos Assim",
+          "artist": "Chitãozinho & Xororó",
           "released": "1990",
           "fonte": "Wikipédia (discografia)"
         }
@@ -73,6 +525,18 @@
           "artist": "Leandro & Leonardo",
           "released": "1991",
           "fonte": "Wikipédia (Vol. 5)"
+        },
+        {
+          "title": "É Assim Que Te Amo",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1991",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Bijuteria",
+          "artist": "Chrystian & Ralf",
+          "released": "1991",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -345,6 +809,18 @@
           "artist": "Chitãozinho & Xororó",
           "released": "1996",
           "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Eu Sou Desejo, Você É Paixão",
+          "artist": "Leandro & Leonardo",
+          "released": "1996",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Coração Sertanejo",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1996",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -403,6 +879,12 @@
           "artist": "Zezé Di Camargo & Luciano",
           "released": "1997",
           "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "O Homem de Nazareth",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1997",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -449,6 +931,24 @@
           "artist": "Rick & Renner",
           "released": "1998",
           "fonte": "Wikipédia (álbum)"
+        },
+        {
+          "title": "Declaração de Amor",
+          "artist": "Daniel",
+          "released": "1998",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Deixei de Ser Cowboy por Ela",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1998",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Eu Menti",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1998",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -495,6 +995,64 @@
           "artist": "Chitãozinho & Xororó",
           "released": "1999",
           "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Pare!",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "1999",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Amor Selvagem",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "1999",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Adoro Amar Você",
+          "artist": "Daniel",
+          "released": "2000",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Tarde Demais",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Antes de Voltar pra Casa",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Seus Beijos",
+          "artist": "Daniel",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Do Jeito Que a Moçada Gosta",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Quando o Coração Se Apaixona",
+          "artist": "Daniel",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Acorrentado em Você",
+          "artist": "Bruno & Marrone",
+          "released": "2000",
+          "fonte": "Vagalume (discografia)"
         }
       ]
     },
@@ -541,6 +1099,236 @@
           "artist": "Chitãozinho & Xororó",
           "released": "2001",
           "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Seu Amor Ainda É Tudo",
+          "artist": "Bruno & Marrone",
+          "released": "2001",
+          "fonte": "Vagalume (discografia)"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "A Ferro e Fogo",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Azul",
+          "artist": "Edson & Hudson",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Preciso de um Tempo",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Causa Perdida",
+          "artist": "Chitãozinho & Xororó",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vida Minha",
+          "artist": "Daniel",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Agora Vai",
+          "artist": "Bruno & Marrone",
+          "released": "2002",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Balançou",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Galinhada",
+          "artist": "Chitãozinho & Xororó",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Pra Mudar a Minha Vida",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2003",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Deixa",
+          "artist": "Bruno & Marrone",
+          "released": "2003",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Nosso Amor É Ouro",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2003",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vai Dar Namoro",
+          "artist": "Bruno & Marrone",
+          "released": "2003",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Pra Sempre",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2003",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Vida Boa",
+          "artist": "Victor & Leo",
+          "released": "2004",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Por um Minuto",
+          "artist": "Bruno & Marrone",
+          "released": "2004",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Sinônimos",
+          "artist": "Chitãozinho & Xororó & Zé Ramalho",
+          "released": "2004",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Inevitável",
+          "artist": "Bruno & Marrone",
+          "released": "2004",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Aqui o Sistema É Bruto",
+          "artist": "Chitãozinho & Xororó",
+          "released": "2004",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Jogado na Rua",
+          "artist": "Daniel",
+          "released": "2004",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Os Amantes",
+          "artist": "Daniel",
+          "released": "2004",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Você Vai Ver",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2005",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Choram as Rosas",
+          "artist": "Bruno & Marrone",
+          "released": "2005",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Fui Eu",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2005",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Galera Coração",
+          "artist": "Edson & Hudson",
+          "released": "2005",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Por um Gole a Mais",
+          "artist": "Bruno & Marrone",
+          "released": "2005",
+          "fonte": "Vagalume (discografia)"
+        },
+        {
+          "title": "Átomos",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2005",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Leilão",
+          "artist": "César Menotti & Fabiano",
+          "released": "2006",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
+          "title": "Vida Marvada",
+          "artist": "Chitãozinho & Xororó",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Como um Anjo",
+          "artist": "César Menotti & Fabiano",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Diz pro Meu Olhar",
+          "artist": "Zezé Di Camargo & Luciano",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Quem Diria Hein!?",
+          "artist": "Daniel",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Caso Marcado",
+          "artist": "César Menotti & Fabiano",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Homem Maduro",
+          "artist": "Daniel",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Por Te Amar Demais",
+          "artist": "Bruno & Marrone",
+          "released": "2006",
+          "fonte": "Vagalume (discografia)"
         }
       ]
     },
@@ -575,6 +1363,12 @@
           "artist": "Victor & Leo",
           "released": "2007",
           "fonte": "Wikipédia (#31 BRA)"
+        },
+        {
+          "title": "Caso por Acaso",
+          "artist": "César Menotti & Fabiano",
+          "released": "2007",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -613,6 +1407,18 @@
         {
           "title": "Chega",
           "artist": "Zezé Di Camargo & Luciano",
+          "released": "2008",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Ciumenta",
+          "artist": "César Menotti & Fabiano",
+          "released": "2008",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Difícil Não Falar de Amor",
+          "artist": "Daniel",
           "released": "2008",
           "fonte": "Wikipédia (discografia)"
         }

@@ -1,11 +1,12 @@
 import { notFound } from "next/navigation";
-import { getModulo } from "@/lib/catalogo";
+import { getModulo, musicasDoModulo } from "@/lib/catalogo";
 import { Escolhas } from "@/components/Escolhas";
 
 export default async function PaginaEscolhas(props: PageProps<"/[modulo]/escolhas">) {
   const { modulo } = await props.params;
-  if (!getModulo(modulo)) notFound();
-  return <Escolhas modulo={modulo} />;
+  const m = getModulo(modulo);
+  if (!m) notFound();
+  return <Escolhas modulo={m.slug} nome={m.nome} musicas={musicasDoModulo(m)} />;
 }
 
 // Página leve e dependente da URL: renderizar sem shell parcial.

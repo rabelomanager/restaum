@@ -2,6 +2,40 @@
   "genero": "samba",
   "origem": "brasil",
   "anos": {
+    "1971": {
+      "songs": [
+        {
+          "title": "Você Abusou",
+          "artist": "Antônio Carlos & Jocáfi",
+          "released": "1971",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Festa para um Rei Negro",
+          "artist": "Acadêmicos do Salgueiro",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ê Baiana",
+          "artist": "Clara Nunes",
+          "released": "1971",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Para Ver as Meninas",
+          "artist": "Paulinho da Viola",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Filosofia do Samba",
+          "artist": "Candeia",
+          "released": "1971",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
     "1972": {
       "songs": [
         {
@@ -38,6 +72,40 @@
           "title": "Alô, Alô, Taí Carmen Miranda",
           "artist": "Império Serrano",
           "released": "1972",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Retalhos de Cetim",
+          "artist": "Benito di Paula",
+          "released": "1973",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Tristeza Pé no Chão",
+          "artist": "Clara Nunes",
+          "released": "1973",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Nervos de Aço",
+          "artist": "Paulinho da Viola",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Comprimido",
+          "artist": "Paulinho da Viola",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Folhas Secas",
+          "artist": "Beth Carvalho",
+          "released": "1973",
           "fonte": "conhecimento"
         }
       ]
@@ -91,6 +159,12 @@
           "artist": "Benito di Paula",
           "released": "1974",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "1800 Colinas",
+          "artist": "Beth Carvalho",
+          "released": "1974",
+          "fonte": "Wikipedia"
         }
       ]
     },
@@ -189,6 +263,46 @@
           "artist": "Beija-Flor de Nilópolis",
           "released": "1976",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "A Deusa dos Orixás",
+          "artist": "Clara Nunes",
+          "released": "1976",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Espelho",
+          "artist": "João Nogueira",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Verde Que Te Quero Rosa",
+          "artist": "Cartola",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Autonomia",
+          "artist": "Cartola",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Saco de Feijão",
+          "artist": "Beth Carvalho",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Vovó e o Rei da Saturnália na Corte Egipciana",
+          "artist": "Beija-Flor de Nilópolis",
+          "released": "1977",
+          "fonte": "conhecimento"
         }
       ]
     },
@@ -235,6 +349,114 @@
           "artist": "Benito di Paula",
           "released": "1978",
           "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "As Forças da Natureza",
+          "artist": "Clara Nunes",
+          "released": "1978",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Morena de Angola",
+          "artist": "Clara Nunes",
+          "released": "1980",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Feira de Mangaio",
+          "artist": "Clara Nunes",
+          "released": "1980",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Na Linha do Mar",
+          "artist": "Clara Nunes",
+          "released": "1980",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Embala Eu",
+          "artist": "Clara Nunes",
+          "released": "1980",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Jardim da Solidão",
+          "artist": "Clara Nunes",
+          "released": "1980",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Bum Bum Paticumbum Prugurundum",
+          "artist": "Império Serrano",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "É Hoje",
+          "artist": "União da Ilha do Governador",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Portela na Avenida",
+          "artist": "Clara Nunes",
+          "released": "1982",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Nação",
+          "artist": "Clara Nunes",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ijexá (Filhos de Gandhi)",
+          "artist": "Clara Nunes",
+          "released": "1982",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Camarão Que Dorme a Onda Leva",
+          "artist": "Beth Carvalho & Zeca Pagodinho",
+          "released": "1983",
+          "fonte": "Rádio Itatiaia"
+        },
+        {
+          "title": "Firme e Forte",
+          "artist": "Beth Carvalho",
+          "released": "1983",
+          "fonte": "Rádio Itatiaia"
+        },
+        {
+          "title": "Suor no Rosto",
+          "artist": "Beth Carvalho",
+          "released": "1983",
+          "fonte": "Rádio Itatiaia"
+        },
+        {
+          "title": "Caciqueando",
+          "artist": "Beth Carvalho",
+          "released": "1983",
+          "fonte": "Rádio Itatiaia"
+        },
+        {
+          "title": "Jiló com Pimenta",
+          "artist": "Beth Carvalho",
+          "released": "1983",
+          "fonte": "Rádio Itatiaia"
         }
       ]
     },
@@ -275,6 +497,194 @@
           "artist": "Almir Guineto",
           "released": "1986",
           "fonte": "conhecimento"
+        },
+        {
+          "title": "Caymmi Mostra ao Mundo o Que a Bahia e a Mangueira Têm",
+          "artist": "Estação Primeira de Mangueira",
+          "released": "1986",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Mulheres",
+          "artist": "Martinho da Vila",
+          "released": "1995",
+          "fonte": "brasil.json"
+        },
+        {
+          "title": "Samba pras Moças",
+          "artist": "Zeca Pagodinho",
+          "released": "1995",
+          "fonte": "Wikipedia (álbum)"
+        },
+        {
+          "title": "Tá Delícia, Tá Gostoso",
+          "artist": "Martinho da Vila",
+          "released": "1995",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Devagar, Devagarinho",
+          "artist": "Martinho da Vila",
+          "released": "1995",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Vou Botar Teu Nome na Macumba",
+          "artist": "Zeca Pagodinho",
+          "released": "1995",
+          "fonte": "Wikipedia (álbum)"
+        },
+        {
+          "title": "Já Mandei Botar Dendê",
+          "artist": "Zeca Pagodinho",
+          "released": "1995",
+          "fonte": "Wikipedia (álbum)"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Verdade",
+          "artist": "Zeca Pagodinho",
+          "released": "1996",
+          "fonte": "AllMusic/tracklist"
+        },
+        {
+          "title": "Deixa Clarear",
+          "artist": "Zeca Pagodinho",
+          "released": "1996",
+          "fonte": "AllMusic/tracklist"
+        },
+        {
+          "title": "Bebadosamba",
+          "artist": "Paulinho da Viola",
+          "released": "1996",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Vivo Isolado do Mundo",
+          "artist": "Zeca Pagodinho",
+          "released": "1996",
+          "fonte": "AllMusic/tracklist"
+        },
+        {
+          "title": "Não Sou Mais Disso",
+          "artist": "Zeca Pagodinho",
+          "released": "1996",
+          "fonte": "AllMusic/tracklist"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Faixa Amarela",
+          "artist": "Zeca Pagodinho",
+          "released": "1997",
+          "fonte": "Deezer (tracklist)"
+        },
+        {
+          "title": "Posso Até Me Apaixonar",
+          "artist": "Zeca Pagodinho",
+          "released": "1997",
+          "fonte": "Deezer (tracklist)"
+        },
+        {
+          "title": "O Dono da Dor",
+          "artist": "Zeca Pagodinho",
+          "released": "1997",
+          "fonte": "Deezer (tracklist)"
+        },
+        {
+          "title": "Lama nas Ruas",
+          "artist": "Zeca Pagodinho",
+          "released": "1997",
+          "fonte": "Deezer (tracklist)"
+        },
+        {
+          "title": "Não Foi Ela",
+          "artist": "Zeca Pagodinho",
+          "released": "1997",
+          "fonte": "Deezer (tracklist)"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Vai Vadiar",
+          "artist": "Zeca Pagodinho",
+          "released": "1998",
+          "fonte": "Wikipedia (álbum)"
+        },
+        {
+          "title": "Seu Balancê",
+          "artist": "Zeca Pagodinho",
+          "released": "1998",
+          "fonte": "Wikipedia (álbum)"
+        },
+        {
+          "title": "Chico Buarque da Mangueira",
+          "artist": "Estação Primeira de Mangueira",
+          "released": "1998",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Chico Não Vai na Corimba",
+          "artist": "Zeca Pagodinho",
+          "released": "1998",
+          "fonte": "Wikipedia (álbum)"
+        },
+        {
+          "title": "Minha Fé",
+          "artist": "Zeca Pagodinho",
+          "released": "1998",
+          "fonte": "Wikipedia (álbum)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Tá Perdoado",
+          "artist": "Maria Rita",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Que É o Amor",
+          "artist": "Maria Rita",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Num Corpo Só",
+          "artist": "Maria Rita",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Meu Lugar",
+          "artist": "Arlindo Cruz",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Maria do Socorro",
+          "artist": "Maria Rita",
+          "released": "2007",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Poder da Criação",
+          "artist": "Diogo Nogueira",
+          "released": "2007",
+          "fonte": "Wikipedia"
         }
       ]
     }

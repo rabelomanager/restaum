@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { getModulo, musicasPorAno, type Musica } from "@/lib/catalogo";
+import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import { modoOnline, totaisDoModulo, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
-import { CabecalhoTela } from "./Moldura";
+import { CabecalhoTela } from "./CabecalhoTela";
 
-export function Rankings({ modulo }: { modulo: string }) {
-  const porAno = useMemo(() => musicasPorAno(getModulo(modulo)!), [modulo]);
+export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[] }) {
+  const porAno = useMemo(() => agruparPorAno(musicas), [musicas]);
   const [totais, setTotais] = useState<Totais | null>(null);
   const [aberto, setAberto] = useState<number | null>(null);
   const [decada, setDecada] = useState<number | null>(null);

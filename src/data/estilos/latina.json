@@ -2,6 +2,240 @@
   "genero": "latina",
   "origem": "internacional",
   "anos": {
+    "1987": {
+      "songs": [
+        {
+          "title": "La Bamba",
+          "artist": "Los Lobos",
+          "released": "1987-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rhythm Is Gonna Get You",
+          "artist": "Gloria Estefan and Miami Sound Machine",
+          "released": "1987-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bamboléo",
+          "artist": "Gipsy Kings",
+          "released": "1987-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Djobi Djoba",
+          "artist": "Gipsy Kings",
+          "released": "1987-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Come On, Let's Go",
+          "artist": "Los Lobos",
+          "released": "1987-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Can't Stay Away from You",
+          "artist": "Gloria Estefan and Miami Sound Machine",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ahora Te Puedes Marchar",
+          "artist": "Luis Miguel",
+          "released": "1987-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Anything for You",
+          "artist": "Gloria Estefan and Miami Sound Machine",
+          "released": "1988-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "1-2-3",
+          "artist": "Gloria Estefan and Miami Sound Machine",
+          "released": "1988-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "La Incondicional",
+          "artist": "Luis Miguel",
+          "released": "1988-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Love",
+          "artist": "Julio Iglesias feat. Stevie Wonder",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fuiste Mía",
+          "artist": "Luis Miguel",
+          "released": "1988-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Lambada",
+          "artist": "Kaoma",
+          "released": "1989-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Wanna Lose You",
+          "artist": "Gloria Estefan",
+          "released": "1989-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Get on Your Feet",
+          "artist": "Gloria Estefan",
+          "released": "1989-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Volare",
+          "artist": "Gipsy Kings",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ojalá Que Llueva Café",
+          "artist": "Juan Luis Guerra",
+          "released": "1989-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Here We Are",
+          "artist": "Gloria Estefan",
+          "released": "1989-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Burbujas de Amor",
+          "artist": "Juan Luis Guerra",
+          "released": "1990-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "La Bilirrubina",
+          "artist": "Juan Luis Guerra",
+          "released": "1990-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bachata Rosa",
+          "artist": "Juan Luis Guerra",
+          "released": "1990-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tengo Todo Excepto a Ti",
+          "artist": "Luis Miguel",
+          "released": "1990-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Oye Mi Canto (Hear My Voice)",
+          "artist": "Gloria Estefan",
+          "released": "1990-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Mi Tierra",
+          "artist": "Gloria Estefan",
+          "released": "1993-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Con los Años Que Me Quedan",
+          "artist": "Gloria Estefan",
+          "released": "1993-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Donde Quiera Que Estés",
+          "artist": "Selena & Barrio Boyzz",
+          "released": "1993-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hasta Que Me Olvides",
+          "artist": "Luis Miguel",
+          "released": "1993-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ayer",
+          "artist": "Luis Miguel",
+          "released": "1993-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Suave",
+          "artist": "Luis Miguel",
+          "released": "1993-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Amor Prohibido",
+          "artist": "Selena",
+          "released": "1994-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bidi Bidi Bom Bom",
+          "artist": "Selena",
+          "released": "1994-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No Me Queda Más",
+          "artist": "Selena",
+          "released": "1994-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "La Media Vuelta",
+          "artist": "Luis Miguel",
+          "released": "1994-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "El Tiburón",
+          "artist": "Proyecto Uno",
+          "released": "1994-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fotos y Recuerdos",
+          "artist": "Selena",
+          "released": "1994-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
     "1995": {
       "songs": [
         {
@@ -45,6 +279,92 @@
           "artist": "Gloria Estefan",
           "released": "1995-09",
           "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Pienso en Ti",
+          "artist": "Shakira",
+          "released": "1996-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Un Poco de Amor",
+          "artist": "Shakira",
+          "released": "1996-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Se Quiere, Se Mata",
+          "artist": "Shakira",
+          "released": "1996-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Por Amarte",
+          "artist": "Enrique Iglesias",
+          "released": "1996-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Reach",
+          "artist": "Gloria Estefan",
+          "released": "1996-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "María",
+          "artist": "Ricky Martin",
+          "released": "1996-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No Llores por Mí",
+          "artist": "Enrique Iglesias",
+          "released": "1996-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Corazón Partío",
+          "artist": "Alejandro Sanz",
+          "released": "1997-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Por Debajo de la Mesa",
+          "artist": "Luis Miguel",
+          "released": "1997-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Enamorado por Primera Vez",
+          "artist": "Enrique Iglesias",
+          "released": "1997-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Y Hubo Alguien",
+          "artist": "Marc Anthony",
+          "released": "1997-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sólo en Ti",
+          "artist": "Enrique Iglesias",
+          "released": "1997-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Contigo (Estar Contigo)",
+          "artist": "Marc Anthony",
+          "released": "1997-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -493,6 +813,46 @@
           "artist": "Jennifer Lopez",
           "released": "2007-01",
           "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Pose",
+          "artist": "Daddy Yankee",
+          "released": "2008-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lloro por Ti",
+          "artist": "Enrique Iglesias",
+          "released": "2008-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Me Estás Tentando",
+          "artist": "Wisin & Yandel",
+          "released": "2008-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Gotas de Agua Dulce",
+          "artist": "Juanes",
+          "released": "2008-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "El Desprecio",
+          "artist": "Aventura",
+          "released": "2008-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "¿Dónde Están Corazón?",
+          "artist": "Enrique Iglesias",
+          "released": "2008-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },

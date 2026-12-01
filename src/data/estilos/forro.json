@@ -2,6 +2,316 @@
   "genero": "forro",
   "origem": "brasil",
   "anos": {
+    "2000": {
+      "songs": [
+        {
+          "title": "Xote dos Milagres",
+          "artist": "Falamansa",
+          "released": "2000",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rindo à Toa",
+          "artist": "Falamansa",
+          "released": "2000",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sou Seu Amor",
+          "artist": "Calcinha Preta",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Xote da Alegria",
+          "artist": "Falamansa",
+          "released": "2000",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Louca por Ti",
+          "artist": "Calcinha Preta",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Cobertor",
+          "artist": "Calcinha Preta",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Hello",
+          "artist": "Calcinha Preta",
+          "released": "2000",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Te Amo",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Tudo de Novo",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Coração Bobo",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Seu Amor É Bom",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Refém",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Mulheres Perdidas",
+          "artist": "Calcinha Preta",
+          "released": "2001",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "E o Vento Levou",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Não Me Deixe Agora",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Magoei Meu Coração",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Amor da Minha Vida",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Veneno",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Te Quero Namorar",
+          "artist": "Calcinha Preta",
+          "released": "2002",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Pensão Alimentícia",
+          "artist": "Calcinha Preta",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Pode Chorar",
+          "artist": "Aviões do Forró",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Risca Faca",
+          "artist": "Aviões do Forró",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Campeão de Bilheteria",
+          "artist": "Calcinha Preta",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Bebo e Choro",
+          "artist": "Calcinha Preta",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Romeu e Julieta",
+          "artist": "Calcinha Preta",
+          "released": "2006",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Tentativas em Vão",
+          "artist": "Garota Safada",
+          "released": "2011",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Ovo de Codorna",
+          "artist": "Aviões do Forró",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Deita na BR",
+          "artist": "Aviões do Forró",
+          "released": "2011-04",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Escravo do Amor",
+          "artist": "Garota Safada",
+          "released": "2011",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Meu Primeiro Namorado",
+          "artist": "Calcinha Preta",
+          "released": "2011",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Fui Clonado",
+          "artist": "Garota Safada",
+          "released": "2011",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Disco Voador",
+          "artist": "Garota Safada",
+          "released": "2011",
+          "fonte": "Deezer (data de lançamento)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Camarote",
+          "artist": "Wesley Safadão",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Parece Que o Vento",
+          "artist": "Wesley Safadão & Ivete Sangalo",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Fetiche (Eu, Ela e a Amiga Dela)",
+          "artist": "Aviões do Forró",
+          "released": "2015-04",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "Safadim",
+          "artist": "Aviões do Forró",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Tim Tim",
+          "artist": "Wesley Safadão",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Vem pro Meu Lounge",
+          "artist": "Wesley Safadão",
+          "released": "2015",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Ar-Condicionado no 15",
+          "artist": "Wesley Safadão",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Meu Coração Deu PT",
+          "artist": "Wesley Safadão & Matheus & Kauan",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Coração Machucado",
+          "artist": "Wesley Safadão",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Solteiro de Novo",
+          "artist": "Wesley Safadão & Ronaldinho Gaúcho",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "A Dona do Barraco",
+          "artist": "Calcinha Preta",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Jeito Safado",
+          "artist": "Wesley Safadão & Márcia Fellipe",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Toma Sua Gostosa",
+          "artist": "Aviões do Forró",
+          "released": "2016-11",
+          "fonte": "Deezer (data de lançamento)"
+        },
+        {
+          "title": "A Dama e o Vagabundo",
+          "artist": "Wesley Safadão",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Fala Aqui com a Minha Mão",
+          "artist": "Wesley Safadão",
+          "released": "2016",
+          "fonte": "Wikipédia (discografia)"
+        }
+      ]
+    },
     "2017": {
       "songs": [
         {
@@ -39,6 +349,24 @@
           "artist": "Wesley Safadão",
           "released": "2017-07",
           "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Acabou Acabou (Quando Eu Digo Que Acabou)",
+          "artist": "Gabriel Diniz & Wesley Safadão",
+          "released": "2017",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Revoltada",
+          "artist": "Solange Almeida & Ivete Sangalo",
+          "released": "2017",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Mexe Mexe",
+          "artist": "Aviões do Forró",
+          "released": "2017-01",
+          "fonte": "Deezer (data de lançamento)"
         }
       ]
     },
@@ -91,6 +419,18 @@
           "artist": "Wesley Safadão",
           "released": "2018-01",
           "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Alô Dono do Bar",
+          "artist": "Wesley Safadão",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
+        },
+        {
+          "title": "Eu e a Torcida do Brasil",
+          "artist": "Aviões do Forró & Wesley Safadão",
+          "released": "2018",
+          "fonte": "Wikipédia (discografia)"
         }
       ]
     },
@@ -521,6 +861,12 @@
           "artist": "Mari Fernandez",
           "released": "2025-07",
           "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Marra de Bandida",
+          "artist": "Iguinho e Lulinha",
+          "released": "2025-04",
+          "fonte": "Spotify BR (kworb) / Deezer"
         }
       ]
     }
