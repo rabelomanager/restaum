@@ -605,12 +605,6 @@
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         },
         {
-          "title": "Heart of Glass",
-          "artist": "Blondie",
-          "released": "1979-01",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
           "title": "London Calling",
           "artist": "The Clash",
           "released": "1979-12",
@@ -633,12 +627,6 @@
           "artist": "Pink Floyd",
           "released": "1979-11",
           "fonte": "album track / Spotify"
-        },
-        {
-          "title": "What a Fool Believes",
-          "artist": "The Doobie Brothers",
-          "released": "1979-01",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -821,12 +809,6 @@
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         },
         {
-          "title": "Come On Eileen",
-          "artist": "Dexys Midnight Runners",
-          "released": "1982-06",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
           "title": "Open Arms",
           "artist": "Journey",
           "released": "1982-01",
@@ -888,12 +870,6 @@
           "title": "This Charming Man",
           "artist": "The Smiths",
           "released": "1983-10",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Uptown Girl",
-          "artist": "Billy Joel",
-          "released": "1983-09",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
@@ -1074,12 +1050,6 @@
           "title": "Danger Zone",
           "artist": "Kenny Loggins",
           "released": "1986-05",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "The Way It Is",
-          "artist": "Bruce Hornsby & the Range",
-          "released": "1986-08",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         },
         {
@@ -2489,12 +2459,6 @@
     "2009": {
       "songs": [
         {
-          "title": "Hey, Soul Sister",
-          "artist": "Train",
-          "released": "2009-08",
-          "fonte": "Spotify / YouTube (conhecimento)"
-        },
-        {
           "title": "Uprising",
           "artist": "Muse",
           "released": "2009-09",
@@ -3301,12 +3265,6 @@
           "artist": "Arctic Monkeys",
           "released": "2022-09",
           "fonte": "Spotify / YouTube (conhecimento)"
-        },
-        {
-          "title": "Brightside",
-          "artist": "The Lumineers",
-          "released": "2022-01",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         },
         {
           "title": "C'est comme ça",

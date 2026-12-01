@@ -506,40 +506,6 @@
         }
       ]
     },
-    "2001": {
-      "songs": [
-        {
-          "title": "Whenever, Wherever",
-          "artist": "Shakira",
-          "released": "2001-08",
-          "fonte": "Billboard / Europa"
-        },
-        {
-          "title": "Hero",
-          "artist": "Enrique Iglesias",
-          "released": "2001-09",
-          "fonte": "Billboard / UK"
-        },
-        {
-          "title": "Nobody Wants to Be Lonely",
-          "artist": "Ricky Martin with Christina Aguilera",
-          "released": "2001-01",
-          "fonte": "Billboard / UK"
-        },
-        {
-          "title": "Azul",
-          "artist": "Cristian Castro",
-          "released": "2001-04",
-          "fonte": "Billboard Latin YE"
-        },
-        {
-          "title": "Loaded",
-          "artist": "Ricky Martin",
-          "released": "2001-04",
-          "fonte": "Billboard"
-        }
-      ]
-    },
     "2002": {
       "songs": [
         {

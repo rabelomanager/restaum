@@ -627,12 +627,6 @@
           "artist": "Evelyn \"Champagne\" King",
           "released": "1979-01",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Boogie Wonderland",
-          "artist": "Earth, Wind & Fire with The Emotions",
-          "released": "1979-04",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -721,12 +715,6 @@
           "fonte": "Billboard YE"
         },
         {
-          "title": "Being with You",
-          "artist": "Smokey Robinson",
-          "released": "1981-02",
-          "fonte": "Billboard YE"
-        },
-        {
           "title": "Get Down On It",
           "artist": "Kool & the Gang",
           "released": "1981-11",
@@ -749,12 +737,6 @@
           "artist": "The Jacksons",
           "released": "1981-02",
           "fonte": "UK / Spotify"
-        },
-        {
-          "title": "Never Too Much",
-          "artist": "Luther Vandross",
-          "released": "1981-08",
-          "fonte": "Billboard R&B"
         },
         {
           "title": "She's a Bad Mama Jama (She's Built, She's Stacked)",
@@ -801,12 +783,6 @@
           "artist": "Stevie Wonder",
           "released": "1982-05",
           "fonte": "Billboard"
-        },
-        {
-          "title": "Forget Me Nots",
-          "artist": "Patrice Rushen",
-          "released": "1982-03",
-          "fonte": "Billboard / Spotify"
         },
         {
           "title": "Early in the Morning",
@@ -870,12 +846,6 @@
     },
     "1984": {
       "songs": [
-        {
-          "title": "Ghostbusters",
-          "artist": "Ray Parker Jr.",
-          "released": "1984-06",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
         {
           "title": "The Glamorous Life",
           "artist": "Sheila E.",
@@ -1092,40 +1062,6 @@
           "title": "This Is the Right Time",
           "artist": "Lisa Stansfield",
           "released": "1989-08",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        }
-      ]
-    },
-    "1990": {
-      "songs": [
-        {
-          "title": "Groove Is in the Heart",
-          "artist": "Deee-Lite",
-          "released": "1990-08",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Thieves in the Temple",
-          "artist": "Prince",
-          "released": "1990-07",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "A Dream's a Dream",
-          "artist": "Soul II Soul",
-          "released": "1990-04",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Live Together",
-          "artist": "Lisa Stansfield",
-          "released": "1990-01",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Power of Love",
-          "artist": "Deee-Lite",
-          "released": "1990-11",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
@@ -1484,40 +1420,6 @@
         }
       ]
     },
-    "2014": {
-      "songs": [
-        {
-          "title": "Uptown Funk",
-          "artist": "Mark Ronson feat. Bruno Mars",
-          "released": "2014-11",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Busy Earnin'",
-          "artist": "Jungle",
-          "released": "2014-02",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Time",
-          "artist": "Jungle",
-          "released": "2014-05",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Stay with Me",
-          "artist": "Sam Smith",
-          "released": "2014-04",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "I'm Not the Only One",
-          "artist": "Sam Smith",
-          "released": "2014-08",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        }
-      ]
-    },
     "2016": {
       "songs": [
         {
@@ -1588,40 +1490,6 @@
           "title": "Keep Moving",
           "artist": "Jungle",
           "released": "2019-05",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        }
-      ]
-    },
-    "2024": {
-      "songs": [
-        {
-          "title": "The Door",
-          "artist": "Teddy Swims",
-          "released": "2024-05",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Bad Dreams",
-          "artist": "Teddy Swims",
-          "released": "2024-09",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Floating Parade",
-          "artist": "Michael Kiwanuka",
-          "released": "2024-10",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Die with a Smile",
-          "artist": "Lady Gaga & Bruno Mars",
-          "released": "2024-08",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Some Things I'll Never Know",
-          "artist": "Teddy Swims",
-          "released": "2024-01",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]

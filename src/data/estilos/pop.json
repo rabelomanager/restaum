@@ -81,12 +81,6 @@
           "fonte": "Billboard YE/UK charts (catálogo)"
         },
         {
-          "title": "You've Got a Friend",
-          "artist": "James Taylor",
-          "released": "1971-05",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Brand New Key",
           "artist": "Melanie",
           "released": "1971-10",
@@ -233,12 +227,6 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Goodbye Yellow Brick Road",
-          "artist": "Elton John",
-          "released": "1973-10",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Daniel",
           "artist": "Elton John",
           "released": "1973-03",
@@ -377,12 +365,6 @@
           "artist": "Olivia Newton-John",
           "released": "1975-01",
           "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "At Seventeen",
-          "artist": "Janis Ian",
-          "released": "1975-06",
-          "fonte": "Billboard YE/UK charts"
         }
       ]
     },
@@ -489,12 +471,6 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Blue Bayou",
-          "artist": "Linda Ronstadt",
-          "released": "1977-08",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Looks Like We Made It",
           "artist": "Barry Manilow",
           "released": "1977-05",
@@ -504,12 +480,6 @@
           "title": "Da Doo Ron Ron",
           "artist": "Shaun Cassidy",
           "released": "1977-04",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Handy Man",
-          "artist": "James Taylor",
-          "released": "1977-06",
           "fonte": "Billboard YE/UK charts"
         }
       ]
@@ -553,12 +523,6 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Baker Street",
-          "artist": "Gerry Rafferty",
-          "released": "1978-02",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Wuthering Heights",
           "artist": "Kate Bush",
           "released": "1978-01",
@@ -599,21 +563,9 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
-          "artist": "ABBA",
-          "released": "1979-10",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "What a Fool Believes",
           "artist": "The Doobie Brothers",
           "released": "1979-01",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Bright Eyes",
-          "artist": "Art Garfunkel",
-          "released": "1979-03",
           "fonte": "Billboard YE/UK charts"
         },
         {
@@ -754,12 +706,6 @@
           "title": "Slow Hand",
           "artist": "The Pointer Sisters",
           "released": "1981-05",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Queen of Hearts",
-          "artist": "Juice Newton",
-          "released": "1981-06",
           "fonte": "Billboard YE/UK charts"
         },
         {
@@ -1016,12 +962,6 @@
           "title": "One More Night",
           "artist": "Phil Collins",
           "released": "1985-01",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Broken Wings",
-          "artist": "Mr. Mister",
-          "released": "1985-08",
           "fonte": "Billboard YE/UK charts"
         }
       ]
@@ -2159,12 +2099,6 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Slow",
-          "artist": "Kylie Minogue",
-          "released": "2003-11",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Trouble",
           "artist": "Pink",
           "released": "2003-10",
@@ -2202,12 +2136,6 @@
           "title": "She Will Be Loved",
           "artist": "Maroon 5",
           "released": "2004-06",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Dragostea Din Tei",
-          "artist": "O-Zone",
-          "released": "2004-02",
           "fonte": "Billboard YE/UK charts"
         },
         {
@@ -3229,12 +3157,6 @@
           "fonte": "Spotify/Billboard YE"
         },
         {
-          "title": "Rain on Me",
-          "artist": "Lady Gaga & Ariana Grande",
-          "released": "2020-05",
-          "fonte": "Spotify/Billboard YE"
-        },
-        {
           "title": "Physical",
           "artist": "Dua Lipa",
           "released": "2020-01",
@@ -3245,12 +3167,6 @@
           "artist": "Chappell Roan",
           "released": "2020-04",
           "fonte": "Spotify/Billboard YE (catálogo)"
-        },
-        {
-          "title": "Cardigan",
-          "artist": "Taylor Swift",
-          "released": "2020-07",
-          "fonte": "Spotify/Billboard YE"
         },
         {
           "title": "Therefore I Am",
@@ -3315,12 +3231,6 @@
           "artist": "Ed Sheeran",
           "released": "2021-09",
           "fonte": "Spotify/Billboard YE (catálogo)"
-        },
-        {
-          "title": "Cold Heart (Pnau Remix)",
-          "artist": "Elton John & Dua Lipa",
-          "released": "2021-08",
-          "fonte": "Spotify/Billboard YE"
         },
         {
           "title": "Ghost",

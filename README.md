@@ -39,7 +39,8 @@ mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).
 
 Sempre que mudar `src/data` (listas ou grupos), rode `npm run catalogo:sql` e aplique o
 `0006_catalogo_dados.sql` gerado no Supabase. O banco só aceita votos em músicas do próprio módulo.
-Para conferir as listas de estilo: `npm run estilos:validar`.
+Para conferir as listas de estilo: `npm run estilos:validar`. Cada música fica num estilo só; se
+uma música aparecer em dois, defina o estilo dela em `scripts/estilo-unico.mjs` e rode o script.
 
 ## Segurança
 

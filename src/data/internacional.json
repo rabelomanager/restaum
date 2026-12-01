@@ -634,7 +634,7 @@
       {
         "title": "Highway to Hell",
         "artist": "AC/DC",
-        "genre": "rock",
+        "genre": "metal",
         "released": "1979-07"
       }
     ]
@@ -1146,7 +1146,7 @@
       {
         "title": "La Bamba",
         "artist": "Los Lobos",
-        "genre": "rock",
+        "genre": "latina",
         "released": "1987-06"
       }
     ]
@@ -1988,7 +1988,7 @@
       {
         "title": "In the End",
         "artist": "Linkin Park",
-        "genre": "rock",
+        "genre": "metal",
         "released": "2001-10"
       },
       {
@@ -2152,7 +2152,7 @@
       {
         "title": "Bring Me to Life",
         "artist": "Evanescence",
-        "genre": "rock",
+        "genre": "metal",
         "released": "2003-01"
       },
       {
@@ -2170,7 +2170,7 @@
       {
         "title": "Numb",
         "artist": "Linkin Park",
-        "genre": "rock",
+        "genre": "metal",
         "released": "2003-09"
       }
     ]

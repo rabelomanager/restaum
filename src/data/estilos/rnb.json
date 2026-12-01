@@ -11,12 +11,6 @@
           "fonte": "Billboard YE/UK charts (catálogo)"
         },
         {
-          "title": "Just the Two of Us",
-          "artist": "Grover Washington Jr. feat. Bill Withers",
-          "released": "1981-02",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Being with You",
           "artist": "Smokey Robinson",
           "released": "1981-02",
@@ -75,32 +69,14 @@
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "That Girl",
-          "artist": "Stevie Wonder",
-          "released": "1982-01",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Forget Me Nots",
           "artist": "Patrice Rushen",
           "released": "1982-03",
           "fonte": "Billboard YE/UK charts"
         },
         {
-          "title": "Do I Do",
-          "artist": "Stevie Wonder",
-          "released": "1982-05",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
           "title": "Love Come Down",
           "artist": "Evelyn King",
-          "released": "1982-07",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Jump to It",
-          "artist": "Aretha Franklin",
           "released": "1982-07",
           "fonte": "Billboard YE/UK charts"
         },
@@ -1096,12 +1072,6 @@
           "title": "My Way",
           "artist": "Usher",
           "released": "1998-03",
-          "fonte": "Billboard YE/UK charts"
-        },
-        {
-          "title": "Doo Wop (That Thing)",
-          "artist": "Lauryn Hill",
-          "released": "1998-08",
           "fonte": "Billboard YE/UK charts"
         },
         {
@@ -2209,12 +2179,6 @@
           "artist": "Chris Brown",
           "released": "2015-11",
           "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
-        },
-        {
-          "title": "Can't Feel My Face",
-          "artist": "The Weeknd",
-          "released": "2015-06",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },
@@ -2465,12 +2429,6 @@
           "artist": "Lucky Daye",
           "released": "2019-03",
           "fonte": "Spotify/Billboard YE"
-        },
-        {
-          "title": "Blinding Lights",
-          "artist": "The Weeknd",
-          "released": "2019-11",
-          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
         }
       ]
     },

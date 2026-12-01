@@ -250,7 +250,7 @@
       {
         "title": "Eu Só Quero um Xodó",
         "artist": "Gilberto Gil",
-        "genre": "forro",
+        "genre": "mpb",
         "released": "1973"
       }
     ]
@@ -890,7 +890,7 @@
       {
         "title": "Banho de Cheiro",
         "artist": "Elba Ramalho",
-        "genre": "forro",
+        "genre": "mpb",
         "released": "1983"
       }
     ]
@@ -924,7 +924,7 @@
       {
         "title": "Vamos Fugir",
         "artist": "Gilberto Gil",
-        "genre": "reggae-br",
+        "genre": "mpb",
         "released": "1984"
       },
       {
@@ -948,7 +948,7 @@
       {
         "title": "Vai Passar",
         "artist": "Chico Buarque",
-        "genre": "samba",
+        "genre": "mpb",
         "released": "1984"
       },
       {
@@ -976,7 +976,7 @@
       {
         "title": "Um Dia de Domingo",
         "artist": "Gal Costa & Tim Maia",
-        "genre": "pop-br",
+        "genre": "mpb",
         "released": "1985"
       },
       {
@@ -1338,7 +1338,7 @@
       {
         "title": "Nuvem de Lágrimas",
         "artist": "Fafá de Belém",
-        "genre": "mpb",
+        "genre": "pop-br",
         "released": "1990"
       }
     ]
@@ -2408,7 +2408,7 @@
       {
         "title": "Burguesinha",
         "artist": "Seu Jorge",
-        "genre": "samba",
+        "genre": "mpb",
         "released": "2007"
       },
       {
@@ -2426,7 +2426,7 @@
       {
         "title": "Mina do Condomínio",
         "artist": "Seu Jorge",
-        "genre": "samba",
+        "genre": "mpb",
         "released": "2007"
       }
     ]
@@ -2756,7 +2756,7 @@
       {
         "title": "Show das Poderosas",
         "artist": "Anitta",
-        "genre": "pop-br",
+        "genre": "funk",
         "released": "2013-04"
       },
       {
@@ -3018,7 +3018,7 @@
       {
         "title": "Você Partiu Meu Coração",
         "artist": "Nego do Borel & Anitta & Wesley Safadão",
-        "genre": "pop-br",
+        "genre": "funk",
         "released": "2017-01"
       },
       {
@@ -3082,7 +3082,7 @@
       {
         "title": "Envolvimento",
         "artist": "MC Loma e as Gêmeas Lacração",
-        "genre": "brega",
+        "genre": "funk",
         "released": "2018"
       },
       {
@@ -3316,7 +3316,7 @@
       {
         "title": "Se Joga no Passinho",
         "artist": "Brisa Star & Thiago Jhonathan",
-        "genre": "brega",
+        "genre": "funk",
         "released": "2021"
       },
       {
