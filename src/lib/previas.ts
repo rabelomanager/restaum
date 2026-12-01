@@ -18,18 +18,28 @@ let guardadas: { quando: number; mapa: Map<string, Corpo> } | null = null;
 let carregando: Promise<Map<string, Corpo>> | null = null;
 const VALIDADE = 30 * 60_000;
 
+type Linha = { musica_id: string; previa: string; capa: string | null; link: string | null };
+
+/** Lê todas, de 1.000 em 1.000 (o máximo que o Supabase entrega por vez). */
+async function carregarTodas(): Promise<Map<string, Corpo> | null> {
+  const mapa = new Map<string, Corpo>();
+  for (let inicio = 0; inicio < 20_000; inicio += 1000) {
+    const { data, error } = await rpc<Linha[]>("previas_guardadas", {}, undefined, { inicio, quantas: 1000, ordem: "musica_id" });
+    if (error || !data) {
+      if (error) console.warn("[previas_guardadas]", error.message);
+      return null;
+    }
+    for (const r of data) mapa.set(r.musica_id, { previa: r.previa, capa: r.capa, link: r.link });
+    if (data.length < 1000) break;
+  }
+  return mapa;
+}
+
 export async function previasGuardadas(): Promise<Map<string, Corpo>> {
   if (guardadas && Date.now() - guardadas.quando < VALIDADE) return guardadas.mapa;
-  carregando ??= rpc<{ musica_id: string; previa: string; capa: string | null; link: string | null }[]>(
-    "previas_guardadas",
-    {},
-  )
-    .then(({ data, error }) => {
-      if (error || !data) {
-        if (error) console.warn("[previas_guardadas]", error.message);
-        return guardadas?.mapa ?? new Map<string, Corpo>(); // falhou: fica com o que tinha
-      }
-      const mapa = new Map(data.map((r) => [r.musica_id, { previa: r.previa, capa: r.capa, link: r.link }]));
+  carregando ??= carregarTodas()
+    .then((mapa) => {
+      if (!mapa) return guardadas?.mapa ?? new Map<string, Corpo>(); // falhou: fica com o que tinha
       guardadas = { quando: Date.now(), mapa };
       return mapa;
     })

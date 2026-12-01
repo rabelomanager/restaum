@@ -9,12 +9,23 @@ export const supabaseConfigurado = Boolean(URL_SUPABASE && CHAVE_PUBLICA);
 export type ErroRpc = { code?: string; message: string };
 export type RespostaRpc<T> = { data: T | null; error: ErroRpc | null };
 
-/** Chama public.<funcao>(args). `chave` troca a chave publicável pela secreta (só no servidor). */
-export async function rpc<T>(funcao: string, args: Record<string, unknown>, chave?: string): Promise<RespostaRpc<T>> {
+/**
+ * Chama public.<funcao>(args). `chave` troca a chave publicável pela secreta (só no servidor).
+ * `pagina`: para funções que devolvem muitas linhas (o Supabase entrega no máximo 1.000 por vez).
+ */
+export async function rpc<T>(
+  funcao: string,
+  args: Record<string, unknown>,
+  chave?: string,
+  pagina?: { inicio: number; quantas: number; ordem: string },
+): Promise<RespostaRpc<T>> {
   const k = chave ?? CHAVE_PUBLICA;
   if (!URL_SUPABASE || !k) return { data: null, error: { message: "Supabase não configurado" } };
   try {
-    const r = await fetch(`${URL_SUPABASE}/rest/v1/rpc/${encodeURIComponent(funcao)}`, {
+    const faixa = pagina
+      ? `?order=${encodeURIComponent(pagina.ordem)}&offset=${pagina.inicio}&limit=${pagina.quantas}`
+      : "";
+    const r = await fetch(`${URL_SUPABASE}/rest/v1/rpc/${encodeURIComponent(funcao)}${faixa}`, {
       method: "POST",
       headers: { apikey: k, "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(args),
