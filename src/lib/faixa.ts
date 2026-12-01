@@ -7,21 +7,24 @@ import type { Musica } from "./tipos";
 export type Faixa = { capa: string | null; previa: string | null; link: string | null };
 
 // ── Capa + prévia (via /api/faixa → Deezer) ───────────────────────
-const cache = new Map<string, Promise<Faixa>>();
+// O link da prévia do Deezer é assinado e expira em cerca de 1 h, por isso o cache dura 20 min.
+const cache = new Map<string, { quando: number; p: Promise<Faixa> }>();
 const VAZIA: Faixa = { capa: null, previa: null, link: null };
+const VALIDADE_MS = 20 * 60_000;
 
-export function carregarFaixa(m: Pick<Musica, "id">): Promise<Faixa> {
-  let p = cache.get(m.id);
-  if (!p) {
-    p = fetch(`/api/faixa?id=${encodeURIComponent(m.id)}`)
-      .then((r) => (r.ok ? (r.json() as Promise<Faixa>) : VAZIA))
-      .catch(() => VAZIA);
-    cache.set(m.id, p);
-    // se falhar, permite tentar de novo depois
-    p.then((f) => {
-      if (!f.capa && !f.previa) setTimeout(() => cache.delete(m.id), 60_000);
-    });
-  }
+/** `nova`: ignora o cache (link expirado ou falha anterior). */
+export function carregarFaixa(m: Pick<Musica, "id">, nova = false): Promise<Faixa> {
+  const guardada = cache.get(m.id);
+  if (guardada && !nova && Date.now() - guardada.quando < VALIDADE_MS) return guardada.p;
+  const url = `/api/faixa?id=${encodeURIComponent(m.id)}${nova ? `&t=${Date.now()}` : ""}`;
+  const p = fetch(url, nova ? { cache: "no-store" } : undefined)
+    .then((r) => (r.ok ? (r.json() as Promise<Faixa>) : VAZIA))
+    .catch(() => VAZIA);
+  cache.set(m.id, { quando: Date.now(), p });
+  // sem prévia: na próxima vez tenta de novo (pode ter sido limite momentâneo do Deezer)
+  p.then((f) => {
+    if (!f.previa && cache.get(m.id)?.p === p) cache.delete(m.id);
+  });
   return p;
 }
 
@@ -104,7 +107,17 @@ function ligar(a: HTMLAudioElement) {
   a.addEventListener("ended", () => a === audio && definir({ tocando: false, progresso: 1 }));
   a.addEventListener("pause", () => a === audio && definir({ tocando: false }));
   a.addEventListener("play", () => a === audio && definir({ tocando: true }));
+  // link expirado ou falha de rede: busca um link novo e tenta mais uma vez
+  a.addEventListener("error", () => {
+    const m = estado.musica;
+    if (a !== audio || !m || !a.getAttribute("src") || retentadas.has(m.id)) return;
+    retentadas.add(m.id);
+    carregarFaixa(m, true).then((f) => {
+      if (f.previa && estado.musica?.id === m.id) void trocarPara(m, f, false, true);
+    });
+  });
 }
+const retentadas = new Set<string>();
 
 function novoTocador(src: string): HTMLAudioElement {
   const a = new Audio();
@@ -140,9 +153,12 @@ function fade(a: HTMLAudioElement, para: number, ms: number, fim?: () => void) {
   fades.set(a, id);
 }
 
-function tocadorPara(m: Musica, previa: string): HTMLAudioElement {
+function tocadorPara(m: Musica, previa: string, novo = false): HTMLAudioElement {
   const pronto = prontos.get(m.id);
-  if (pronto) {
+  if (pronto && (novo || pronto.error)) {
+    prontos.delete(m.id);
+    liberar(pronto);
+  } else if (pronto) {
     prontos.delete(m.id);
     return pronto;
   }
@@ -150,10 +166,16 @@ function tocadorPara(m: Musica, previa: string): HTMLAudioElement {
 }
 
 /** Troca para outra música. Com `cruzar`, faz a transição sem silêncio. */
-async function trocarPara(musica: Musica, faixa: Faixa, cruzar: boolean): Promise<boolean> {
-  if (!faixa.previa) return false;
+async function trocarPara(musica: Musica, faixa: Faixa, cruzar: boolean, linkNovo = false): Promise<boolean> {
+  if (!faixa.previa) {
+    // sem prévia no cache: pede de novo uma vez antes de desistir
+    if (linkNovo) return false;
+    const f = await carregarFaixa(musica, true);
+    return f.previa ? trocarPara(musica, f, cruzar, true) : false;
+  }
+  if (!linkNovo) retentadas.delete(musica.id);
   const velho = audio;
-  const novo = tocadorPara(musica, faixa.previa);
+  const novo = tocadorPara(musica, faixa.previa, linkNovo);
   audio = novo;
   definir({ musica, faixa, progresso: 0, tocando: false, cor: null });
   if (faixa.capa)
@@ -203,6 +225,16 @@ export function tocarPrevia(musica: Musica, faixa: Faixa): Promise<boolean> {
 
 export function pausarPrevia() {
   audio?.pause();
+}
+
+/** Abaixa e pausa a prévia, só se ela ainda for a desta música (fim do tempo na revelação). */
+export function encerrarPrevia(musicaId: string) {
+  const a = audio;
+  if (!a || estado.musica?.id !== musicaId || a.paused) return;
+  fade(a, 0, 250, () => {
+    a.pause();
+    a.volume = VOLUME;
+  });
 }
 
 export function buscarPrevia(fracao: number) {

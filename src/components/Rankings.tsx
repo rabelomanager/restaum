@@ -8,6 +8,11 @@ import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
 
+/** Artista principal: tira participações ("feat. X", "part. Y"), mantém duplas como "Zé Neto & Cristiano". */
+function artistaPrincipal(a: string): string {
+  return a.split(/\s+(?:feat\.?|ft\.?|featuring|part\.?|participação de|com)\s+/i)[0].trim();
+}
+
 export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[] }) {
   const porAno = useMemo(() => agruparPorAno(musicas), [musicas]);
   const [totais, setTotais] = useState<Totais | null>(null);
@@ -38,6 +43,27 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
         .sort((a, b) => b[1] - a[1])
         .slice(0, 20)
         .map(([id, votos]) => ({ m: porId.get(id)!, votos }))
+    : null;
+  const artistas = totais
+    ? [
+        ...musicas
+          .reduce((mapa, m) => {
+            const votos = v(m);
+            if (!votos) return mapa;
+            const nome = artistaPrincipal(m.artista);
+            const atual = mapa.get(nome) ?? { nome, votos: 0, musicas: 0, capa: m, topo: 0 };
+            atual.votos += votos;
+            atual.musicas += 1;
+            if (votos > atual.topo) {
+              atual.topo = votos;
+              atual.capa = m;
+            }
+            return mapa.set(nome, atual);
+          }, new Map<string, { nome: string; votos: number; musicas: number; capa: Musica; topo: number }>())
+          .values(),
+      ]
+        .sort((a, b) => b.votos - a.votos || b.musicas - a.musicas)
+        .slice(0, 10)
     : null;
   const totalVitorias = campeas?.reduce((a, c) => a + c.vitorias, 0) ?? 0;
   const anosVisiveis = [...porAno.entries()].filter(([ano]) => decada === null || Math.floor(ano / 10) * 10 === decada);
@@ -115,6 +141,39 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
             )}
           </section>
         </div>
+
+        <section className="cartao mt-4 p-4 sm:p-5" aria-labelledby="titulo-artistas">
+          <h2 id="titulo-artistas" className="flex items-center gap-2 text-lg font-semibold">
+            <Icone nome="album" tamanho={20} className="text-texto-2" /> Artistas mais escolhidos
+          </h2>
+          <p className="text-sm text-texto-3">Somando os votos de todas as músicas de cada artista</p>
+          {!artistas ? (
+            <p className="mt-4 text-sm text-texto-3">Carregando…</p>
+          ) : artistas.length === 0 ? (
+            <p className="mt-4 text-sm text-texto-2">Ninguém votou ainda.</p>
+          ) : (
+            <ol className="mt-3 grid gap-1 sm:grid-cols-2 sm:gap-x-4">
+              {artistas.map((a, i) => (
+                <li key={a.nome} className="flex items-center gap-3 rounded-xl px-1.5 py-1.5 hover:bg-sup-2">
+                  <span className="w-6 text-right text-sm font-bold tabular-nums text-texto-3">{i + 1}</span>
+                  <Capa musica={a.capa} tamanho="sm" comPlay={false} />
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-sm font-medium">{a.nome}</span>
+                    <span className="block truncate text-xs text-texto-3">
+                      {a.musicas} {a.musicas === 1 ? "música votada" : "músicas votadas"}
+                    </span>
+                  </span>
+                  <span className="text-right text-sm font-semibold tabular-nums">
+                    {a.votos}
+                    <span className="block text-[11px] font-normal text-texto-3">
+                      {Math.round((a.votos / Math.max(totalVotos, 1)) * 1000) / 10}%
+                    </span>
+                  </span>
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
 
         <h2 className="mt-10 text-lg font-semibold">Líderes de cada década</h2>
         <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">

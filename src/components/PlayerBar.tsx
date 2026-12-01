@@ -26,7 +26,7 @@ export function PlayerBar() {
       <div
         role="region"
         aria-label="Player de prévia"
-        className="pointer-events-auto mx-auto flex max-w-4xl items-center gap-3 rounded-[20px] border p-2 pr-3 shadow-[0_12px_40px_rgb(0_0_0/0.55)] transition-[background,border-color] duration-700 sm:gap-4"
+        className="pointer-events-auto mx-auto flex max-w-4xl items-center gap-2.5 rounded-[20px] border p-2 pr-1.5 sm:pr-3 shadow-[0_12px_40px_rgb(0_0_0/0.55)] transition-[background,border-color] duration-700 sm:gap-4"
         style={{ background: fundo, borderColor: cor?.borda ?? "var(--contorno)" }}
       >
         {faixa.capa ? (
@@ -44,10 +44,10 @@ export function PlayerBar() {
             <span className="hidden shrink-0 text-xs text-texto-3 sm:inline">{musica.ano}</span>
           </div>
           <p className="truncate text-[13px] text-texto-2">
-            {musica.artista} <span className="text-texto-3">· {nomeGenero(musica.genero)}</span>
+            {musica.artista} <span className="hidden text-texto-3 sm:inline">· {nomeGenero(musica.genero)}</span>
           </p>
           <div className="mt-1.5 flex items-center gap-2">
-            <span className="w-8 text-[11px] tabular-nums text-texto-3">{tempo(progresso * duracao)}</span>
+            <span className="hidden w-8 text-[11px] tabular-nums text-texto-3 sm:inline">{tempo(progresso * duracao)}</span>
             <button
               type="button"
               className="progresso flex-1 cursor-pointer"
@@ -59,7 +59,7 @@ export function PlayerBar() {
             >
               <span style={{ width: `${progresso * 100}%` }} />
             </button>
-            <span className="w-8 text-right text-[11px] tabular-nums text-texto-3">{tempo(duracao)}</span>
+            <span className="hidden w-8 text-right text-[11px] tabular-nums text-texto-3 sm:inline">{tempo(duracao)}</span>
           </div>
         </div>
 

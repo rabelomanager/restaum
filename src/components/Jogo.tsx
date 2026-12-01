@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
-import { carregarFaixa, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
+import { carregarFaixa, encerrarPrevia, fecharPlayer, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
 import {
   anosSelecionados,
   definirAnoAtual,
@@ -17,6 +17,10 @@ import {
 import { modoOnline, totaisDoAno, votar, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
+
+const TOCA_MS = 10_000; // quanto cada música toca na revelação
+const PAUSA_MS = 700; // silêncio antes da próxima
+const FADE_MS = 250; // a música que sai abaixa nesse tempo (encerrarPrevia)
 
 export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; musicas: Musica[]; anoInicial: number | null }) {
   const router = useRouter();
@@ -40,7 +44,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   // Só os anos das décadas que o jogador escolheu ao começar.
   const anosJogo = useMemo(() => anosSelecionados(anos, decadas), [anos, decadas]);
   const feitos = anosJogo.filter((a) => escolhas[a]).length;
-  const musicas = porAno.get(ano) ?? [];
+  const musicas = useMemo(() => porAno.get(ano) ?? [], [porAno, ano]);
   const proximo = anosJogo.find((a) => a > ano) ?? null;
   const anterior = anosJogo.findLast((a) => a < ano) ?? null;
 
@@ -69,8 +73,8 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     /* eslint-enable react-hooks/set-state-in-effect */
     definirAnoAtual(modulo, ano);
     window.history.replaceState(null, "", `/${modulo}/jogar?ano=${ano}`);
-    // pré-carrega capas do próximo ano
-    if (proximo) for (const m of porAno.get(proximo) ?? []) carregarFaixa(m);
+    // adianta só as primeiras do próximo ano (muitas de uma vez esbarram no limite do Deezer)
+    if (proximo) for (const m of (porAno.get(proximo) ?? []).slice(0, 3)) carregarFaixa(m);
   }, [ano, modulo, proximo, porAno]);
 
   // contagem regressiva antes do primeiro ano
@@ -85,12 +89,24 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     return () => clearTimeout(t);
   }, [contagem]);
 
-  // a cada 5 s revela a próxima
+  // cada música toca 10 s, para, e 0,7 s depois aparece a próxima
   useEffect(() => {
-    if (!revelando || contagem !== null || revelados === 0 || revelados >= musicas.length) return;
-    const t = setTimeout(() => setRevelados((r) => r + 1), 5000);
-    return () => clearTimeout(t);
-  }, [revelando, contagem, revelados, musicas.length]);
+    if (!revelando || contagem !== null || revelados === 0) return;
+    const atual = musicas[revelados - 1];
+    let pausa: number | undefined;
+    const t = window.setTimeout(() => {
+      if (atual) encerrarPrevia(atual.id);
+      if (revelados < musicas.length) pausa = window.setTimeout(() => setRevelados((r) => r + 1), FADE_MS + PAUSA_MS);
+      else setRevelando(false);
+    }, TOCA_MS);
+    return () => {
+      clearTimeout(t);
+      clearTimeout(pausa);
+    };
+  }, [revelando, contagem, revelados, musicas]);
+
+  // sair da partida fecha o player
+  useEffect(() => () => fecharPlayer(), []);
 
   // toca a música que acabou de aparecer e já baixa a próxima
   useEffect(() => {
@@ -121,6 +137,8 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
       router.push(`/${modulo}/mata-mata`);
       return;
     }
+    // o resultado é do ano atual; some antes de trocar o ano
+    setResultado(null);
     setAno(a);
     window.scrollTo({ top: 0 });
   }
@@ -144,7 +162,8 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     window.scrollTo({ top: 0 });
     await envio;
     const totais = await totaisDoAno(modulo, ano);
-    setResultado({ escolhida: m.id, totais });
+    // só atualiza se a pessoa ainda estiver no resultado desta escolha (pode já ter avançado)
+    setResultado((r) => (r && r.escolhida === m.id ? { escolhida: m.id, totais } : r));
   }
 
   return (
@@ -244,15 +263,22 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
                 {revelados} de {musicas.length}
               </span>
               <div className="progresso h-1 flex-1">
-                <span key={revelados} className="barra-5s" />
+                <span key={revelados} className="barra-revelar" />
               </div>
-              <span>próxima em 5 s</span>
             </div>
           )}
           {semAutoplay && revelando && (
-            <p className="mb-4 rounded-xl bg-sup-2 px-4 py-2.5 text-sm text-texto-2">
-              O navegador bloqueou o som automático. Toque no play de uma capa para ouvir.
-            </p>
+            <button
+              type="button"
+              onClick={() => {
+                const atual = musicas[revelados - 1];
+                if (atual) carregarFaixa(atual).then((f) => tocarPrevia(atual, f).then((ok) => setSemAutoplay(!ok)));
+              }}
+              className="mb-4 flex w-full items-center gap-3 rounded-2xl bg-roxo px-4 py-3 text-left text-sm font-medium text-white"
+            >
+              <Icone nome="play_arrow" cheio tamanho={24} />
+              O navegador segurou o som. Toque aqui para ouvir.
+            </button>
           )}
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
             {musicas.map((m, i) =>
@@ -304,9 +330,15 @@ function CartaoMusica({
   nova?: boolean;
   aoSalvar: () => void;
 }) {
+  const ref = useRef<HTMLLIElement>(null);
+  // no celular a música nova pode estar abaixo da tela: rola até ela
+  useEffect(() => {
+    if (nova) ref.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [nova]);
   return (
     <li
-      className={`cartao flex flex-col p-2.5 transition-colors sm:p-3 ${
+      ref={ref}
+      className={`cartao flex scroll-mb-28 scroll-mt-24 flex-col p-2.5 transition-colors sm:p-3 ${
         salva ? "bg-sup-2 ring-2 ring-roxo" : nova ? "aparecer bg-sup-2 ring-1 ring-eletrico/60" : "hover:bg-sup-2"
       }`}
     >
@@ -353,7 +385,8 @@ function Resultado({
 }) {
   const total = totais ? Object.values(totais).reduce((a, b) => a + b, 0) : 0;
   const ordenadas = [...musicas].sort((a, b) => (totais?.[b.id] ?? 0) - (totais?.[a.id] ?? 0));
-  const m = musicas.find((x) => x.id === escolhida)!;
+  const m = musicas.find((x) => x.id === escolhida);
+  if (!m) return null;
 
   return (
     <section className="mx-auto grid w-full max-w-5xl gap-6 px-4 pt-8 md:grid-cols-[280px_1fr]">

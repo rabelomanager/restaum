@@ -34,6 +34,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <Subwoofers />
         <div className="relative z-10 flex flex-1 flex-col">{children}</div>
+        <footer className="relative z-10 -mt-24 pb-28 pt-4 text-center text-xs text-texto-3">
+          Site por <span className="font-semibold text-texto-2">Mr Zazz</span>
+        </footer>
         <PlayerBar />
       </body>
     </html>

@@ -36,8 +36,8 @@ export function Subwoofers() {
             {[0, 60, 120, 180, 240, 300].map((g) => (
               <circle
                 key={g}
-                cx={100 + 89 * Math.cos((g * Math.PI) / 180)}
-                cy={100 + 89 * Math.sin((g * Math.PI) / 180)}
+                cx={(100 + 89 * Math.cos((g * Math.PI) / 180)).toFixed(2)}
+                cy={(100 + 89 * Math.sin((g * Math.PI) / 180)).toFixed(2)}
                 r="3.2"
                 fill="#8b3dff"
               />

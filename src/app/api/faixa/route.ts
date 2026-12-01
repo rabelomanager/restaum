@@ -37,7 +37,18 @@ function artistaPrincipal(a: string) {
 
 class FalhaDeezer extends Error {}
 
+/** Busca no Deezer; se ele recusar por excesso de chamadas, espera um pouco e tenta mais uma vez. */
 async function buscar(q: string): Promise<DeezerTrack | null> {
+  try {
+    return await buscarUmaVez(q);
+  } catch (e) {
+    if (!(e instanceof FalhaDeezer)) throw e;
+    await new Promise((ok) => setTimeout(ok, 700));
+    return buscarUmaVez(q);
+  }
+}
+
+async function buscarUmaVez(q: string): Promise<DeezerTrack | null> {
   const r = await fetch(`https://api.deezer.com/search?limit=1&q=${encodeURIComponent(q)}`, {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(5000),

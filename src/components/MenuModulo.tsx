@@ -13,6 +13,7 @@ import {
   type Progresso,
 } from "@/lib/progresso";
 import { Icone } from "./Icone";
+import { Tutorial, tutorialJaVisto } from "./Tutorial";
 
 function rotuloDecadas(decadas: number[] | null | undefined, todas: number[]): string {
   if (!decadas || decadas.length === 0 || decadas.length === todas.length) return "Todas as décadas";
@@ -30,6 +31,8 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
   const [verAnos, setVerAnos] = useState(false);
   const [escolhendo, setEscolhendo] = useState(false);
   const [confirmandoNovo, setConfirmandoNovo] = useState(false);
+  // primeiro jogo no aparelho: mostra o tutorial antes de abrir o primeiro ano
+  const [tutorialPara, setTutorialPara] = useState<string | null>(null);
 
   useEffect(() => {
     // localStorage só existe no navegador
@@ -58,11 +61,17 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
     const primeiro = anosSelecionados(todosAnos, lista)[0];
     iniciarJogo(modulo, lista, primeiro);
     gravarMataMata(modulo, null);
-    router.push(`/${modulo}/jogar?ano=${primeiro}`);
+    const destino = `/${modulo}/jogar?ano=${primeiro}`;
+    if (tutorialJaVisto()) router.push(destino);
+    else {
+      router.prefetch(destino);
+      setTutorialPara(destino);
+    }
   }
 
   return (
     <div className="grid gap-4 lg:grid-cols-[1.25fr_1fr]">
+      {tutorialPara && <Tutorial aoFechar={() => router.push(tutorialPara)} />}
       {/* Cartão principal: começar / continuar */}
       <section className="cartao p-5 sm:p-7" aria-live="polite">
         {prog === null ? (

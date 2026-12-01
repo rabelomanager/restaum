@@ -282,11 +282,11 @@ body {
   to { opacity: 1; transform: none; }
 }
 .aparecer { animation: aparecer 0.45s ease-out; }
-@keyframes barra-5s {
+@keyframes barra-revelar {
   from { width: 0; }
   to { width: 100%; }
 }
-.barra-5s { animation: barra-5s 5s linear forwards; }
+.barra-revelar { animation: barra-revelar 10s linear forwards; }
 @keyframes contagem-pop {
   0% { opacity: 0; transform: scale(1.6); }
   25% { opacity: 1; transform: scale(1); }
