@@ -21,16 +21,22 @@ export const modoOnline = Boolean(url && anonKey);
 
 export type Totais = Record<string, number>; // musica_id -> votos
 
-export async function votar(modulo: string, ano: number, musicaId: string): Promise<void> {
+/** Envia o voto. Devolve uma mensagem para o jogador quando o placar geral recusa o voto. */
+export async function votar(modulo: string, ano: number, musicaId: string): Promise<string | null> {
   const c = sb();
-  if (!c) return;
+  if (!c) return null;
   const { error } = await c.rpc("votar", {
     p_modulo: modulo,
     p_ano: ano,
     p_musica_id: musicaId,
     p_dispositivo: idDispositivo(),
   });
-  if (error) console.warn("[votar]", error.message);
+  if (!error) return null;
+  console.warn("[votar]", error.message);
+  // 53400 = limite de votos por endereço (definido no banco)
+  return error.code === "53400"
+    ? "Muitos votos vindos da sua rede agora. Sua escolha ficou salva aqui, mas não entrou no placar geral."
+    : "Não deu para registrar o voto no placar geral. Sua escolha ficou salva neste aparelho.";
 }
 
 function totaisLocais(modulo: string, ano?: number): Totais {

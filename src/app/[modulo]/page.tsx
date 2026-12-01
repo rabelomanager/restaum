@@ -10,7 +10,7 @@ export function generateStaticParams() {
 export async function generateMetadata(props: PageProps<"/[modulo]">) {
   const { modulo } = await props.params;
   const m = getModulo(modulo);
-  return { title: m ? `${m.nome} — Resta Um` : "Resta Um" };
+  return { title: m ? `${m.nome} | Resta Um` : "Resta Um" };
 }
 
 export default async function PaginaModulo(props: PageProps<"/[modulo]">) {
@@ -28,17 +28,17 @@ export default async function PaginaModulo(props: PageProps<"/[modulo]">) {
       <BarraTopo atual={m.slug} />
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 pb-32">
         <section className="pb-8 pt-10 sm:pt-14">
-          <p className="text-sm font-medium uppercase tracking-[0.14em] text-texto-3">Uma música por ano · só uma resta</p>
+          <p className="text-sm font-medium uppercase tracking-[0.14em] text-texto-3">Uma música por ano</p>
           <h1 className="mt-2 text-[clamp(2.4rem,6vw,4.2rem)] font-extrabold leading-[1.02] tracking-tight">{m.nome}</h1>
           <p className="mt-3 max-w-xl text-base text-texto-2 sm:text-lg">
-            A cada ano, as 10 mais tocadas entre as músicas lançadas naquele ano. Salve uma, deixe nove para trás — e no fim
-            descubra qual resta.
+            Cada ano traz as 10 mais tocadas entre as músicas lançadas nele. Você fica com uma e as outras saem. No final, as
+            suas escolhas se enfrentam até sobrar uma.
           </p>
           <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-sm">
             <div>
               <dt className="text-texto-3">Anos</dt>
               <dd className="text-xl font-bold">
-                {anos[0]}–{anos.at(-1)}
+                {anos[0]} a {anos.at(-1)}
               </dd>
             </div>
             <div>
@@ -56,7 +56,7 @@ export default async function PaginaModulo(props: PageProps<"/[modulo]">) {
 
         <section className="mt-12">
           <h2 className="text-lg font-semibold">Módulos por estilo</h2>
-          <p className="text-sm text-texto-3">Em breve, cada estilo com o próprio ranking.</p>
+          <p className="text-sm text-texto-3">Logo cada estilo vai ter o seu próprio jogo e ranking.</p>
           <ul className="mt-3 flex flex-wrap gap-2">
             {emBreve.map((e) => (
               <li key={e.slug} className="flex h-9 items-center gap-2 rounded-[10px] bg-sup-1 px-3.5 text-sm text-texto-3">

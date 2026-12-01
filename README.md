@@ -1,12 +1,12 @@
-# Resta Um — Músicas
+# Resta Um: Músicas
 
 Jogo de votação: a cada ano aparecem 10 músicas e você **salva só uma**. No fim, as suas
 escolhas se enfrentam num **mata-mata** até sobrar a última. Rankings mostram o que o
 público mais salvou em cada ano e década.
 
-- **Módulos principais:** `/internacionais` (gringas) e `/brasileiras` — 1970 a 2025, 10 músicas por ano.
+- **Módulos principais:** `/internacionais` (gringas) e `/brasileiras`, de 1970 a 2025, 10 músicas por ano.
 - **Estilos musicais:** toda música tem um `genero` (veja `src/lib/generos.ts`). Os módulos por
-  estilo já estão declarados em `src/lib/catalogo.ts` (`MODULOS`) com `ativo: false` — para lançar
+  estilo já estão declarados em `src/lib/catalogo.ts` (`MODULOS`) com `ativo: false`. Para lançar
   um (ex.: Sertanejo), basta mudar para `true`. Ele ganha rota, placar e mata-mata próprios.
 - **Playlist:** em "Suas escolhas" o jogador exporta as músicas salvas para o **Spotify** (login
   PKCE, cria a playlist na conta dele) ou para o **YouTube** (playlist temporária com até 50
@@ -36,20 +36,34 @@ O ano é sempre o do lançamento do single (ou do álbum, se não houve single),
 O `id` de cada música é gerado de `ano + título + artista`; trocar a ordem não embaralha votos,
 mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).
 
+Sempre que mudar `src/data/*.json`, rode `node scripts/gerar-catalogo-sql.mjs` e aplique de novo o
+`0003_catalogo_dados.sql` no Supabase. O banco só aceita votos em músicas dessa lista.
+
+## Segurança
+
+- Votos e mata-mata passam por funções no banco que validam módulo, ano e música, e limitam
+  votos e aparelhos novos por IP (o banco guarda só um hash do IP).
+- As tabelas não podem ser lidas nem gravadas direto com a chave pública.
+- `/api/faixa` e `/api/youtube` aceitam só IDs do catálogo e têm limite por IP; a do YouTube só
+  responde ao próprio site.
+- Cabeçalhos de segurança (CSP, HSTS, anti-iframe) ficam em `next.config.ts`.
+- Login do Spotify usa PKCE com `state`.
+
 ## Configuração dos serviços
 
 Copie `.env.example` para `.env.local` e preencha.
 
-1. **Supabase** — crie um projeto, rode `supabase/migrations/0001_votacao.sql` no SQL Editor e
+1. **Supabase**: crie um projeto, rode no SQL Editor, em ordem, `0001_votacao.sql`, `0002_seguranca.sql`
+   e `0003_catalogo_dados.sql` (pasta `supabase/migrations`), e
    copie a `Project URL` e a chave publicável (sb_publishable_...) para `NEXT_PUBLIC_SUPABASE_URL` e
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
    `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.
-2. **Spotify** — em developer.spotify.com crie um app (Web API), cadastre os Redirect URIs
+2. **Spotify**: em developer.spotify.com crie um app (Web API), cadastre os Redirect URIs
    `http://127.0.0.1:3000/spotify/callback` e `https://SEU-DOMINIO/spotify/callback`, e coloque o
    Client ID em `NEXT_PUBLIC_SPOTIFY_CLIENT_ID`. Atenção: em "Development mode" só usuários
    adicionados manualmente no painel conseguem logar; para abrir ao público é preciso pedir
    "Extended quota" ao Spotify.
-3. **YouTube** — no Google Cloud ative a *YouTube Data API v3*, crie uma API key (restrinja à
+3. **YouTube**: no Google Cloud ative a *YouTube Data API v3*, crie uma API key (restrinja à
    API) e coloque em `YOUTUBE_API_KEY` (só servidor). Cada busca usa 100 unidades da cota diária
    de 10.000 (~100 músicas/dia sem cache). Sem a chave, o botão mostra links de busca por música.
-4. **Vercel** — importe o repositório do GitHub e cadastre as mesmas variáveis de ambiente.
+4. **Vercel**: importe o repositório do GitHub e cadastre as mesmas variáveis de ambiente.

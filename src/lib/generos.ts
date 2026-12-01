@@ -1,6 +1,6 @@
 // Taxonomia de estilos musicais.
 // Toda música do catálogo tem exatamente um `genero`. Os módulos por estilo
-// (ex.: /sertanejo, /funk, /rock) serão criados a partir destes slugs — veja
+// (ex.: /sertanejo, /funk, /rock) serão criados a partir destes slugs. Veja
 // `MODULOS` em src/lib/catalogo.ts.
 
 export type Origem = "internacional" | "brasil";

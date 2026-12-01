@@ -1,8 +1,8 @@
--- Resta Um — votação de músicas
+-- Resta Um: votação de músicas
 -- Rode este arquivo no SQL Editor do Supabase (ou via `supabase db push`).
 --
 -- Modelo: votação anônima. Cada aparelho tem um UUID gerado no navegador e
--- pode ter 1 voto por (módulo, ano) — votar de novo troca o voto.
+-- pode ter 1 voto por (módulo, ano), e votar de novo troca o voto.
 -- As tabelas ficam fechadas (RLS sem políticas); o site só fala com o banco
 -- pelas funções abaixo, que validam os dados.
 

@@ -29,6 +29,7 @@ export function Jogo({ modulo, anoInicial }: { modulo: string; anoInicial: numbe
   const [rapido, setRapido] = useState(false);
   const [escolhas, setEscolhas] = useState<Record<number, string>>({});
   const [decadas, setDecadas] = useState<number[] | null>(null);
+  const [aviso, setAviso] = useState<string | null>(null);
 
   // Só os anos das décadas que o jogador escolheu ao começar.
   const anosJogo = useMemo(() => anosSelecionados(anos, decadas), [anos, decadas]);
@@ -67,7 +68,10 @@ export function Jogo({ modulo, anoInicial }: { modulo: string; anoInicial: numbe
     const p = salvarEscolha(modulo, ano, m.id, proximo);
     setEscolhas({ ...p.escolhas });
     setEscolhaDoAno(m.id);
-    const envio = votar(modulo, ano, m.id);
+    const envio = votar(modulo, ano, m.id).then((msg) => {
+      setAviso(msg);
+      if (msg) setTimeout(() => setAviso(null), 6000);
+    });
     if (rapido) {
       irPara(proximo);
       return;
@@ -135,6 +139,12 @@ export function Jogo({ modulo, anoInicial }: { modulo: string; anoInicial: numbe
           <span className="rounded-none" style={{ width: `${(feitos / Math.max(anosJogo.length, 1)) * 100}%` }} />
         </div>
       </header>
+
+      {aviso && (
+        <p role="status" className="mx-auto mt-4 w-[calc(100%-2rem)] max-w-6xl rounded-xl bg-sup-2 px-4 py-3 text-sm text-texto-2">
+          {aviso}
+        </p>
+      )}
 
       {!resultado ? (
         <section className="mx-auto w-full max-w-6xl px-4 pt-6">
@@ -234,7 +244,7 @@ function Resultado({
       <div className="cartao p-4 sm:p-6">
         <h2 className="text-lg font-semibold">{modoOnline ? `Como o público votou em ${ano}` : `Placar de ${ano}`}</h2>
         <p className="text-sm text-texto-3">
-          {modoOnline ? `${total} voto(s)` : "Modo local — o placar geral aparece quando o Supabase estiver conectado."}
+          {modoOnline ? `${total} voto(s)` : "Placar só deste aparelho por enquanto."}
         </p>
         {!totais ? (
           <div className="mt-4 space-y-2">

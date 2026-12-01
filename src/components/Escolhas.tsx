@@ -80,7 +80,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
   const [linksYt, setLinksYt] = useState<string[]>([]);
   const [copiado, setCopiado] = useState(false);
 
-  const nome = `Resta Um — ${nomeModulo}`;
+  const nome = `Resta Um: ${nomeModulo}`;
   const lista = musicas.map((m) => ({ titulo: m.titulo, artista: m.artista }));
 
   async function youtube() {
@@ -89,9 +89,10 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
       const r = await fetch("/api/youtube", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ musicas: lista }),
+        body: JSON.stringify({ ids: musicas.map((m) => m.id) }),
       });
       if (r.status === 501) return setEstadoYt("sem-chave");
+      if (r.status === 429) return setEstadoYt("erro");
       if (!r.ok) return setEstadoYt("erro");
       const { ids } = (await r.json()) as { ids: (string | null)[] };
       const validos = ids.filter((x): x is string => Boolean(x));
@@ -108,7 +109,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
   }
 
   async function copiar() {
-    const texto = musicas.map((m) => `${m.ano} — ${m.titulo} — ${m.artista}`).join("\n");
+    const texto = musicas.map((m) => `${m.ano}, ${m.titulo}, ${m.artista}`).join("\n");
     await navigator.clipboard.writeText(`${nome}\n\n${texto}`);
     setCopiado(true);
     setTimeout(() => setCopiado(false), 2000);
@@ -177,7 +178,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
                   rel="noopener noreferrer"
                   href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${m.artista} ${m.titulo}`)}`}
                 >
-                  {m.ano} · {m.titulo} — {m.artista}
+                  {m.ano} · {m.titulo}, {m.artista}
                 </a>
               </li>
             ))}

@@ -4,7 +4,7 @@ import { Icone } from "./Icone";
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2 rounded-full pr-2" aria-label="Resta Um — início">
+    <Link href="/" className="flex items-center gap-2 rounded-full pr-2" aria-label="Resta Um, página inicial">
       <span className="flex h-9 w-9 items-center justify-center rounded-[11px] bg-roxo text-white">
         <Icone nome="graphic_eq" tamanho={22} />
       </span>

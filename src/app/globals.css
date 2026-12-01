@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 /*
-  Paleta — regra 60·30·10
+  Paleta, regra 60-30-10
   60%  neutro   preto carvão           → fundo da página
   30%  secundário  carvão elevado      → cartões, menus, barras
   10%  vibrante  roxo / roxo elétrico  → play, progresso, filtros ativos
   As capas dos álbuns já são coloridas: o resto da interface fica neutro.
 */
 :root {
-  /* 60 — neutro */
+  /* 60: neutro */
   --fundo: #111014;
-  /* 30 — secundário (superfícies M3: container → container-highest) */
+  /* 30: secundário (superfícies M3: container → container-highest) */
   --sup-1: #1b1a1f;
   --sup-2: #24222a;
   --sup-3: #2f2c35;
@@ -20,7 +20,7 @@
   --texto: #ece7f1;
   --texto-2: #b5aec0;
   --texto-3: #857e90;
-  /* 10 — vibrante */
+  /* 10: vibrante */
   --roxo: #8b3dff;
   --roxo-claro: #a066ff;
   --eletrico: #c77dff;

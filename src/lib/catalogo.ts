@@ -126,7 +126,7 @@ export function anosDoModulo(modulo: Modulo): number[] {
   return [...musicasPorAno(modulo).keys()];
 }
 
-/** Contagem de músicas por gênero dentro de um módulo — útil para planejar os módulos por estilo. */
+/** Contagem de músicas por gênero dentro de um módulo, útil para planejar os módulos por estilo. */
 export function generosNoModulo(modulo: Modulo): { genero: Genero; nome: string; total: number }[] {
   const cont = new Map<Genero, number>();
   for (const lista of musicasPorAno(modulo).values())

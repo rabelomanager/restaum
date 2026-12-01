@@ -10,14 +10,17 @@ export type Faixa = { capa: string | null; previa: string | null; link: string |
 const cache = new Map<string, Promise<Faixa>>();
 const VAZIA: Faixa = { capa: null, previa: null, link: null };
 
-export function carregarFaixa(m: Pick<Musica, "id" | "titulo" | "artista">): Promise<Faixa> {
+export function carregarFaixa(m: Pick<Musica, "id">): Promise<Faixa> {
   let p = cache.get(m.id);
   if (!p) {
-    const qs = new URLSearchParams({ titulo: m.titulo, artista: m.artista });
-    p = fetch(`/api/faixa?${qs}`)
+    p = fetch(`/api/faixa?id=${encodeURIComponent(m.id)}`)
       .then((r) => (r.ok ? (r.json() as Promise<Faixa>) : VAZIA))
       .catch(() => VAZIA);
     cache.set(m.id, p);
+    // se falhar, permite tentar de novo depois
+    p.then((f) => {
+      if (!f.capa && !f.previa) setTimeout(() => cache.delete(m.id), 60_000);
+    });
   }
   return p;
 }

@@ -20,6 +20,12 @@ export type PedidoPlaylist = {
 
 const K_VERIFIER = "restaum:spotify:verifier";
 const K_PEDIDO = "restaum:spotify:pedido";
+const K_STATE = "restaum:spotify:state";
+
+/** Só aceita caminhos internos (evita redirecionar para outro site). */
+export function caminhoInterno(c: unknown): string {
+  return typeof c === "string" && /^\/[A-Za-z0-9/_-]*$/.test(c) && !c.startsWith("//") ? c : "/";
+}
 
 function redirectUri() {
   return `${window.location.origin}/spotify/callback`;
@@ -36,8 +42,11 @@ export async function iniciarExportacaoSpotify(pedido: PedidoPlaylist) {
   if (!CLIENT_ID) throw new Error("Spotify não configurado");
   const verifier = base64url(crypto.getRandomValues(new Uint8Array(64)));
   const challenge = base64url(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(verifier)));
+  // "state" aleatório: o retorno só é aceito se vier deste mesmo pedido (proteção contra CSRF).
+  const state = base64url(crypto.getRandomValues(new Uint8Array(24)));
   sessionStorage.setItem(K_VERIFIER, verifier);
-  sessionStorage.setItem(K_PEDIDO, JSON.stringify(pedido));
+  sessionStorage.setItem(K_STATE, state);
+  sessionStorage.setItem(K_PEDIDO, JSON.stringify({ ...pedido, voltarPara: caminhoInterno(pedido.voltarPara) }));
 
   const params = new URLSearchParams({
     client_id: CLIENT_ID,
@@ -46,6 +55,7 @@ export async function iniciarExportacaoSpotify(pedido: PedidoPlaylist) {
     code_challenge_method: "S256",
     code_challenge: challenge,
     scope: ESCOPOS,
+    state,
   });
   window.location.href = `https://accounts.spotify.com/authorize?${params}`;
 }
@@ -69,11 +79,17 @@ async function trocarCodigo(code: string): Promise<string> {
   return j.access_token;
 }
 
-async function api<T>(token: string, caminho: string, init?: RequestInit): Promise<T> {
+async function api<T>(token: string, caminho: string, init?: RequestInit, tentativa = 0): Promise<T> {
   const r = await fetch(`${API}${caminho}`, {
     ...init,
     headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", ...init?.headers },
   });
+  if (r.status === 429 && tentativa < 3) {
+    // limite do Spotify: espera o tempo pedido e tenta de novo
+    const espera = Math.min(Number(r.headers.get("Retry-After")) || 2, 10);
+    await new Promise((ok) => setTimeout(ok, espera * 1000));
+    return api<T>(token, caminho, init, tentativa + 1);
+  }
   if (!r.ok) {
     const err = new Error(`Spotify ${r.status} em ${caminho}`) as Error & { status?: number };
     err.status = r.status;
@@ -104,13 +120,38 @@ export type ResultadoSpotify = { url: string; encontradas: number; total: number
 /** Chamado na página /spotify/callback. */
 export async function concluirExportacaoSpotify(
   code: string,
+  state: string | null,
   aoProgredir?: (feitas: number, total: number) => void,
 ): Promise<ResultadoSpotify> {
+  const esperado = sessionStorage.getItem(K_STATE);
+  sessionStorage.removeItem(K_STATE);
+  if (!esperado || state !== esperado) throw new Error("Login do Spotify inválido ou expirado. Tente de novo.");
+
   const pedidoRaw = sessionStorage.getItem(K_PEDIDO);
   if (!pedidoRaw) throw new Error("Não encontrei a lista de músicas. Volte e tente de novo.");
   const pedido = JSON.parse(pedidoRaw) as PedidoPlaylist;
-  const token = await trocarCodigo(code);
+  if (!Array.isArray(pedido.musicas)) throw new Error("Lista de músicas inválida.");
+  pedido.musicas = pedido.musicas.slice(0, 100);
+  let token: string;
+  try {
+    token = await trocarCodigo(code);
+  } finally {
+    // o verifier vale para uma troca só
+    sessionStorage.removeItem(K_VERIFIER);
+  }
 
+  try {
+    return await criarPlaylist(token, pedido, aoProgredir);
+  } finally {
+    sessionStorage.removeItem(K_PEDIDO);
+  }
+}
+
+async function criarPlaylist(
+  token: string,
+  pedido: PedidoPlaylist,
+  aoProgredir?: (feitas: number, total: number) => void,
+): Promise<ResultadoSpotify> {
   const uris: string[] = [];
   for (let i = 0; i < pedido.musicas.length; i++) {
     const uri = await buscarFaixa(token, pedido.musicas[i].titulo, pedido.musicas[i].artista);
@@ -123,8 +164,10 @@ export async function concluirExportacaoSpotify(
   let playlist: Playlist;
   try {
     playlist = await api<Playlist>(token, "/me/playlists", { method: "POST", body: corpo });
-  } catch {
+  } catch (e) {
     // Endpoint antigo, caso o novo não esteja disponível.
+    const status = (e as { status?: number }).status;
+    if (status !== 404 && status !== 405) throw e;
     const me = await api<{ id: string }>(token, "/me");
     playlist = await api<Playlist>(token, `/users/${encodeURIComponent(me.id)}/playlists`, { method: "POST", body: corpo });
   }
@@ -133,12 +176,13 @@ export async function concluirExportacaoSpotify(
     const lote = JSON.stringify({ uris: uris.slice(i, i + 100) });
     try {
       await api(token, `/playlists/${playlist.id}/items`, { method: "POST", body: lote });
-    } catch {
+    } catch (e) {
+      // endpoint antigo só se o novo não existir
+      if ((e as { status?: number }).status !== 404) throw e;
       await api(token, `/playlists/${playlist.id}/tracks`, { method: "POST", body: lote });
     }
   }
 
-  sessionStorage.removeItem(K_VERIFIER);
-  sessionStorage.removeItem(K_PEDIDO);
-  return { url: playlist.external_urls.spotify, encontradas: uris.length, total: pedido.musicas.length, voltarPara: pedido.voltarPara };
+  const url = /^https:\/\/open\.spotify\.com\//.test(playlist.external_urls.spotify) ? playlist.external_urls.spotify : "https://open.spotify.com/";
+  return { url, encontradas: uris.length, total: pedido.musicas.length, voltarPara: caminhoInterno(pedido.voltarPara) };
 }

@@ -5,7 +5,7 @@ import "./globals.css";
 
 const roboto = Roboto_Flex({ variable: "--font-roboto-flex", subsets: ["latin", "latin-ext"] });
 
-// Material Symbols Rounded — só os ícones usados (lista em ordem alfabética, exigência da API).
+// Material Symbols Rounded: só os ícones usados (em ordem alfabética, como a API exige).
 const ICONES = [
   "album", "arrow_back", "arrow_forward", "bolt", "calendar_month", "check", "check_circle", "chevron_left",
   "chevron_right", "close", "content_copy", "emoji_events", "expand_less", "expand_more", "graphic_eq",
@@ -17,8 +17,8 @@ const URL_ICONES =
   ICONES.join(",");
 
 export const metadata: Metadata = {
-  title: "Resta Um — Músicas",
-  description: "Uma música por ano. Só uma resta. Vote nas maiores músicas internacionais e brasileiras de cada ano.",
+  title: "Resta Um | Músicas",
+  description: "Escolha uma música por ano entre as mais tocadas, nacionais e gringas, e veja qual delas fica até o fim.",
 };
 
 export const viewport: Viewport = { themeColor: "#111014" };

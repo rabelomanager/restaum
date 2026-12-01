@@ -20,7 +20,9 @@ export default function CallbackSpotify() {
       setErro(params.get("error") === "access_denied" ? "Você cancelou o login no Spotify." : "Login no Spotify não concluído.");
       return;
     }
-    concluirExportacaoSpotify(code, (f, t) => setProgresso([f, t]))
+    // remove o código da barra de endereço (não fica no histórico nem em logs de referer)
+    window.history.replaceState(null, "", "/spotify/callback");
+    concluirExportacaoSpotify(code, params.get("state"), (f, t) => setProgresso([f, t]))
       .then(setResultado)
       .catch((e: Error) => setErro(e.message));
   }, []);
