@@ -149,7 +149,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
         const enviado = { ...novo, enviado: true };
         setMm(enviado);
         gravarMataMata(modulo, enviado);
-        rankingMataMata(modulo).then(setRanking);
+        rankingMataMata(modulo, true).then(setRanking);
       }
     }
   }

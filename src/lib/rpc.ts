@@ -11,20 +11,20 @@ export type RespostaRpc<T> = { data: T | null; error: ErroRpc | null };
 
 /**
  * Chama public.<funcao>(args). `chave` troca a chave publicável pela secreta (só no servidor).
- * `pagina`: para funções que devolvem muitas linhas (o Supabase entrega no máximo 1.000 por vez).
+ * `consulta`: filtros e paginação do PostgREST sobre o resultado, por exemplo
+ *   { musica_id: "eq.x" } ou { order: "musica_id", offset: "0", limit: "1000" }
+ *   (o Supabase entrega no máximo 1.000 linhas por vez).
  */
 export async function rpc<T>(
   funcao: string,
   args: Record<string, unknown>,
   chave?: string,
-  pagina?: { inicio: number; quantas: number; ordem: string },
+  consulta?: Record<string, string>,
 ): Promise<RespostaRpc<T>> {
   const k = chave ?? CHAVE_PUBLICA;
   if (!URL_SUPABASE || !k) return { data: null, error: { message: "Supabase não configurado" } };
   try {
-    const faixa = pagina
-      ? `?order=${encodeURIComponent(pagina.ordem)}&offset=${pagina.inicio}&limit=${pagina.quantas}`
-      : "";
+    const faixa = consulta ? `?${new URLSearchParams(consulta)}` : "";
     const r = await fetch(`${URL_SUPABASE}/rest/v1/rpc/${encodeURIComponent(funcao)}${faixa}`, {
       method: "POST",
       headers: { apikey: k, "Content-Type": "application/json", Accept: "application/json" },

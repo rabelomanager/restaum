@@ -12,7 +12,7 @@ import {
   limpar,
   mesmoArtista,
   notaDoTitulo,
-  previasGuardadas,
+  previaGuardada,
   VAZIO,
   type Corpo,
 } from "@/lib/previas";
@@ -119,7 +119,7 @@ export async function GET(req: Request) {
   if (!musica) return Response.json({ erro: "música não encontrada" }, { status: 404 });
 
   if (!fresca) {
-    const guardada = (await previasGuardadas()).get(chave);
+    const guardada = await previaGuardada(chave);
     if (guardada?.previa) return Response.json(guardada, { headers: CABECALHOS_GUARDADA });
   }
 

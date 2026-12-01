@@ -24,7 +24,11 @@ type Linha = { musica_id: string; previa: string; capa: string | null; link: str
 async function carregarTodas(): Promise<Map<string, Corpo> | null> {
   const mapa = new Map<string, Corpo>();
   for (let inicio = 0; inicio < 20_000; inicio += 1000) {
-    const { data, error } = await rpc<Linha[]>("previas_guardadas", {}, undefined, { inicio, quantas: 1000, ordem: "musica_id" });
+    const { data, error } = await rpc<Linha[]>("previas_guardadas", {}, undefined, {
+      order: "musica_id",
+      offset: String(inicio),
+      limit: "1000",
+    });
     if (error || !data) {
       if (error) console.warn("[previas_guardadas]", error.message);
       return null;
@@ -35,6 +39,30 @@ async function carregarTodas(): Promise<Map<string, Corpo> | null> {
   return mapa;
 }
 
+// ── Uma prévia só (o que a rota /api/faixa usa) ───────────────────
+// Busca só a linha da música pedida (~0,4 KB) e guarda 6 h em memória, para não baixar a
+// lista inteira (~480 KB) a cada instância do servidor: isso gastaria a franquia de
+// tráfego do Supabase. Uma troca feita pela tarefa das 4h chega em até 6 h; se a guardada
+// falhar antes disso, o navegador pede uma fresca (Deezer/Apple) na hora.
+const umaPorVez = new Map<string, { quando: number; corpo: Corpo | null }>();
+const VALIDADE_UMA = 6 * 60 * 60_000;
+
+export async function previaGuardada(id: string): Promise<Corpo | null> {
+  const guardada = umaPorVez.get(id);
+  if (guardada && Date.now() - guardada.quando < VALIDADE_UMA) return guardada.corpo;
+  const { data, error } = await rpc<Linha[]>("previas_guardadas", {}, undefined, { musica_id: `eq.${id}` });
+  if (error || !data) {
+    if (error) console.warn("[previas_guardadas]", error.message);
+    return guardada?.corpo ?? null; // falhou: fica com o que tinha
+  }
+  const r = data[0];
+  const corpo = r ? { previa: r.previa, capa: r.capa, link: r.link } : null;
+  umaPorVez.set(id, { quando: Date.now(), corpo });
+  if (umaPorVez.size > 3000) umaPorVez.delete(umaPorVez.keys().next().value!);
+  return corpo;
+}
+
+/** Todas as prévias (só a tarefa diária usa: lê a lista inteira uma vez por dia). */
 export async function previasGuardadas(): Promise<Map<string, Corpo>> {
   if (guardadas && Date.now() - guardadas.quando < VALIDADE) return guardadas.mapa;
   carregando ??= carregarTodas()

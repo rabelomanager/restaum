@@ -47,14 +47,20 @@ export async function totaisDoAno(modulo: string, ano: number): Promise<Totais> 
   return paraTotais(data);
 }
 
+/** Placar do módulo pela rota do site (cache de 5 min na CDN, poupa o Supabase). */
+async function placar<T>(modulo: string, tipo: "totais" | "campeas", fresco = false): Promise<T | null> {
+  try {
+    const r = await fetch(`/api/placar?modulo=${encodeURIComponent(modulo)}&tipo=${tipo}${fresco ? "&fresco=1" : ""}`);
+    return r.ok ? ((await r.json()) as T) : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function totaisDoModulo(modulo: string): Promise<Totais> {
   if (!modoOnline) return totaisLocais(modulo);
-  const { data, error } = await rpc<Linha[]>("totais_do_modulo", { p_modulo: modulo });
-  if (error || !data) {
-    if (error) console.warn("[totais_do_modulo]", error.message);
-    return totaisLocais(modulo);
-  }
-  return paraTotais(data);
+  const data = await placar<Linha[]>(modulo, "totais");
+  return data ? paraTotais(data) : totaisLocais(modulo);
 }
 
 export async function registrarCampeao(
@@ -77,9 +83,8 @@ export async function registrarCampeao(
   return !error;
 }
 
-export async function rankingMataMata(modulo: string): Promise<{ musica_id: string; vitorias: number }[]> {
+/** `fresco`: logo depois de registrar a campeã, para ela já aparecer no ranking. */
+export async function rankingMataMata(modulo: string, fresco = false): Promise<{ musica_id: string; vitorias: number }[]> {
   if (!modoOnline) return [];
-  const { data, error } = await rpc<{ musica_id: string; vitorias: number }[]>("ranking_mata_mata", { p_modulo: modulo });
-  if (error) console.warn("[ranking_mata_mata]", error.message);
-  return data ?? [];
+  return (await placar<{ musica_id: string; vitorias: number }[]>(modulo, "campeas", fresco)) ?? [];
 }
