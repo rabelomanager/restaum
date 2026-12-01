@@ -11,12 +11,12 @@ export const TAMANHOS: Record<Formato, { width: number; height: number }> = {
   story: { width: 1080, height: 1920 },
 };
 
-const FUNDO = "#111014";
-const SUP = "#1b1820";
-const ROXO = "#8b3dff";
-const ELETRICO = "#c77dff";
-const TEXTO = "#f4f1f8";
-const TEXTO_2 = "#b9b2c4";
+export const FUNDO = "#111014";
+export const SUP = "#1b1820";
+export const ROXO = "#8b3dff";
+export const ELETRICO = "#c77dff";
+export const TEXTO = "#f4f1f8";
+export const TEXTO_2 = "#b9b2c4";
 
 export function fontesDaArte() {
   const ler = (peso: number) => fs.readFileSync(path.join(process.cwd(), "src", "fontes", `Roboto-${peso}.ttf`));
@@ -28,7 +28,7 @@ export function fontesDaArte() {
 }
 
 /** O alto-falante dos subwoofers (o mesmo desenho do favicon). */
-function altoFalante(): string {
+export function altoFalante(): string {
   const parafusos = [0, 60, 120, 180, 240, 300]
     .map((g) => {
       const x = (100 + 89 * Math.cos((g * Math.PI) / 180)).toFixed(1);
@@ -54,14 +54,14 @@ function altoFalante(): string {
 }
 
 /** Ícones simples em SVG (a fonte não tem ▶ nem ✓). */
-const svgUrl = (svg: string) => `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
-const PLAY = svgUrl(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#fff"/></svg>`);
+export const svgUrl = (svg: string) => `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
+export const PLAY = svgUrl(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#fff"/></svg>`);
 const CHECK = svgUrl(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
 );
 
 /** Marca: quadrado roxo com barras de equalizador + nome. */
-function Marca({ escala }: { escala: number }) {
+export function Marca({ escala }: { escala: number }) {
   const barras = [0.45, 0.8, 1, 0.65, 0.35];
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 18 * escala }}>

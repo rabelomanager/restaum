@@ -18,6 +18,7 @@ import { nomeGenero } from "@/lib/generos";
 import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMata as MM } from "@/lib/progresso";
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
 import { Capa } from "./Capa";
+import { CompartilharCampea } from "./CompartilharCampea";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
 
@@ -224,16 +225,22 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
         )}
 
         {campeao && (
-          <section className="cartao mt-6 grid items-center gap-6 p-5 sm:grid-cols-[260px_1fr] sm:p-8">
-            <Capa musica={campeao} />
+          <section className="cartao mt-6 grid grid-cols-1 items-center gap-6 p-5 sm:grid-cols-[260px_minmax(0,1fr)] sm:p-8">
+            <Capa musica={campeao} className="mx-auto max-w-[260px]" />
             <div>
               <p className="flex items-center gap-2 text-sm font-medium text-texto-2">
                 <Icone nome="emoji_events" cheio tamanho={20} className="text-eletrico" /> Campeã · {campeao.ano}
               </p>
               <p className="mt-2 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{campeao.titulo}</p>
               <p className="mt-1 text-lg text-texto-2">{campeao.artista}</p>
-              <div className="mt-6 flex flex-wrap gap-2">
-                <Link href={`/${modulo}/escolhas`} className="botao botao-cheio">
+              <div className="mt-6 flex flex-wrap items-start gap-2">
+                <CompartilharCampea
+                  modulo={modulo}
+                  campea={campeao}
+                  vice={viceDe(mm!, campeao.id, getMusica)}
+                  participantes={escolhas.length}
+                />
+                <Link href={`/${modulo}/escolhas`} className="botao botao-contorno">
                   <Icone nome="queue_music" tamanho={20} /> Criar playlist
                 </Link>
                 <button type="button" onClick={refazer} className="botao botao-contorno">
@@ -309,6 +316,14 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
       </div>
     </main>
   );
+}
+
+/** Quem perdeu a final para a campeã. */
+function viceDe(mm: MM, campeaId: string, getMusica: (id: string) => Musica | undefined): Musica | null {
+  for (const rodada of [...mm.rodadas].reverse())
+    for (const c of rodada)
+      if (c.b && c.vencedor === campeaId) return getMusica(c.a === campeaId ? c.b : c.a) ?? null;
+  return null;
 }
 
 function Lutador({
