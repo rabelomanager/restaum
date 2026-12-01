@@ -258,22 +258,67 @@ body {
 }
 
 /* Subwoofers do fundo: pulsam de leve enquanto uma prévia toca */
-.subwoofers .sw-cone {
+/* Subwoofers: em silêncio "respiram" devagar; tocando, batem a ~120 BPM com
+   o cone empurrando, a tampa atrasada, o anel roxo acendendo, ondas saindo e a caixa tremendo. */
+.subwoofers .sw-cone,
+.subwoofers .sw-tampa,
+.subwoofers .sw-onda,
+.subwoofers .sw-peca {
   transform-box: fill-box;
   transform-origin: center;
 }
-.subwoofers.tocando .sw-cone {
-  animation: bater 0.47s ease-in-out infinite;
+.subwoofers .sw-cone { animation: respirar 4s ease-in-out infinite; }
+.subwoofers .sw-brilho { opacity: 0.06; transition: opacity 0.6s; }
+.subwoofers .sw-onda { opacity: 0; }
+.subwoofers .sw-peca { transition: opacity 0.6s, filter 0.6s; }
+
+.subwoofers.tocando .sw-cone { animation: bater 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) infinite; }
+.subwoofers.tocando .sw-tampa { animation: tampa 0.5s ease-out infinite; }
+.subwoofers.tocando .sw-brilho { animation: brilho 0.5s ease-out infinite; }
+.subwoofers.tocando .sw-onda { animation: onda 1s ease-out infinite; }
+.subwoofers.tocando .sw-onda-2 { animation-delay: 0.5s; }
+.subwoofers.tocando .sw-peca { animation: tremer 0.5s linear infinite; filter: brightness(1.45) saturate(1.2); }
+.subwoofers.tocando .sw-peca:nth-of-type(3) { animation-delay: 0.12s; }
+.subwoofers.tocando .sw-peca:nth-of-type(4) { animation-delay: 0.25s; }
+
+@keyframes respirar {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.015); }
 }
 @keyframes bater {
-  0%, 100% { transform: scale(1); }
-  35% { transform: scale(1.045); }
+  0% { transform: scale(1); }
+  12% { transform: scale(1.11); }
+  32% { transform: scale(0.96); }
+  55% { transform: scale(1.03); }
+  100% { transform: scale(1); }
 }
-.subwoofers .sw-peca {
-  transition: opacity 0.6s;
+@keyframes tampa {
+  0%, 100% { transform: scale(1); }
+  20% { transform: scale(1.16); }
+  45% { transform: scale(0.94); }
+}
+@keyframes brilho {
+  0% { opacity: 0.85; }
+  100% { opacity: 0.12; }
+}
+@keyframes onda {
+  0% { transform: scale(0.95); opacity: 0.55; }
+  100% { transform: scale(1.42); opacity: 0; }
+}
+@keyframes tremer {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-1.5px, 1px); }
+  20% { transform: translate(1.5px, -1px); }
+  30% { transform: translate(-0.5px, 0.5px); }
+  40% { transform: translate(0, 0); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .subwoofers.tocando .sw-cone { animation: none; }
+  .subwoofers .sw-cone,
+  .subwoofers.tocando .sw-cone,
+  .subwoofers.tocando .sw-tampa,
+  .subwoofers.tocando .sw-brilho,
+  .subwoofers.tocando .sw-onda,
+  .subwoofers.tocando .sw-peca { animation: none; }
 }
 
 /* Revelação das músicas */

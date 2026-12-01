@@ -43,14 +43,21 @@ export function Subwoofers() {
               />
             ))}
             <circle cx="100" cy="100" r="80" fill="#0d0c10" stroke="#24212a" strokeWidth="9" />
+            {/* anel roxo que acende a cada batida */}
+            <circle className="sw-brilho" cx="100" cy="100" r="80" fill="none" stroke="#8b3dff" strokeWidth="5" />
             <g className="sw-cone">
               <circle cx="100" cy="100" r="70" fill="url(#sw-cone)" />
               <circle cx="100" cy="100" r="70" fill="url(#sw-roxo)" />
               <circle cx="100" cy="100" r="66" fill="url(#sw-furos)" />
               <path d="M 48 70 A 60 60 0 0 1 112 41" fill="none" stroke="#a066ff" strokeWidth="4" strokeLinecap="round" opacity="0.5" />
-              <circle cx="100" cy="100" r="27" fill="url(#sw-tampa)" stroke="#000" strokeOpacity="0.5" />
-              <ellipse cx="92" cy="90" rx="9" ry="5" fill="#ffffff" opacity="0.08" />
+              <g className="sw-tampa">
+                <circle cx="100" cy="100" r="27" fill="url(#sw-tampa)" stroke="#000" strokeOpacity="0.5" />
+                <ellipse cx="92" cy="90" rx="9" ry="5" fill="#ffffff" opacity="0.08" />
+              </g>
             </g>
+            {/* ondas de pressão saindo do cone */}
+            <circle className="sw-onda" cx="100" cy="100" r="68" fill="none" stroke="#c77dff" strokeWidth="2.5" />
+            <circle className="sw-onda sw-onda-2" cx="100" cy="100" r="68" fill="none" stroke="#c77dff" strokeWidth="2" />
           </symbol>
           <symbol id="sw-caixa" viewBox="0 0 220 420">
             <rect x="4" y="4" width="212" height="412" rx="10" fill="#131116" stroke="#2a2630" strokeWidth="3" />
