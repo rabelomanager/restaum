@@ -11,7 +11,8 @@
     "estilos:validar": "node scripts/validar-estilos.mjs",
     "previas:gerar": "node --conditions=react-server --import tsx scripts/gerar-previas.ts",
     "previas:sql": "node scripts/previas-sql.mjs",
-    "previas:revalidar": "node --conditions=react-server --import tsx scripts/revalidar-previas.ts"
+    "previas:revalidar": "node --conditions=react-server --import tsx scripts/revalidar-previas.ts",
+    "divulgacao": "node --conditions=react-server --import tsx scripts/gerar-divulgacao.tsx"
   },
   "dependencies": {
     "@material/material-color-utilities": "^0.4.0",
