@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Resta Um — Músicas
 
-## Getting Started
+Jogo de votação: a cada ano aparecem 10 músicas e você **salva só uma**. No fim, as suas
+escolhas se enfrentam num **mata-mata** até sobrar a última. Rankings mostram o que o
+público mais salvou em cada ano e década.
 
-First, run the development server:
+- **Módulos principais:** `/internacionais` (gringas) e `/brasileiras` — 1970 a 2025, 10 músicas por ano.
+- **Estilos musicais:** toda música tem um `genero` (veja `src/lib/generos.ts`). Os módulos por
+  estilo já estão declarados em `src/lib/catalogo.ts` (`MODULOS`) com `ativo: false` — para lançar
+  um (ex.: Sertanejo), basta mudar para `true`. Ele ganha rota, placar e mata-mata próprios.
+- **Playlist:** em "Suas escolhas" o jogador exporta as músicas salvas para o **Spotify** (login
+  PKCE, cria a playlist na conta dele) ou para o **YouTube** (playlist temporária com até 50
+  vídeos por link, que ele pode salvar).
+- **Capas e prévias de 30s:** vêm da API pública do Deezer (`/api/faixa`), sem chave.
+
+## Rodar localmente
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Sem `.env.local` o site roda em **modo local**: tudo funciona, mas os placares mostram só as
+escolhas do próprio aparelho.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Dados
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Arquivo | Conteúdo |
+| --- | --- |
+| `src/data/internacional.ts` | 10 por ano, base Billboard Year-End (curadoria). Linha: `"Título\|Artista\|gênero"` |
+| `src/data/brasil.json` | 10 por ano, mais tocadas no Brasil (YouTube Charts / Crowley / Nopem) |
 
-## Learn More
+O `id` de cada música é gerado de `ano + título + artista`; trocar a ordem não embaralha votos,
+mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).
 
-To learn more about Next.js, take a look at the following resources:
+## Configuração dos serviços
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Copie `.env.example` para `.env.local` e preencha.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Supabase** — crie um projeto, rode `supabase/migrations/0001_votacao.sql` no SQL Editor e
+   copie `Project URL` e a chave `anon`/publishable para `NEXT_PUBLIC_SUPABASE_URL` e
+   `NEXT_PUBLIC_SUPABASE_ANON_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
+   `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.
+2. **Spotify** — em developer.spotify.com crie um app (Web API), cadastre os Redirect URIs
+   `http://127.0.0.1:3000/spotify/callback` e `https://SEU-DOMINIO/spotify/callback`, e coloque o
+   Client ID em `NEXT_PUBLIC_SPOTIFY_CLIENT_ID`. Atenção: em "Development mode" só usuários
+   adicionados manualmente no painel conseguem logar; para abrir ao público é preciso pedir
+   "Extended quota" ao Spotify.
+3. **YouTube** — no Google Cloud ative a *YouTube Data API v3*, crie uma API key (restrinja à
+   API) e coloque em `YOUTUBE_API_KEY` (só servidor). Cada busca usa 100 unidades da cota diária
+   de 10.000 (~100 músicas/dia sem cache). Sem a chave, o botão mostra links de busca por música.
+4. **Vercel** — importe o repositório do GitHub e cadastre as mesmas variáveis de ambiente.

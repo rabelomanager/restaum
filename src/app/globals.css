@@ -1,26 +1,112 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --fundo: #0c0b0a;
+  --fundo-2: #171411;
+  --texto: #f4ead7;
+  --ouro: #fcc419;
+  --ouro-escuro: #b8860b;
+  --borda: #e9dcc0;
+  --vermelho: #8b2c2c;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-fundo: var(--fundo);
+  --color-fundo-2: var(--fundo-2);
+  --color-texto: var(--texto);
+  --color-ouro: var(--ouro);
+  --color-ouro-escuro: var(--ouro-escuro);
+  --color-borda: var(--borda);
+  --font-display: var(--font-bebas);
+  --font-titulo: var(--font-playfair);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: radial-gradient(ellipse at 50% 30%, #1a1612 0%, var(--fundo) 70%);
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: var(--font-bebas), "Arial Narrow", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.titulo-ouro {
+  font-family: var(--font-playfair), Georgia, serif;
+  background: linear-gradient(180deg, #fff3c4 0%, #f5c463 45%, #c9861d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 28px rgba(252, 196, 25, 0.35));
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--borda);
+  color: var(--ouro);
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 0.8rem 1rem 0.65rem;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+  cursor: pointer;
+}
+.btn:hover {
+  background: rgba(252, 196, 25, 0.12);
+  box-shadow: 0 0 0 1px var(--ouro);
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.btn-ouro {
+  background: var(--ouro);
+  color: #1a1305;
+  border-color: var(--ouro);
+}
+.btn-ouro:hover {
+  background: #ffd43b;
+}
+
+.disco {
+  position: fixed;
+  border-radius: 9999px;
+  background: radial-gradient(circle, #111 0 30%, #161412 31% 100%);
+  box-shadow: inset 0 0 0 2px #1d1a17;
+  pointer-events: none;
+  z-index: 0;
+  animation: girar 30s linear infinite;
+}
+.disco::before {
+  content: "";
+  position: absolute;
+  inset: 15%;
+  border-radius: 9999px;
+  border: 3px solid #221e1a;
+}
+.disco::after {
+  content: "";
+  position: absolute;
+  inset: 32%;
+  border-radius: 9999px;
+  border: 26px solid var(--cor-rotulo, #7a5a1c);
+  opacity: 0.75;
+}
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .disco {
+    animation: none;
+  }
 }
