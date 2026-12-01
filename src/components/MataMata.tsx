@@ -78,14 +78,28 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
       const m = porId.get(ids[i]);
       if (!vivo || !m) return;
       setLado(i);
-      carregarFaixa(m).then((f) => vivo && tocarPrevia(m, f).then((ok) => vivo && setSemAutoplay(!ok)));
-      timers.push(
-        window.setTimeout(() => {
-          encerrarPrevia(m.id);
-          if (i === 0) timers.push(window.setTimeout(() => tocar(1), FADE_MS + PAUSA_MS));
-          else timers.push(window.setTimeout(() => vivo && setLado(null), FADE_MS));
-        }, TOCA_MS),
-      );
+      // os 10 s contam de quando o som começa (ou depois de 6 s, se a prévia não vier)
+      let contando = false;
+      const contar = () => {
+        if (!vivo || contando) return;
+        contando = true;
+        timers.push(
+          window.setTimeout(() => {
+            encerrarPrevia(m.id);
+            if (i === 0) timers.push(window.setTimeout(() => tocar(1), FADE_MS + PAUSA_MS));
+            else timers.push(window.setTimeout(() => vivo && setLado(null), FADE_MS));
+          }, TOCA_MS),
+        );
+      };
+      timers.push(window.setTimeout(contar, 6000));
+      carregarFaixa(m).then((f) => {
+        if (!vivo) return;
+        tocarPrevia(m, f).then((ok) => {
+          if (!vivo) return;
+          setSemAutoplay(!ok);
+          contar();
+        });
+      });
     };
     timers.push(window.setTimeout(() => tocar(0), 400));
     return () => {

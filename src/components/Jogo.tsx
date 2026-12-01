@@ -39,6 +39,8 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   const [revelados, setRevelados] = useState(0);
   const [revelando, setRevelando] = useState(false);
   const [semAutoplay, setSemAutoplay] = useState(false);
+  // número da revelação cujo som já começou: os 10 s só contam a partir daí
+  const [comecou, setComecou] = useState(0);
   const primeiraVez = useRef(true);
 
   // Só os anos das décadas que o jogador escolheu ao começar.
@@ -56,6 +58,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     setDecadas(p.decadas ?? null);
     setEscolhaDoAno(p.escolhas[ano] ?? null);
     setResultado(null);
+    setComecou(0);
     const total = porAno.get(ano)?.length ?? 0;
     if (lerPreferencia("modoRapido", false) || p.escolhas[ano]) {
       // modo rápido ou ano já escolhido: tudo de uma vez, sem tocar
@@ -89,9 +92,9 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     return () => clearTimeout(t);
   }, [contagem]);
 
-  // cada música toca 10 s, para, e 0,7 s depois aparece a próxima
+  // cada música toca 10 s (contados de quando o som começa), para, e 0,7 s depois aparece a próxima
   useEffect(() => {
-    if (!revelando || contagem !== null || revelados === 0) return;
+    if (!revelando || contagem !== null || revelados === 0 || comecou !== revelados) return;
     const atual = musicas[revelados - 1];
     let pausa: number | undefined;
     const t = window.setTimeout(() => {
@@ -103,7 +106,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
       clearTimeout(t);
       clearTimeout(pausa);
     };
-  }, [revelando, contagem, revelados, musicas]);
+  }, [revelando, contagem, revelados, musicas, comecou]);
 
   // sair da partida fecha o player
   useEffect(() => () => fecharPlayer(), []);
@@ -112,9 +115,18 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   useEffect(() => {
     if (!revelando || revelados === 0) return;
     const atual = musicas[revelados - 1];
+    const n = revelados;
+    let vivo = true;
+    // se o som demorar demais (busca lenta, sem prévia), segue o jogo assim mesmo
+    const limite = window.setTimeout(() => vivo && setComecou(n), 6000);
     if (atual)
       carregarFaixa(atual).then((faixa) => {
-        tocarPrevia(atual, faixa).then((ok) => setSemAutoplay(!ok));
+        if (!vivo) return;
+        tocarPrevia(atual, faixa).then((ok) => {
+          if (!vivo) return;
+          setSemAutoplay(!ok);
+          setComecou(n);
+        });
       });
     // as duas próximas ficam carregadas; na última, a primeira do próximo ano
     for (const m of musicas.slice(revelados, revelados + 2)) preCarregar(m);
@@ -122,6 +134,10 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
       const primeira = porAno.get(proximo)?.[0];
       if (primeira) preCarregar(primeira);
     }
+    return () => {
+      vivo = false;
+      clearTimeout(limite);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- reage só a uma nova revelação
   }, [revelados, revelando]);
 
@@ -265,7 +281,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
                 {revelados} de {musicas.length}
               </span>
               <div className="progresso h-1 flex-1">
-                <span key={revelados} className="barra-revelar" />
+                {comecou === revelados && <span key={revelados} className="barra-revelar" />}
               </div>
             </div>
           )}
