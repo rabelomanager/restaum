@@ -27,10 +27,10 @@ export default function CallbackSpotify() {
 
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-4 px-4 text-center">
-      <h1 className="titulo-ouro text-5xl font-extrabold">Spotify</h1>
-      {erro && <p className="text-xl text-red-300">{erro}</p>}
+      <h1 className="text-4xl font-extrabold tracking-tight">Spotify</h1>
+      {erro && <p className="text-lg text-red-300">{erro}</p>}
       {!erro && !resultado && (
-        <p className="text-xl text-texto/80">
+        <p className="text-lg text-texto-2">
           {progresso ? `Procurando músicas… ${progresso[0]}/${progresso[1]}` : "Conectando…"}
         </p>
       )}
@@ -39,12 +39,12 @@ export default function CallbackSpotify() {
           <p className="text-xl">
             Playlist criada com {resultado.encontradas} de {resultado.total} músicas.
           </p>
-          <a href={resultado.url} target="_blank" rel="noopener noreferrer" className="btn btn-ouro w-64">
+          <a href={resultado.url} target="_blank" rel="noopener noreferrer" className="botao botao-cheio">
             Abrir no Spotify
           </a>
         </>
       )}
-      <Link href={resultado?.voltarPara ?? "/"} className="text-texto/60 underline">
+      <Link href={resultado?.voltarPara ?? "/"} className="botao botao-texto">
         Voltar
       </Link>
     </main>

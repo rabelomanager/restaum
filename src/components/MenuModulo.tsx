@@ -12,13 +12,14 @@ import {
   lerProgresso,
   type Progresso,
 } from "@/lib/progresso";
+import { Icone } from "./Icone";
 
 function rotuloDecadas(decadas: number[] | null | undefined, todas: number[]): string {
   if (!decadas || decadas.length === 0 || decadas.length === todas.length) return "Todas as décadas";
   return [...decadas]
     .sort((a, b) => a - b)
-    .map((d) => `${String(d).slice(2)}s`)
-    .join(", ");
+    .map((d) => `Anos ${String(d).slice(2)}`)
+    .join(" · ");
 }
 
 export function MenuModulo({ modulo }: { modulo: string }) {
@@ -27,7 +28,7 @@ export function MenuModulo({ modulo }: { modulo: string }) {
   const todasDecadas = decadasDosAnos(todosAnos);
   const [prog, setProg] = useState<Progresso | null>(null);
   const [verAnos, setVerAnos] = useState(false);
-  const [escolhendoDecadas, setEscolhendoDecadas] = useState(false);
+  const [escolhendo, setEscolhendo] = useState(false);
 
   useEffect(() => {
     // localStorage só existe no navegador
@@ -40,6 +41,7 @@ export function MenuModulo({ modulo }: { modulo: string }) {
   const completo = anos.length > 0 && feitos >= anos.length;
   const anoContinuar =
     (prog?.anoAtual && anos.includes(prog.anoAtual) ? prog.anoAtual : null) ?? anos.find((a) => !prog?.escolhas[a]) ?? anos[0];
+  const mostrarSeletor = prog !== null && (feitos === 0 || escolhendo);
 
   function comecar(decadas: number[]) {
     const lista = decadas.length === todasDecadas.length ? null : decadas;
@@ -49,65 +51,115 @@ export function MenuModulo({ modulo }: { modulo: string }) {
     router.push(`/${modulo}/jogar?ano=${primeiro}`);
   }
 
-  if (escolhendoDecadas) {
-    return (
-      <SeletorDecadas
-        decadas={todasDecadas}
-        anos={todosAnos}
-        inicial={prog?.decadas ?? todasDecadas}
-        temProgresso={feitos > 0}
-        aoCancelar={() => setEscolhendoDecadas(false)}
-        aoConfirmar={comecar}
-      />
-    );
-  }
-
   return (
-    <div className="relative z-10 mt-8 flex w-full max-w-[420px] flex-col gap-2.5 px-4">
-      {feitos > 0 && !completo && (
-        <Link href={`/${modulo}/jogar?ano=${anoContinuar}`} className="btn btn-ouro">
-          Continuar <span className="text-base opacity-70">({anoContinuar})</span>
-        </Link>
-      )}
-      {completo && (
-        <Link href={`/${modulo}/mata-mata`} className="btn btn-ouro">
-          Jogar o mata-mata
-        </Link>
-      )}
-      <button type="button" onClick={() => setEscolhendoDecadas(true)} className={`btn ${feitos === 0 ? "btn-ouro" : ""}`}>
-        {feitos === 0 ? "Começar" : "Novo jogo"}
-      </button>
-      {prog && feitos > 0 && (
-        <p className="-mt-1 text-center text-sm text-texto/55">Jogando: {rotuloDecadas(prog.decadas, todasDecadas)}</p>
-      )}
-      <Link href={`/${modulo}/mata-mata`} className="btn">
-        Resultado do mata-mata
-      </Link>
-      <button type="button" onClick={() => setVerAnos((v) => !v)} className="btn" aria-expanded={verAnos}>
-        Pular para o ano
-      </button>
+    <div className="grid gap-4 lg:grid-cols-[1.25fr_1fr]">
+      {/* Cartão principal: começar / continuar */}
+      <section className="cartao p-5 sm:p-7" aria-live="polite">
+        {prog === null ? (
+          <div className="h-48 animate-pulse rounded-xl bg-sup-2" />
+        ) : mostrarSeletor ? (
+          <SeletorDecadas
+            decadas={todasDecadas}
+            anos={todosAnos}
+            inicial={prog.decadas ?? todasDecadas}
+            temProgresso={feitos > 0}
+            aoCancelar={feitos > 0 ? () => setEscolhendo(false) : undefined}
+            aoConfirmar={comecar}
+          />
+        ) : (
+          <div className="flex h-full flex-col">
+            <p className="text-sm text-texto-3">Seu jogo</p>
+            <p className="mt-1 text-2xl font-bold">
+              {completo ? "Todos os anos salvos!" : `Parou em ${anoContinuar}`}
+            </p>
+            <p className="mt-1 text-sm text-texto-2">{rotuloDecadas(prog.decadas, todasDecadas)}</p>
+            <div className="mt-5">
+              <div className="mb-1.5 flex justify-between text-sm">
+                <span className="text-texto-2">Progresso</span>
+                <span className="font-semibold tabular-nums">
+                  {feitos}/{anos.length} anos
+                </span>
+              </div>
+              <div className="progresso h-1.5" role="progressbar" aria-valuemin={0} aria-valuemax={anos.length} aria-valuenow={feitos}>
+                <span style={{ width: `${(feitos / anos.length) * 100}%` }} />
+              </div>
+            </div>
+            <div className="mt-auto flex flex-wrap gap-2 pt-6">
+              {completo ? (
+                <Link href={`/${modulo}/mata-mata`} className="botao botao-cheio">
+                  <Icone nome="swords" tamanho={20} /> Jogar o mata-mata
+                </Link>
+              ) : (
+                <Link href={`/${modulo}/jogar?ano=${anoContinuar}`} className="botao botao-cheio">
+                  <Icone nome="play_arrow" cheio tamanho={22} /> Continuar
+                </Link>
+              )}
+              <button type="button" onClick={() => setEscolhendo(true)} className="botao botao-contorno">
+                <Icone nome="restart_alt" tamanho={20} /> Novo jogo
+              </button>
+            </div>
+          </div>
+        )}
+      </section>
+
+      {/* Atalhos */}
+      <nav className="grid grid-cols-2 gap-3" aria-label="Atalhos">
+        <Atalho href={`/${modulo}/mata-mata`} icone="swords" titulo="Mata-mata" texto="Suas escolhas em duelos" />
+        <Atalho href={`/${modulo}/rankings`} icone="leaderboard" titulo="Rankings" texto="O que o público salvou" />
+        <Atalho
+          href={`/${modulo}/escolhas`}
+          icone="library_music"
+          titulo="Suas escolhas"
+          texto={prog ? `${feitos} salvas · criar playlist` : "Criar playlist"}
+        />
+        <button
+          type="button"
+          onClick={() => setVerAnos((v) => !v)}
+          aria-expanded={verAnos}
+          className="cartao flex flex-col items-start gap-3 p-4 text-left transition hover:bg-sup-2"
+        >
+          <Icone nome="calendar_month" className="text-texto-2" />
+          <span>
+            <span className="block font-semibold">Pular para o ano</span>
+            <span className="block text-sm text-texto-3">Escolha um ano específico</span>
+          </span>
+        </button>
+      </nav>
+
       {verAnos && (
-        <div className="grid grid-cols-5 gap-1.5 rounded-md border border-white/15 bg-black/50 p-2 sm:grid-cols-7">
-          {anos.map((a) => (
-            <Link
-              key={a}
-              href={`/${modulo}/jogar?ano=${a}`}
-              className={`rounded pb-1 pt-1.5 text-center text-lg ${
-                prog?.escolhas[a] ? "bg-ouro/90 text-black" : "border border-white/20 text-texto hover:border-ouro hover:text-ouro"
-              }`}
-            >
-              {a}
-            </Link>
-          ))}
-        </div>
+        <section className="cartao p-4 lg:col-span-2" aria-label="Anos">
+          <div className="grid grid-cols-5 gap-1.5 sm:grid-cols-10">
+            {anos.map((a) => {
+              const salvo = Boolean(prog?.escolhas[a]);
+              return (
+                <Link
+                  key={a}
+                  href={`/${modulo}/jogar?ano=${a}`}
+                  className={`flex h-10 items-center justify-center gap-1 rounded-[10px] text-sm font-medium tabular-nums transition ${
+                    salvo ? "bg-sup-3 text-texto" : "text-texto-2 hover:bg-sup-2 hover:text-texto"
+                  }`}
+                >
+                  {salvo && <Icone nome="check" tamanho={14} className="text-eletrico" />}
+                  {a}
+                </Link>
+              );
+            })}
+          </div>
+        </section>
       )}
-      <Link href={`/${modulo}/rankings`} className="btn">
-        Rankings
-      </Link>
-      <Link href={`/${modulo}/escolhas`} className="btn">
-        Suas escolhas {prog && <span className="text-base text-texto/60">({feitos}/{anos.length})</span>}
-      </Link>
     </div>
+  );
+}
+
+function Atalho({ href, icone, titulo, texto }: { href: string; icone: string; titulo: string; texto: string }) {
+  return (
+    <Link href={href} className="cartao flex flex-col items-start gap-3 p-4 transition hover:bg-sup-2">
+      <Icone nome={icone} className="text-texto-2" />
+      <span>
+        <span className="block font-semibold">{titulo}</span>
+        <span className="block text-sm text-texto-3">{texto}</span>
+      </span>
+    </Link>
   );
 }
 
@@ -123,7 +175,7 @@ function SeletorDecadas({
   anos: number[];
   inicial: number[];
   temProgresso: boolean;
-  aoCancelar: () => void;
+  aoCancelar?: () => void;
   aoConfirmar: (decadas: number[]) => void;
 }) {
   const [sel, setSel] = useState<number[]>(inicial);
@@ -135,51 +187,38 @@ function SeletorDecadas({
   }
 
   return (
-    <section className="relative z-10 mt-8 flex w-full max-w-[420px] flex-col gap-3 px-4" aria-labelledby="titulo-decadas">
-      <h2 id="titulo-decadas" className="text-center text-3xl text-ouro">
-        Quais décadas você quer jogar?
-      </h2>
-      <button
-        type="button"
-        onClick={() => setSel(todas ? [] : decadas)}
-        aria-pressed={todas}
-        className={`btn text-xl ${todas ? "btn-ouro" : ""}`}
-      >
-        {todas ? "✓ " : ""}Todas as décadas
-      </button>
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+    <div>
+      <h2 className="text-xl font-bold sm:text-2xl">Quais décadas você quer jogar?</h2>
+      <p className="mt-1 text-sm text-texto-2">Escolha uma ou mais. Dá para mudar depois começando um jogo novo.</p>
+      <div className="mt-5 flex flex-wrap gap-2">
+        <button type="button" className="chip" aria-pressed={todas} onClick={() => setSel(todas ? [] : decadas)}>
+          {todas && <Icone nome="check" tamanho={18} />}
+          Todas
+        </button>
         {decadas.map((d) => {
           const ativo = sel.includes(d);
-          const n = anosSelecionados(anos, [d]).length;
           return (
-            <button
-              key={d}
-              type="button"
-              onClick={() => alternar(d)}
-              aria-pressed={ativo}
-              className={`flex flex-col items-center rounded-md border-[1.5px] pb-1.5 pt-2.5 transition ${
-                ativo ? "border-ouro bg-ouro text-black" : "border-white/30 text-texto hover:border-ouro hover:text-ouro"
-              }`}
-            >
-              <span className="text-3xl leading-none">Anos {String(d).slice(2)}</span>
-              <span className={`text-sm ${ativo ? "text-black/70" : "text-texto/50"}`}>
-                {d}–{d + n - 1}
-              </span>
+            <button key={d} type="button" className="chip" aria-pressed={ativo} onClick={() => alternar(d)}>
+              {ativo && <Icone nome="check" tamanho={18} />}
+              Anos {String(d).slice(2)}
             </button>
           );
         })}
       </div>
-      <button type="button" onClick={() => aoConfirmar(sel)} disabled={sel.length === 0} className="btn btn-ouro mt-1">
-        {sel.length === 0 ? "Escolha ao menos uma" : `Jogar · ${totalAnos} anos`}
-      </button>
+      <div className="mt-6 flex flex-wrap items-center gap-2">
+        <button type="button" onClick={() => aoConfirmar(sel)} disabled={sel.length === 0} className="botao botao-cheio">
+          <Icone nome="play_arrow" cheio tamanho={22} />
+          {sel.length === 0 ? "Escolha ao menos uma" : `Jogar ${totalAnos} anos`}
+        </button>
+        {aoCancelar && (
+          <button type="button" onClick={aoCancelar} className="botao botao-texto">
+            Cancelar
+          </button>
+        )}
+      </div>
       {temProgresso && (
-        <p className="text-center font-sans text-xs tracking-normal text-texto/50">
-          Começar um jogo novo apaga as escolhas salvas neste módulo.
-        </p>
+        <p className="mt-3 text-xs text-texto-3">Começar um jogo novo apaga as escolhas salvas neste módulo.</p>
       )}
-      <button type="button" onClick={aoCancelar} className="text-center text-lg text-texto/60 underline hover:text-ouro">
-        Voltar
-      </button>
-    </section>
+    </div>
   );
 }

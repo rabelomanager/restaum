@@ -1,22 +1,35 @@
 "use client";
 
 import type { Musica } from "@/lib/catalogo";
-import { alternarPrevia, useFaixa, useTocando } from "@/lib/faixa";
+import { alternarPrevia, useFaixa, usePlayer } from "@/lib/faixa";
+import { Icone } from "./Icone";
 
-/** Capa do álbum (via Deezer) com botão de prévia de 30s. */
-export function Capa({ musica, tamanho = "md", comPlay = true }: { musica: Musica; tamanho?: "sm" | "md" | "lg"; comPlay?: boolean }) {
+/** Capa do álbum (via Deezer) com botão de prévia que alimenta o player fixo. */
+export function Capa({
+  musica,
+  tamanho = "md",
+  comPlay = true,
+  className = "",
+}: {
+  musica: Musica;
+  tamanho?: "sm" | "md" | "lg";
+  comPlay?: boolean;
+  className?: string;
+}) {
   const faixa = useFaixa(musica);
-  const tocando = useTocando() === musica.id;
-  const dim = tamanho === "sm" ? "h-12 w-12" : tamanho === "lg" ? "w-full max-w-[300px] aspect-square" : "w-full aspect-square";
+  const player = usePlayer();
+  const atual = player.musica?.id === musica.id;
+  const tocando = atual && player.tocando;
+  const dim = tamanho === "sm" ? "h-12 w-12 rounded-[10px]" : "w-full aspect-square rounded-[12px]";
 
   return (
-    <div className={`relative overflow-hidden rounded bg-neutral-900 ${dim}`}>
+    <div className={`group/capa relative shrink-0 overflow-hidden bg-sup-3 ${dim} ${className}`}>
       {faixa?.capa ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={faixa.capa} alt="" className="h-full w-full object-cover" loading="lazy" />
       ) : (
-        <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-neutral-800 to-neutral-950 p-2 text-center text-xs text-white/40">
-          {faixa ? musica.titulo : "…"}
+        <div className={`flex h-full w-full items-center justify-center ${faixa ? "" : "animate-pulse"}`}>
+          <Icone nome="album" tamanho={tamanho === "sm" ? 20 : 40} className="text-texto-3/60" />
         </div>
       )}
       {comPlay && faixa?.previa && (
@@ -24,19 +37,24 @@ export function Capa({ musica, tamanho = "md", comPlay = true }: { musica: Music
           type="button"
           onClick={(e) => {
             e.stopPropagation();
-            alternarPrevia(musica.id, faixa.previa!);
+            alternarPrevia(musica, faixa);
           }}
           aria-label={tocando ? `Pausar ${musica.titulo}` : `Ouvir prévia de ${musica.titulo}`}
-          className={`absolute bottom-2 right-2 flex h-11 w-11 items-center justify-center rounded-full border-2 border-ouro bg-black/70 text-ouro transition hover:scale-105 ${
-            tocando ? "animate-pulse" : ""
+          className={`play absolute bottom-2.5 right-2.5 h-11 w-11 transition-[opacity,transform,background-color] sm:h-12 sm:w-12 ${
+            atual
+              ? "opacity-100"
+              : "play-vidro opacity-100 sm:translate-y-1 sm:opacity-0 sm:group-hover/capa:translate-y-0 sm:group-hover/capa:opacity-100 sm:focus-visible:opacity-100"
           }`}
         >
-          {tocando ? (
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" /><rect x="9.5" y="2" width="3.5" height="12" /></svg>
-          ) : (
-            <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M4 2.5v11l9-5.5z" strokeLinejoin="round" /></svg>
-          )}
+          <Icone nome={tocando ? "pause" : "play_arrow"} cheio tamanho={28} />
         </button>
+      )}
+      {tocando && (
+        <span className="eq absolute left-2.5 top-2.5 flex h-6 items-end rounded-full bg-black/60 px-2 py-1" aria-hidden>
+          <i />
+          <i />
+          <i />
+        </span>
       )}
     </div>
   );

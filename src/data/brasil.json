@@ -1,3082 +1,3586 @@
 {
- "1970": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Jesus Cristo",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "País Tropical",
-    "artist": "Wilson Simonal",
-    "genre": "mpb"
-   },
-   {
-    "title": "BR-3",
-    "artist": "Tony Tornado",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Primavera (Vai Chuva)",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Azul da Cor do Mar",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Foi um Rio que Passou em Minha Vida",
-    "artist": "Paulinho da Viola",
-    "genre": "samba"
-   },
-   {
-    "title": "Eu Te Amo, Meu Brasil",
-    "artist": "Os Incríveis",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Universo no Teu Corpo",
-    "artist": "Taiguara",
-    "genre": "mpb"
-   },
-   {
-    "title": "Meu Pequeno Cachoeiro",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Sentado à Beira do Caminho",
-    "artist": "Erasmo Carlos",
-    "genre": "pop-br"
-   }
-  ]
- },
- "1971": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Detalhes",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Debaixo dos Caracóis dos Seus Cabelos",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Madalena",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Construção",
-    "artist": "Chico Buarque",
-    "genre": "mpb"
-   },
-   {
-    "title": "Você Abusou",
-    "artist": "Antônio Carlos & Jocáfi",
-    "genre": "samba"
-   },
-   {
-    "title": "Não Quero Dinheiro (Só Quero Amar)",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Quero Voltar pra Bahia",
-    "artist": "Paulo Diniz",
-    "genre": "mpb"
-   },
-   {
-    "title": "Sorria, Sorria",
-    "artist": "Evaldo Braga",
-    "genre": "brega"
-   },
-   {
-    "title": "Cotidiano",
-    "artist": "Chico Buarque",
-    "genre": "mpb"
-   },
-   {
-    "title": "Vapor Barato",
-    "artist": "Gal Costa",
-    "genre": "mpb"
-   }
-  ]
- },
- "1972": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Fio Maravilha",
-    "artist": "Jorge Ben",
-    "genre": "mpb"
-   },
-   {
-    "title": "Casa no Campo",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Eu Vou Tirar Você Desse Lugar",
-    "artist": "Odair José",
-    "genre": "brega"
-   },
-   {
-    "title": "A Montanha",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Preta Pretinha",
-    "artist": "Novos Baianos",
-    "genre": "mpb"
-   },
-   {
-    "title": "Expresso 2222",
-    "artist": "Gilberto Gil",
-    "genre": "mpb"
-   },
-   {
-    "title": "Como Vai Você",
-    "artist": "Antônio Marcos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Balada do Louco",
-    "artist": "Os Mutantes",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Nada Será Como Antes",
-    "artist": "Milton Nascimento",
-    "genre": "mpb"
-   },
-   {
-    "title": "Chuva, Suor e Cerveja",
-    "artist": "Caetano Veloso",
-    "genre": "mpb"
-   }
-  ]
- },
- "1973": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Ouro de Tolo",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Pare de Tomar a Pílula",
-    "artist": "Odair José",
-    "genre": "brega"
-   },
-   {
-    "title": "Retalhos de Cetim",
-    "artist": "Benito di Paula",
-    "genre": "samba"
-   },
-   {
-    "title": "Eu Quero É Botar Meu Bloco na Rua",
-    "artist": "Sérgio Sampaio",
-    "genre": "mpb"
-   },
-   {
-    "title": "O Vira",
-    "artist": "Secos & Molhados",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Rosa de Hiroshima",
-    "artist": "Secos & Molhados",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Proposta",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Tristeza Pé no Chão",
-    "artist": "Clara Nunes",
-    "genre": "samba"
-   },
-   {
-    "title": "Brasil Pandeiro",
-    "artist": "Novos Baianos",
-    "genre": "mpb"
-   },
-   {
-    "title": "Gostava Tanto de Você",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   }
-  ]
- },
- "1974": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Gita",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Canta, Canta, Minha Gente",
-    "artist": "Martinho da Vila",
-    "genre": "samba"
-   },
-   {
-    "title": "O Mestre-Sala dos Mares",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Águas de Março",
-    "artist": "Elis Regina & Tom Jobim",
-    "genre": "bossa-nova"
-   },
-   {
-    "title": "O Portão",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Conto de Areia",
-    "artist": "Clara Nunes",
-    "genre": "samba"
-   },
-   {
-    "title": "Os Alquimistas Estão Chegando",
-    "artist": "Jorge Ben",
-    "genre": "mpb"
-   },
-   {
-    "title": "Dois pra Lá, Dois pra Cá",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Sociedade Alternativa",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Barato Total",
-    "artist": "Gal Costa",
-    "genre": "mpb"
-   }
-  ]
- },
- "1975": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Charlie Brown",
-    "artist": "Benito di Paula",
-    "genre": "samba"
-   },
-   {
-    "title": "Não Deixe o Samba Morrer",
-    "artist": "Alcione",
-    "genre": "samba"
-   },
-   {
-    "title": "Além do Horizonte",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Feelings",
-    "artist": "Morris Albert",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Juventude Transviada",
-    "artist": "Luiz Melodia",
-    "genre": "mpb"
-   },
-   {
-    "title": "Tente Outra Vez",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
-    "artist": "Hyldon",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Moça",
-    "artist": "Wando",
-    "genre": "brega"
-   },
-   {
-    "title": "Argumento",
-    "artist": "Paulinho da Viola",
-    "genre": "samba"
-   },
-   {
-    "title": "O Mar Serenou",
-    "artist": "Clara Nunes",
-    "genre": "samba"
-   }
-  ]
- },
- "1976": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Pavão Mysteriozo",
-    "artist": "Ednardo",
-    "genre": "mpb"
-   },
-   {
-    "title": "Meu Mundo e Nada Mais",
-    "artist": "Guilherme Arantes",
-    "genre": "pop-br"
-   },
-   {
-    "title": "O Que Será (À Flor da Pele)",
-    "artist": "Chico Buarque & Milton Nascimento",
-    "genre": "mpb"
-   },
-   {
-    "title": "Como Nossos Pais",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "A Lua e Eu",
-    "artist": "Cassiano",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Eu Nasci Há Dez Mil Anos Atrás",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Nuvem Passageira",
-    "artist": "Hermes Aquino",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Ovelha Negra",
-    "artist": "Rita Lee",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Apenas um Rapaz Latino-Americano",
-    "artist": "Belchior",
-    "genre": "mpb"
-   },
-   {
-    "title": "Mulher Brasileira",
-    "artist": "Benito di Paula",
-    "genre": "samba"
-   }
-  ]
- },
- "1977": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Amigo",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Sonhos",
-    "artist": "Peninha",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Se Te Agarro com Outro Te Mato",
-    "artist": "Sidney Magal",
-    "genre": "brega"
-   },
-   {
-    "title": "Sítio do Picapau Amarelo",
-    "artist": "Gilberto Gil",
-    "genre": "infantil"
-   },
-   {
-    "title": "Tigresa",
-    "artist": "Caetano Veloso",
-    "genre": "mpb"
-   },
-   {
-    "title": "Maluco Beleza",
-    "artist": "Raul Seixas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Arrombou a Festa",
-    "artist": "Rita Lee",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Começaria Tudo Outra Vez",
-    "artist": "Gonzaguinha",
-    "genre": "mpb"
-   },
-   {
-    "title": "Xica da Silva",
-    "artist": "Jorge Ben",
-    "genre": "mpb"
-   },
-   {
-    "title": "Romaria",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   }
-  ]
- },
- "1978": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Dancin' Days",
-    "artist": "As Frenéticas",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Meu Sangue Ferve por Você",
-    "artist": "Sidney Magal",
-    "genre": "brega"
-   },
-   {
-    "title": "Sossego",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Vou Festejar",
-    "artist": "Beth Carvalho",
-    "genre": "samba"
-   },
-   {
-    "title": "Sufoco",
-    "artist": "Alcione",
-    "genre": "samba"
-   },
-   {
-    "title": "Revelação",
-    "artist": "Fagner",
-    "genre": "mpb"
-   },
-   {
-    "title": "Força Estranha",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Sampa",
-    "artist": "Caetano Veloso",
-    "genre": "mpb"
-   },
-   {
-    "title": "Cálice",
-    "artist": "Chico Buarque & Milton Nascimento",
-    "genre": "mpb"
-   },
-   {
-    "title": "A Noite Vai Chegar",
-    "artist": "Lady Zu",
-    "genre": "pop-br"
-   }
-  ]
- },
- "1979": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Pai",
-    "artist": "Fábio Jr.",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Mania de Você",
-    "artist": "Rita Lee",
-    "genre": "pop-br"
-   },
-   {
-    "title": "O Bêbado e a Equilibrista",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Realce",
-    "artist": "Gilberto Gil",
-    "genre": "mpb"
-   },
-   {
-    "title": "Coisinha do Pai",
-    "artist": "Beth Carvalho",
-    "genre": "samba"
-   },
-   {
-    "title": "Explode Coração",
-    "artist": "Maria Bethânia",
-    "genre": "mpb"
-   },
-   {
-    "title": "Marrom Glacê",
-    "artist": "Ronaldo Resedá",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Bandolins",
-    "artist": "Oswaldo Montenegro",
-    "genre": "mpb"
-   },
-   {
-    "title": "Frevo Mulher",
-    "artist": "Amelinha",
-    "genre": "mpb"
-   },
-   {
-    "title": "Toada (Na Direção do Dia)",
-    "artist": "Boca Livre",
-    "genre": "mpb"
-   }
-  ]
- },
- "1980": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Lança Perfume",
-    "artist": "Rita Lee",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Coração Bobo",
-    "artist": "Alceu Valença",
-    "genre": "mpb"
-   },
-   {
-    "title": "Menino do Rio",
-    "artist": "Baby Consuelo",
-    "genre": "mpb"
-   },
-   {
-    "title": "Alô Alô Marciano",
-    "artist": "Elis Regina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Noturno (Coração Alado)",
-    "artist": "Fagner",
-    "genre": "mpb"
-   },
-   {
-    "title": "Começar de Novo",
-    "artist": "Simone",
-    "genre": "mpb"
-   },
-   {
-    "title": "Abri a Porta",
-    "artist": "A Cor do Som",
-    "genre": "mpb"
-   },
-   {
-    "title": "Admirável Gado Novo",
-    "artist": "Zé Ramalho",
-    "genre": "mpb"
-   },
-   {
-    "title": "Toda Menina Baiana",
-    "artist": "Gilberto Gil",
-    "genre": "mpb"
-   },
-   {
-    "title": "A Guerra dos Meninos",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   }
-  ]
- },
- "1981": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Planeta Água",
-    "artist": "Guilherme Arantes",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Caçador de Mim",
-    "artist": "Milton Nascimento",
-    "genre": "mpb"
-   },
-   {
-    "title": "Festa do Interior",
-    "artist": "Gal Costa",
-    "genre": "mpb"
-   },
-   {
-    "title": "Emoções",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Saúde",
-    "artist": "Rita Lee",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Faltando um Pedaço",
-    "artist": "Djavan",
-    "genre": "mpb"
-   },
-   {
-    "title": "Morena de Angola",
-    "artist": "Clara Nunes",
-    "genre": "samba"
-   },
-   {
-    "title": "Homem com H",
-    "artist": "Ney Matogrosso",
-    "genre": "mpb"
-   },
-   {
-    "title": "Daquilo Que Eu Sei",
-    "artist": "Ivan Lins",
-    "genre": "mpb"
-   },
-   {
-    "title": "Chão de Giz",
-    "artist": "Zé Ramalho",
-    "genre": "mpb"
-   }
-  ]
- },
- "1982": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Você Não Soube Me Amar",
-    "artist": "Blitz",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "De Repente Califórnia",
-    "artist": "Lulu Santos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Andar com Fé",
-    "artist": "Gilberto Gil",
-    "genre": "mpb"
-   },
-   {
-    "title": "Queixa",
-    "artist": "Caetano Veloso",
-    "genre": "mpb"
-   },
-   {
-    "title": "Cor de Rosa Choque",
-    "artist": "Rita Lee",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Bate Coração",
-    "artist": "Elba Ramalho",
-    "genre": "forro"
-   },
-   {
-    "title": "Sina",
-    "artist": "Djavan",
-    "genre": "mpb"
-   },
-   {
-    "title": "Morena Tropicana",
-    "artist": "Alceu Valença",
-    "genre": "mpb"
-   },
-   {
-    "title": "O Que É, o Que É?",
-    "artist": "Gonzaguinha",
-    "genre": "mpb"
-   },
-   {
-    "title": "Fera Ferida",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   }
-  ]
- },
- "1983": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Menina Veneno",
-    "artist": "Ritchie",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Me Dê Motivo",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Superfantástico",
-    "artist": "Turma do Balão Mágico",
-    "genre": "infantil"
-   },
-   {
-    "title": "Como uma Onda",
-    "artist": "Lulu Santos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Masculino e Feminino",
-    "artist": "Pepeu Gomes",
-    "genre": "mpb"
-   },
-   {
-    "title": "Pro Dia Nascer Feliz",
-    "artist": "Barão Vermelho",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Anunciação",
-    "artist": "Alceu Valença",
-    "genre": "mpb"
-   },
-   {
-    "title": "Banho de Cheiro",
-    "artist": "Elba Ramalho",
-    "genre": "forro"
-   },
-   {
-    "title": "Garota Dourada",
-    "artist": "Rádio Táxi",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Inútil",
-    "artist": "Ultraje a Rigor",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1984": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Pintura Íntima",
-    "artist": "Kid Abelha",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Fullgás",
-    "artist": "Marina Lima",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Vamos Fugir",
-    "artist": "Gilberto Gil",
-    "genre": "mpb"
-   },
-   {
-    "title": "Caminhoneiro",
-    "artist": "Roberto Carlos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Eva",
-    "artist": "Rádio Táxi",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ursinho Blau Blau",
-    "artist": "Absyntho",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Meu Erro",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Vai Passar",
-    "artist": "Chico Buarque",
-    "genre": "samba"
-   },
-   {
-    "title": "Chuva de Prata",
-    "artist": "Gal Costa",
-    "genre": "mpb"
-   },
-   {
-    "title": "Bete Balanço",
-    "artist": "Barão Vermelho",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1985": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Sorte",
-    "artist": "Gal Costa & Caetano Veloso",
-    "genre": "mpb"
-   },
-   {
-    "title": "Um Dia de Domingo",
-    "artist": "Gal Costa & Tim Maia",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Será",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Óculos",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Louras Geladas",
-    "artist": "RPM",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Nós Vamos Invadir Sua Praia",
-    "artist": "Ultraje a Rigor",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Beat Acelerado",
-    "artist": "Metrô",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "A Fórmula do Amor",
-    "artist": "Léo Jaime & Kid Abelha",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Eu Também Quero Beijar",
-    "artist": "Pepeu Gomes",
-    "genre": "mpb"
-   },
-   {
-    "title": "Sonífera Ilha",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1986": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Olhar 43",
-    "artist": "RPM",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Alagados",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Tempo Perdido",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Do Leme ao Pontal",
-    "artist": "Tim Maia",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Tédio",
-    "artist": "Biquini Cavadão",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Polícia",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ciúme",
-    "artist": "Ultraje a Rigor",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Doce Mel (Bom Estar com Você)",
-    "artist": "Xuxa",
-    "genre": "infantil"
-   },
-   {
-    "title": "Cheia de Charme",
-    "artist": "Guilherme Arantes",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Lágrimas e Chuva",
-    "artist": "Kid Abelha",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1987": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Faroeste Caboclo",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Comida",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Vida Bandida",
-    "artist": "Lobão",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Kátia Flávia",
-    "artist": "Fausto Fawcett",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Infinita Highway",
-    "artist": "Engenheiros do Hawaii",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Virgem",
-    "artist": "Marina Lima",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Envelheço na Cidade",
-    "artist": "Ira!",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Que País É Este",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "O Amor e o Poder (Como uma Deusa)",
-    "artist": "Rosana",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Me Chama",
-    "artist": "Lobão",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1988": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Faraó (Divindade do Egito)",
-    "artist": "Banda Mel",
-    "genre": "axe"
-   },
-   {
-    "title": "Ilariê",
-    "artist": "Xuxa",
-    "genre": "infantil"
-   },
-   {
-    "title": "Vou de Táxi",
-    "artist": "Angélica",
-    "genre": "infantil"
-   },
-   {
-    "title": "Fogo e Paixão",
-    "artist": "Wando",
-    "genre": "brega"
-   },
-   {
-    "title": "Brasil",
-    "artist": "Cazuza",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Toda Forma de Amor",
-    "artist": "Lulu Santos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Manuel",
-    "artist": "Ed Motta",
-    "genre": "soul-br"
-   },
-   {
-    "title": "Camila, Camila",
-    "artist": "Nenhum de Nós",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ideologia",
-    "artist": "Cazuza",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Somos Quem Podemos Ser",
-    "artist": "Engenheiros do Hawaii",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1989": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Lambada (Chorando Se Foi)",
-    "artist": "Kaoma",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Bem Que Se Quis",
-    "artist": "Marisa Monte",
-    "genre": "mpb"
-   },
-   {
-    "title": "Pais e Filhos",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Oceano",
-    "artist": "Djavan",
-    "genre": "mpb"
-   },
-   {
-    "title": "Lanterna dos Afogados",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "O Tempo Não Para",
-    "artist": "Cazuza",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Adocica",
-    "artist": "Beto Barbosa",
-    "genre": "forro"
-   },
-   {
-    "title": "Entre Tapas e Beijos",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Tieta",
-    "artist": "Luiz Caldas",
-    "genre": "axe"
-   },
-   {
-    "title": "Flores",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1990": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Evidências",
-    "artist": "Chitãozinho & Xororó",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pense em Mim",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Me Chama Que Eu Vou",
-    "artist": "Sidney Magal",
-    "genre": "brega"
-   },
-   {
-    "title": "Lua de Cristal",
-    "artist": "Xuxa",
-    "genre": "infantil"
-   },
-   {
-    "title": "O Poeta Está Vivo",
-    "artist": "Barão Vermelho",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "W/Brasil (Chama o Síndico)",
-    "artist": "Jorge Ben Jor",
-    "genre": "mpb"
-   },
-   {
-    "title": "Há Tempos",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Era um Garoto Que Como Eu Amava os Beatles e os Rolling Stones",
-    "artist": "Engenheiros do Hawaii",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Coração Pirata",
-    "artist": "Roupa Nova",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Nuvem de Lágrimas",
-    "artist": "Fafá de Belém",
-    "genre": "mpb"
-   }
-  ]
- },
- "1991": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "É o Amor",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Cheia de Manias",
-    "artist": "Raça Negra",
-    "genre": "pagode"
-   },
-   {
-    "title": "Ainda Lembro",
-    "artist": "Marisa Monte & Ed Motta",
-    "genre": "mpb"
-   },
-   {
-    "title": "Grand' Hotel",
-    "artist": "Kid Abelha",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Swing da Cor",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   },
-   {
-    "title": "Tendo a Lua",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Vento no Litoral",
-    "artist": "Legião Urbana",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Planeta Azul",
-    "artist": "Chitãozinho & Xororó",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Grávida",
-    "artist": "Marina Lima",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Cigana",
-    "artist": "Raça Negra",
-    "genre": "pagode"
-   }
-  ]
- },
- "1992": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "O Canto da Cidade",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   },
-   {
-    "title": "Rio 40 Graus",
-    "artist": "Fernanda Abreu",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Tô Feliz (Matei o Presidente)",
-    "artist": "Gabriel o Pensador",
-    "genre": "rap-br"
-   },
-   {
-    "title": "Apenas Mais uma de Amor",
-    "artist": "Lulu Santos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "No Dia em Que Eu Saí de Casa",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Se...",
-    "artist": "Djavan",
-    "genre": "mpb"
-   },
-   {
-    "title": "Beija Eu",
-    "artist": "Marisa Monte",
-    "genre": "mpb"
-   },
-   {
-    "title": "Paz na Cama",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Batuque",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   },
-   {
-    "title": "Fora da Ordem",
-    "artist": "Caetano Veloso",
-    "genre": "mpb"
-   }
-  ]
- },
- "1993": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Lôraburra",
-    "artist": "Gabriel o Pensador",
-    "genre": "rap-br"
-   },
-   {
-    "title": "Será Que É Isso Que Eu Necessito?",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Doce Paixão",
-    "artist": "Raça Negra",
-    "genre": "pagode"
-   },
-   {
-    "title": "Saudade Bandida",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Sonho por Sonho",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Alô Paixão",
-    "artist": "Banda Eva",
-    "genre": "axe"
-   },
-   {
-    "title": "Tanto (I Want You)",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Vento Ventania",
-    "artist": "Biquini Cavadão",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Dos Margaritas",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Falar a Verdade",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   }
-  ]
- },
- "1994": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Essa Tal Liberdade",
-    "artist": "Só Pra Contrariar",
-    "genre": "pagode"
-   },
-   {
-    "title": "Assim Caminha a Humanidade",
-    "artist": "Lulu Santos",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Catedral",
-    "artist": "Zélia Duncan",
-    "genre": "mpb"
-   },
-   {
-    "title": "Música de Rua",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   },
-   {
-    "title": "A Sombra da Maldade",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "É Proibido Fumar",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Malandragem",
-    "artist": "Cássia Eller",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Coração Está em Pedaços",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Dança do Vampiro",
-    "artist": "Asa de Águia",
-    "genre": "axe"
-   },
-   {
-    "title": "Retrato de um Playboy",
-    "artist": "Gabriel o Pensador",
-    "genre": "rap-br"
-   }
-  ]
- },
- "1995": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Rap da Felicidade",
-    "artist": "Cidinho & Doca",
-    "genre": "funk"
-   },
-   {
-    "title": "É Tarde Demais",
-    "artist": "Raça Negra",
-    "genre": "pagode"
-   },
-   {
-    "title": "Uma Brasileira",
-    "artist": "Os Paralamas do Sucesso",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Melô do Tchan",
-    "artist": "Gera Samba",
-    "genre": "axe"
-   },
-   {
-    "title": "Jackie Tequila",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Selim",
-    "artist": "Raimundos",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Mama África",
-    "artist": "Chico César",
-    "genre": "mpb"
-   },
-   {
-    "title": "Desculpe, Mas Eu Vou Chorar",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Robocop Gay",
-    "artist": "Mamonas Assassinas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Mulheres",
-    "artist": "Martinho da Vila",
-    "genre": "samba"
-   }
-  ]
- },
- "1996": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Pelados em Santos",
-    "artist": "Mamonas Assassinas",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Segura o Tchan",
-    "artist": "É o Tchan",
-    "genre": "axe"
-   },
-   {
-    "title": "Na Boquinha da Garrafa",
-    "artist": "Companhia do Pagode",
-    "genre": "axe"
-   },
-   {
-    "title": "Florentina",
-    "artist": "Tiririca",
-    "genre": "brega"
-   },
-   {
-    "title": "Garota Nacional",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Onde Você Mora?",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "Brincadeira de Criança",
-    "artist": "Molejo",
-    "genre": "pagode"
-   },
-   {
-    "title": "Beleza Rara",
-    "artist": "Banda Eva",
-    "genre": "axe"
-   },
-   {
-    "title": "Eu Quero Ver o Oco",
-    "artist": "Raimundos",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Nobre Vagabundo",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   }
-  ]
- },
- "1997": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Mineirinho",
-    "artist": "Só Pra Contrariar",
-    "genre": "pagode"
-   },
-   {
-    "title": "Os Cegos do Castelo",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Rapunzel",
-    "artist": "Daniela Mercury",
-    "genre": "axe"
-   },
-   {
-    "title": "Milla",
-    "artist": "Netinho",
-    "genre": "axe"
-   },
-   {
-    "title": "Levada Louca",
-    "artist": "Banda Eva",
-    "genre": "axe"
-   },
-   {
-    "title": "Cilada",
-    "artist": "Molejo",
-    "genre": "pagode"
-   },
-   {
-    "title": "Cachimbo da Paz",
-    "artist": "Gabriel o Pensador",
-    "genre": "rap-br"
-   },
-   {
-    "title": "É uma Partida de Futebol",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Liberar Geral",
-    "artist": "Terra Samba",
-    "genre": "axe"
-   },
-   {
-    "title": "O Coro Vai Comê!",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "1998": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "A Estrada",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "É Preciso Saber Viver",
-    "artist": "Titãs",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Estou Apaixonado",
-    "artist": "João Paulo & Daniel",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Resposta",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ralando o Tchan (Dança do Ventre)",
-    "artist": "É o Tchan",
-    "genre": "axe"
-   },
-   {
-    "title": "Proibida pra Mim (Grazon)",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Encontrar Alguém",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Arerê",
-    "artist": "Banda Eva",
-    "genre": "axe"
-   },
-   {
-    "title": "Um Sonhador",
-    "artist": "Leandro & Leonardo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Temporal",
-    "artist": "Art Popular",
-    "genre": "pagode"
-   }
-  ]
- },
- "1999": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Anna Júlia",
-    "artist": "Los Hermanos",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Zóio de Lula",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Mulher de Fases",
-    "artist": "Raimundos",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Minha Alma (A Paz Que Eu Não Quero)",
-    "artist": "O Rappa",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Vamo Pulá!",
-    "artist": "Sandy & Junior",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Canibal",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Mandrake e os Cubanos",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Firmamento",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "Fácil",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Onda Onda (Olha a Onda)",
-    "artist": "Tchakabum",
-    "genre": "axe"
-   }
-  ]
- },
- "2000": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "A Dor Desse Amor",
-    "artist": "KLB",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Primeiros Erros (Chove)",
-    "artist": "Capital Inicial",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "As Quatro Estações",
-    "artist": "Sandy & Junior",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Vem Neném",
-    "artist": "Harmonia do Samba",
-    "genre": "axe"
-   },
-   {
-    "title": "O Segundo Sol",
-    "artist": "Cássia Eller",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "O Amor Não Deixa",
-    "artist": "Wanessa Camargo",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Três Lados",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "O Que Eu Também Não Entendo",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Empurra-Empurra",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Adoro Amar Você",
-    "artist": "Daniel",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2001": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Tchutchuca",
-    "artist": "Bonde do Tigrão",
-    "genre": "funk"
-   },
-   {
-    "title": "Festa",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Lugar ao Sol",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Telegrama",
-    "artist": "Exaltasamba",
-    "genre": "pagode"
-   },
-   {
-    "title": "Amor I Love You",
-    "artist": "Marisa Monte",
-    "genre": "mpb"
-   },
-   {
-    "title": "Girassol",
-    "artist": "Cidade Negra",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "Relicário",
-    "artist": "Cássia Eller",
-    "genre": "mpb"
-   },
-   {
-    "title": "Baba",
-    "artist": "Kelly Key",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Dormi na Praça",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pra Não Pensar em Você",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2002": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Ragatanga",
-    "artist": "Rouge",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Deixa a Vida Me Levar",
-    "artist": "Zeca Pagodinho",
-    "genre": "samba"
-   },
-   {
-    "title": "Fico Assim Sem Você",
-    "artist": "Claudinho & Buchecha",
-    "genre": "funk"
-   },
-   {
-    "title": "Só Hoje",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Outro Lugar",
-    "artist": "Detonautas Roque Clube",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Amor pra Recomeçar",
-    "artist": "Frejat",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Deixa Acontecer",
-    "artist": "Grupo Revelação",
-    "genre": "pagode"
-   },
-   {
-    "title": "Cachorrinho",
-    "artist": "Kelly Key",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Desperdiçou",
-    "artist": "Sandy & Junior",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Se Eu Não Te Amasse Tanto Assim",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   }
-  ]
- },
- "2003": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Já Sei Namorar",
-    "artist": "Tribalistas",
-    "genre": "mpb"
-   },
-   {
-    "title": "Velha Infância",
-    "artist": "Tribalistas",
-    "genre": "mpb"
-   },
-   {
-    "title": "Tô Nem Aí",
-    "artist": "Luka",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Encontros e Despedidas",
-    "artist": "Maria Rita",
-    "genre": "mpb"
-   },
-   {
-    "title": "Admirável Chip Novo",
-    "artist": "Pitty",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Brilha La Luna",
-    "artist": "Rouge",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Qual É?",
-    "artist": "Marcelo D2",
-    "genre": "rap-br"
-   },
-   {
-    "title": "Musa do Verão",
-    "artist": "Felipe Dylon",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Vai Lacraia",
-    "artist": "MC Serginho & Lacraia",
-    "genre": "funk"
-   },
-   {
-    "title": "Natasha",
-    "artist": "Capital Inicial",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "2004": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Festa no Apê",
-    "artist": "Latino",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Sorte Grande (Poeira)",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Vou Deixar",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Dois Rios",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Máscara",
-    "artist": "Pitty",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Encostar na Tua",
-    "artist": "Ana Carolina",
-    "genre": "mpb"
-   },
-   {
-    "title": "A Festa",
-    "artist": "Maria Rita",
-    "genre": "mpb"
-   },
-   {
-    "title": "Dias Atrás",
-    "artist": "CPM 22",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Do Seu Lado",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Cai Fora",
-    "artist": "Babado Novo",
-    "genre": "axe"
-   }
-  ]
- },
- "2005": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Dias de Luta, Dias de Glória",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Um Minuto para o Fim do Mundo",
-    "artist": "CPM 22",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ai, Ai, Ai",
-    "artist": "Vanessa da Mata",
-    "genre": "mpb"
-   },
-   {
-    "title": "Bola de Sabão",
-    "artist": "Babado Novo",
-    "genre": "axe"
-   },
-   {
-    "title": "Carolina",
-    "artist": "Seu Jorge",
-    "genre": "samba"
-   },
-   {
-    "title": "Você Vai Ver",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Equalize",
-    "artist": "Pitty",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Ela Vai Voltar (Todos os Defeitos de uma Mulher Perfeita)",
-    "artist": "Charlie Brown Jr.",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Sorri, Sou Rei",
-    "artist": "Natiruts",
-    "genre": "reggae-br"
-   },
-   {
-    "title": "Quando o Sol Se For",
-    "artist": "Detonautas Roque Clube",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "2006": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "É Isso Aí",
-    "artist": "Ana Carolina & Seu Jorge",
-    "genre": "mpb"
-   },
-   {
-    "title": "Ela Só Pensa em Beijar",
-    "artist": "MC Leozinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Na Moral",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Vida Vazia",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Na Sua Estante",
-    "artist": "Pitty",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Abalou",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "A Lua Me Traiu",
-    "artist": "Banda Calypso",
-    "genre": "brega"
-   },
-   {
-    "title": "Olhos Certos",
-    "artist": "Detonautas Roque Clube",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Rosas",
-    "artist": "Ana Carolina",
-    "genre": "mpb"
-   },
-   {
-    "title": "Quando a Chuva Passar",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   }
-  ]
- },
- "2007": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Ainda Bem",
-    "artist": "Vanessa da Mata",
-    "genre": "mpb"
-   },
-   {
-    "title": "Ela Une Todas as Coisas",
-    "artist": "Jorge Vercillo",
-    "genre": "mpb"
-   },
-   {
-    "title": "Berimbau Metalizado",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Se Ela Dança, Eu Danço",
-    "artist": "MC Leozinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Desde Quando Você Se Foi",
-    "artist": "Fresno",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Burguesinha",
-    "artist": "Seu Jorge",
-    "genre": "samba"
-   },
-   {
-    "title": "Vida Boa",
-    "artist": "Victor & Leo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Me Apaixonei pela Pessoa Errada",
-    "artist": "Exaltasamba",
-    "genre": "pagode"
-   },
-   {
-    "title": "Amor Perfeito",
-    "artist": "Babado Novo",
-    "genre": "axe"
-   },
-   {
-    "title": "Colorir Papel",
-    "artist": "Jammil e Uma Noites",
-    "genre": "axe"
-   }
-  ]
- },
- "2008": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Leilão",
-    "artist": "César Menotti & Fabiano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Borboletas",
-    "artist": "Victor & Leo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Deus e Eu no Sertão",
-    "artist": "Victor & Leo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Boa Sorte / Good Luck",
-    "artist": "Vanessa da Mata & Ben Harper",
-    "genre": "mpb"
-   },
-   {
-    "title": "Razões e Emoções",
-    "artist": "NX Zero",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Exttravasa",
-    "artist": "Claudia Leitte",
-    "genre": "axe"
-   },
-   {
-    "title": "Créu",
-    "artist": "MC Créu",
-    "genre": "funk"
-   },
-   {
-    "title": "Por um Minuto",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "La Plata",
-    "artist": "Jota Quest",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Pela Última Vez",
-    "artist": "NX Zero",
-    "genre": "rock-nacional"
-   }
-  ]
- },
- "2009": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Chora, Me Liga",
-    "artist": "João Bosco & Vinícius",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pode Chorar",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Você Não Vale Nada",
-    "artist": "Calcinha Preta",
-    "genre": "forro"
-   },
-   {
-    "title": "Tô de Cara",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Cadê Dalila",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   },
-   {
-    "title": "Shimbalaiê",
-    "artist": "Maria Gadú",
-    "genre": "mpb"
-   },
-   {
-    "title": "Sutilmente",
-    "artist": "Skank",
-    "genre": "rock-nacional"
-   },
-   {
-    "title": "Livre pra Voar",
-    "artist": "Exaltasamba",
-    "genre": "pagode"
-   },
-   {
-    "title": "Tá Escrito",
-    "artist": "Grupo Revelação",
-    "genre": "pagode"
-   },
-   {
-    "title": "Sou Foda",
-    "artist": "Os Avassaladores",
-    "genre": "forro"
-   }
-  ]
- },
- "2010": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Meteoro",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Rebolation",
-    "artist": "Parangolé",
-    "genre": "axe"
-   },
-   {
-    "title": "Tá Vendo Aquela Lua",
-    "artist": "Exaltasamba",
-    "genre": "pagode"
-   },
-   {
-    "title": "Adrenalina",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pássaro de Fogo",
-    "artist": "Paula Fernandes",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Chupa Que É de Uva",
-    "artist": "Aviões do Forró",
-    "genre": "forro"
-   },
-   {
-    "title": "Recomeçar",
-    "artist": "Restart",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Amo Noite e Dia",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Rosas, Versos e Vinhos",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Acelera Aê (Noite do Bem)",
-    "artist": "Ivete Sangalo",
-    "genre": "axe"
-   }
-  ]
- },
- "2011": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Ai Se Eu Te Pego",
-    "artist": "Michel Teló",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Química do Amor",
-    "artist": "Luan Santana & Ivete Sangalo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Fugidinha",
-    "artist": "Michel Teló",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Amar Não É Pecado",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Inventor dos Amores",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Paga Pau",
-    "artist": "Fernando & Sorocaba",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Xirley",
-    "artist": "Gaby Amarantos",
-    "genre": "brega"
-   },
-   {
-    "title": "Assim Você Mata o Papai",
-    "artist": "Sorriso Maroto",
-    "genre": "pagode"
-   },
-   {
-    "title": "Ei, Psiu! Beijo Me Liga",
-    "artist": "Michel Teló",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Amor de Chocolate",
-    "artist": "Naldo Benny",
-    "genre": "funk"
-   }
-  ]
- },
- "2012": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Eu Quero Tchu, Eu Quero Tcha",
-    "artist": "João Lucas & Marcelo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Balada (Tchê Tcherere Tchê Tchê)",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Te Vivo",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Sogrão Caprichou",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Lê Lê Lê",
-    "artist": "João Neto & Frederico",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Ousadia e Alegria",
-    "artist": "Thiaguinho",
-    "genre": "pagode"
-   },
-   {
-    "title": "Bara Bará Bere Berê",
-    "artist": "Alex Ferrari",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Vem Ni Mim Dodge Ram",
-    "artist": "Israel Novaes",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Gatinha Assanhada",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Ela É Top",
-    "artist": "MC Bola",
-    "genre": "funk"
-   }
-  ]
- },
- "2013": {
-  "source": "conhecimento",
-  "songs": [
-   {
-    "title": "Te Esperando",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Camaro Amarelo",
-    "artist": "Munhoz & Mariano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Show das Poderosas",
-    "artist": "Anitta",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Vidro Fumê",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Sorte Que Cê Beija Bem",
-    "artist": "Maria Cecília & Rodolfo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Cuida Bem Dela",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Piradinha",
-    "artist": "Gabriel Valim",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Ah Lelek Lek Lek",
-    "artist": "MC Federado e os Leleks",
-    "genre": "funk"
-   },
-   {
-    "title": "Logo Eu",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "O Que É Que Tem",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2014": {
-  "source": "Crowley (rádios)",
-  "songs": [
-   {
-    "title": "Domingo de Manhã",
-    "artist": "Marcos & Belutti",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Cê Topa",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "O Tempo Não Apaga",
-    "artist": "Victor & Leo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Mozão",
-    "artist": "Lucas Lucco",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Vou Te Amarrar na Minha Cama",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Flores em Vida",
-    "artist": "Zezé Di Camargo & Luciano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Tudo com Você",
-    "artist": "Victor & Leo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Guerra Fria",
-    "artist": "Sorriso Maroto & Jorge & Mateus",
-    "genre": "pagode"
-   },
-   {
-    "title": "Maus Bocados",
-    "artist": "Cristiano Araújo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Te Dar um Beijo",
-    "artist": "Michel Teló & Prince Royce",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2015": {
-  "source": "Crowley (rádios)",
-  "songs": [
-   {
-    "title": "Escreve Aí",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Suíte 14",
-    "artist": "Henrique & Diego & MC Guimê",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Mudando de Assunto",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "10 Minutos Longe de Você",
-    "artist": "Victor & Leo & Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Agora",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Sapequinha",
-    "artist": "Eduardo Costa",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Aquele 1%",
-    "artist": "Marcos & Belutti & Wesley Safadão",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Isso Cê Num Conta",
-    "artist": "Bruno & Marrone",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Farra, Pinga e Foguete",
-    "artist": "Bruno & Barretto",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Vai Vendo",
-    "artist": "Lucas Lucco",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2016": {
-  "source": "YouTube Brasil (clipes mais vistos do ano)",
-  "songs": [
-   {
-    "title": "Bumbum Granada",
-    "artist": "MCs Zaac & Jerry",
-    "genre": "funk"
-   },
-   {
-    "title": "50 Reais",
-    "artist": "Naiara Azevedo & Maiara & Maraisa",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Cheia de Marra",
-    "artist": "MC Livinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Essa Mina É Louca",
-    "artist": "Anitta & Jhama",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Eu, Você, o Mar e Ela",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "A Rosa e o Beija-Flor",
-    "artist": "Matheus & Kauan",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Malandramente",
-    "artist": "Dennis & MCs Nandinho & Nego Bam",
-    "genre": "funk"
-   },
-   {
-    "title": "Infiel",
-    "artist": "Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Sim ou Não",
-    "artist": "Anitta & Maluma",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Ar-Condicionado no 15",
-    "artist": "Wesley Safadão",
-    "genre": "forro"
-   }
-  ]
- },
- "2017": {
-  "source": "YouTube Brasil (Rewind - músicas)",
-  "songs": [
-   {
-    "title": "Loka",
-    "artist": "Simone & Simaria & Anitta",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Vidinha de Balada",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "O Grave Bater",
-    "artist": "MC Kevinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Amante Não Tem Lar",
-    "artist": "Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Você Partiu Meu Coração",
-    "artist": "Nego do Borel & Anitta & Wesley Safadão",
-    "genre": "pop-br"
-   },
-   {
-    "title": "Bum Bum Tam Tam",
-    "artist": "MC Fioti",
-    "genre": "funk"
-   },
-   {
-    "title": "Acordando o Prédio",
-    "artist": "Luan Santana",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Que Tiro Foi Esse",
-    "artist": "Jojo Todynho",
-    "genre": "funk"
-   },
-   {
-    "title": "Paradinha",
-    "artist": "Anitta",
-    "genre": "pop-br"
-   },
-   {
-    "title": "K.O.",
-    "artist": "Pabllo Vittar",
-    "genre": "pop-br"
-   }
-  ]
- },
- "2018": {
-  "source": "YouTube Brasil (Rewind - músicas)",
-  "songs": [
-   {
-    "title": "Largado às Traças",
-    "artist": "Zé Neto & Cristiano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Amor de Verdade",
-    "artist": "MC Kekel & MC Rita",
-    "genre": "funk"
-   },
-   {
-    "title": "Fuleragem",
-    "artist": "MC WM",
-    "genre": "funk"
-   },
-   {
-    "title": "Propaganda",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Estranho",
-    "artist": "Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Envolvimento",
-    "artist": "MC Loma e as Gêmeas Lacração",
-    "genre": "brega"
-   },
-   {
-    "title": "Só Quer Vrau",
-    "artist": "MC MM & DJ RD",
-    "genre": "funk"
-   },
-   {
-    "title": "Tá Tum Tum",
-    "artist": "Kevinho & Simone & Simaria",
-    "genre": "funk"
-   },
-   {
-    "title": "Amor Falso",
-    "artist": "Wesley Safadão & Aldair Playboy & Kevinho",
-    "genre": "forro"
-   },
-   {
-    "title": "Não Fala Não pra Mim",
-    "artist": "Humberto & Ronaldo & Jerry Smith",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2019": {
-  "source": "YouTube Brasil (Rewind - clipes)",
-  "songs": [
-   {
-    "title": "Vou Ter Que Superar",
-    "artist": "Matheus & Kauan & Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Todo Mundo Vai Sofrer",
-    "artist": "Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Terremoto",
-    "artist": "Anitta & Kevinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Tijolão",
-    "artist": "Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Milu",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Bebaça",
-    "artist": "Marília Mendonça & Maiara & Maraisa",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Quem Tem o Dom",
-    "artist": "Jerry Smith & Wesley Safadão",
-    "genre": "funk"
-   },
-   {
-    "title": "Quarta Cadeira",
-    "artist": "Matheus & Kauan & Jorge & Mateus",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Algo Mais (Amante)",
-    "artist": "Xand Avião & Gusttavo Lima",
-    "genre": "forro"
-   },
-   {
-    "title": "Perfeitinha",
-    "artist": "Enzo Rabelo",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2020": {
-  "source": "YouTube Brasil (músicas mais ouvidas)",
-  "songs": [
-   {
-    "title": "Graveto",
-    "artist": "Marília Mendonça",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Volta por Baixo",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Oh Juliana",
-    "artist": "MC Niack",
-    "genre": "funk"
-   },
-   {
-    "title": "Basta Você Me Ligar",
-    "artist": "Os Barões da Pisadinha & Xand Avião",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Recairei",
-    "artist": "Os Barões da Pisadinha",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Te Prometo",
-    "artist": "Dennis & MC Don Juan",
-    "genre": "funk"
-   },
-   {
-    "title": "Poesia Acústica #9: Melhor Forma",
-    "artist": "L7NNON, Chris, Xamã, Lourena, Cesar Mc, Djonga & Filipe Ret",
-    "genre": "rap-br"
-   },
-   {
-    "title": "Deus É por Nós",
-    "artist": "MC Marks",
-    "genre": "funk"
-   },
-   {
-    "title": "Ainda Tô Aí",
-    "artist": "Eduardo Costa",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Braba",
-    "artist": "Luísa Sonza",
-    "genre": "pop-br"
-   }
-  ]
- },
- "2021": {
-  "source": "YouTube Brasil (clipes mais vistos)",
-  "songs": [
-   {
-    "title": "Batom de Cereja",
-    "artist": "Israel & Rodolffo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Esquema Preferido",
-    "artist": "Os Barões da Pisadinha",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Baby Me Atende",
-    "artist": "Matheus Fernandes & Dilsinho",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Tapão na Raba",
-    "artist": "Raí Saia Rodada",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Bipolar",
-    "artist": "MC Don Juan, MC Davi & MC Pedrinho",
-    "genre": "funk"
-   },
-   {
-    "title": "Coração Gelado 2",
-    "artist": "DJ Boy, MC V7, MC Letto, MC Leozinho ZS, MC IG, MC Joãozinho VT, MC Davi & MC Kako",
-    "genre": "funk"
-   },
-   {
-    "title": "Volta Comigo BB",
-    "artist": "Zé Vaqueiro",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Vida Louca",
-    "artist": "MC Poze do Rodo",
-    "genre": "funk"
-   },
-   {
-    "title": "Se Joga no Passinho",
-    "artist": "Brisa Star & Thiago Jhonathan",
-    "genre": "brega"
-   },
-   {
-    "title": "A Cara do Crime (Nós Incomoda)",
-    "artist": "MC Poze do Rodo, Bielzin, PL Quest & MC Cabelinho",
-    "genre": "trap-br"
-   }
-  ]
- },
- "2022": {
-  "source": "YouTube Brasil (clipes mais vistos)",
-  "songs": [
-   {
-    "title": "Malvada",
-    "artist": "Zé Felipe",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Termina Comigo Antes",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Vontade de Morder",
-    "artist": "Simone & Simaria & Zé Felipe",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pipoco",
-    "artist": "Ana Castela, Melody & DJ Chris no Beat",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Balanço da Rede",
-    "artist": "Matheus Fernandes & Xand Avião",
-    "genre": "piseiro"
-   },
-   {
-    "title": "sentaDONA (Remix) s2",
-    "artist": "Luísa Sonza, Davi Kneip, MC Frog & DJ Gabriel do Borel",
-    "genre": "funk"
-   },
-   {
-    "title": "Comunicação Falhou",
-    "artist": "Mari Fernandez & Nattan",
-    "genre": "forro"
-   },
-   {
-    "title": "Seu Perfil",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Depende",
-    "artist": "DJ Guuga, Wesley Safadão & Zé Felipe",
-    "genre": "forro"
-   },
-   {
-    "title": "Botadinha Saliente",
-    "artist": "Rogerinho",
-    "genre": "funk"
-   }
-  ]
- },
- "2023": {
-  "source": "YouTube Brasil (clipes mais vistos)",
-  "songs": [
-   {
-    "title": "Nosso Quadro",
-    "artist": "AgroPlay & Ana Castela",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Erro Gostoso",
-    "artist": "Simone Mendes",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Oi Balde",
-    "artist": "Zé Neto & Cristiano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Seu Brilho Sumiu",
-    "artist": "Israel & Rodolffo & Mari Fernandez",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Palhaça",
-    "artist": "Naiara Azevedo & Ana Castela",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Me Atraiu",
-    "artist": "Gabriela Rocha",
-    "genre": "gospel"
-   },
-   {
-    "title": "Desejo Imortal",
-    "artist": "Gusttavo Lima",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Pátio do Posto",
-    "artist": "Zé Neto & Cristiano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Solteiro Forçado",
-    "artist": "Ana Castela",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Ela Pirou na Dodge Ram",
-    "artist": "Luan Pereira & MC Ryan SP",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2024": {
-  "source": "YouTube Brasil (músicas mais ouvidas)",
-  "songs": [
-   {
-    "title": "The Box Medley Funk 2",
-    "artist": "The Box, MC Brinquedo, MC Cebezinho, MC Tuto & MC Laranjinha",
-    "genre": "funk"
-   },
-   {
-    "title": "Gosta de Rua",
-    "artist": "Felipe & Rodrigo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Dois Tristes",
-    "artist": "Simone Mendes",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Passa Lá em Casa Jesus",
-    "artist": "Kailane Frauches & Todah Music",
-    "genre": "gospel"
-   },
-   {
-    "title": "Me Leva pra Casa / Escrito nas Estrelas / Saudade",
-    "artist": "Lauana Prado",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Torre Eiffel",
-    "artist": "Manu & Guilherme & Benuto",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Bênçãos Que Não Têm Fim",
-    "artist": "Isadora Pompeo",
-    "genre": "gospel"
-   },
-   {
-    "title": "Melhor Vibe",
-    "artist": "MC Ryan SP, Filipe Ret, Caio Luccas, Chefin & Rocco",
-    "genre": "trap-br"
-   },
-   {
-    "title": "Casca de Bala",
-    "artist": "Thullio Milionário",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Haverá Sinais",
-    "artist": "Jorge & Mateus & Lauana Prado",
-    "genre": "sertanejo"
-   }
-  ]
- },
- "2025": {
-  "source": "YouTube Brasil (músicas mais ouvidas)",
-  "songs": [
-   {
-    "title": "P do Pecado",
-    "artist": "Grupo Menos É Mais & Simone Mendes",
-    "genre": "pagode"
-   },
-   {
-    "title": "Apaga Apaga Apaga",
-    "artist": "Danilo & Davi",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Tubarões",
-    "artist": "Diego & Victor Hugo",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Resenha do Arrocha",
-    "artist": "J. Eskine & Alef Donk",
-    "genre": "arrocha"
-   },
-   {
-    "title": "Oh Garota Eu Quero Você Só pra Mim",
-    "artist": "Oruam, Zé Felipe & MC Tuto",
-    "genre": "funk"
-   },
-   {
-    "title": "Última Saudade",
-    "artist": "Henrique & Juliano",
-    "genre": "sertanejo"
-   },
-   {
-    "title": "Mãe Solteira",
-    "artist": "DG e Batidão Stronda, MC Davi, J. Eskine & MC G15",
-    "genre": "funk"
-   },
-   {
-    "title": "Fui Mlk",
-    "artist": "Nilo, DJ Di Marques & MC Paiva",
-    "genre": "funk"
-   },
-   {
-    "title": "Pilantra e Meio",
-    "artist": "Eric Land & Natanzinho Lima",
-    "genre": "piseiro"
-   },
-   {
-    "title": "Coração Partido (Corazón Partío)",
-    "artist": "Grupo Menos É Mais",
-    "genre": "pagode"
-   }
-  ]
- }
+  "1970": {
+    "songs": [
+      {
+        "title": "Jesus Cristo",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1970-12"
+      },
+      {
+        "title": "Azul da Cor do Mar",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1970"
+      },
+      {
+        "title": "Primavera (Vai Chuva)",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1970"
+      },
+      {
+        "title": "Apesar de Você",
+        "artist": "Chico Buarque",
+        "genre": "mpb",
+        "released": "1970"
+      },
+      {
+        "title": "Foi um Rio que Passou em Minha Vida",
+        "artist": "Paulinho da Viola",
+        "genre": "samba",
+        "released": "1970"
+      },
+      {
+        "title": "BR-3",
+        "artist": "Tony Tornado",
+        "genre": "soul-br",
+        "released": "1970-10"
+      },
+      {
+        "title": "Eu Te Amo, Meu Brasil",
+        "artist": "Os Incríveis",
+        "genre": "pop-br",
+        "released": "1970"
+      },
+      {
+        "title": "Pra Frente Brasil",
+        "artist": "Coral JOAB",
+        "genre": "pop-br",
+        "released": "1970"
+      },
+      {
+        "title": "Quero Voltar pra Bahia",
+        "artist": "Paulo Diniz",
+        "genre": "mpb",
+        "released": "1970"
+      },
+      {
+        "title": "Universo no Teu Corpo",
+        "artist": "Taiguara",
+        "genre": "mpb",
+        "released": "1970"
+      }
+    ]
+  },
+  "1971": {
+    "songs": [
+      {
+        "title": "Detalhes",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1971-12"
+      },
+      {
+        "title": "Construção",
+        "artist": "Chico Buarque",
+        "genre": "mpb",
+        "released": "1971-12"
+      },
+      {
+        "title": "Madalena",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1971"
+      },
+      {
+        "title": "Debaixo dos Caracóis dos Seus Cabelos",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1971-12"
+      },
+      {
+        "title": "Não Quero Dinheiro (Só Quero Amar)",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1971"
+      },
+      {
+        "title": "Você Abusou",
+        "artist": "Antônio Carlos & Jocáfi",
+        "genre": "samba",
+        "released": "1971"
+      },
+      {
+        "title": "Amada Amante",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1971-12"
+      },
+      {
+        "title": "Sorria, Sorria",
+        "artist": "Evaldo Braga",
+        "genre": "brega",
+        "released": "1971"
+      },
+      {
+        "title": "Cotidiano",
+        "artist": "Chico Buarque",
+        "genre": "mpb",
+        "released": "1971-12"
+      },
+      {
+        "title": "Vapor Barato",
+        "artist": "Gal Costa",
+        "genre": "mpb",
+        "released": "1971"
+      }
+    ]
+  },
+  "1972": {
+    "songs": [
+      {
+        "title": "Fio Maravilha",
+        "artist": "Jorge Ben",
+        "genre": "mpb",
+        "released": "1972"
+      },
+      {
+        "title": "Casa no Campo",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1972"
+      },
+      {
+        "title": "Eu Vou Tirar Você Desse Lugar",
+        "artist": "Odair José",
+        "genre": "brega",
+        "released": "1972"
+      },
+      {
+        "title": "A Montanha",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1972-12"
+      },
+      {
+        "title": "Como Vai Você",
+        "artist": "Antônio Marcos",
+        "genre": "pop-br",
+        "released": "1972"
+      },
+      {
+        "title": "Eu Quero É Botar Meu Bloco na Rua",
+        "artist": "Sérgio Sampaio",
+        "genre": "mpb",
+        "released": "1972"
+      },
+      {
+        "title": "Preta Pretinha",
+        "artist": "Novos Baianos",
+        "genre": "mpb",
+        "released": "1972"
+      },
+      {
+        "title": "Brasil Pandeiro",
+        "artist": "Novos Baianos",
+        "genre": "samba",
+        "released": "1972"
+      },
+      {
+        "title": "Balada do Louco",
+        "artist": "Os Mutantes",
+        "genre": "rock-nacional",
+        "released": "1972"
+      },
+      {
+        "title": "Nada Será Como Antes",
+        "artist": "Milton Nascimento",
+        "genre": "mpb",
+        "released": "1972"
+      }
+    ]
+  },
+  "1973": {
+    "songs": [
+      {
+        "title": "Ouro de Tolo",
+        "artist": "Raul Seixas",
+        "genre": "rock-nacional",
+        "released": "1973"
+      },
+      {
+        "title": "Pare de Tomar a Pílula",
+        "artist": "Odair José",
+        "genre": "brega",
+        "released": "1973"
+      },
+      {
+        "title": "O Vira",
+        "artist": "Secos & Molhados",
+        "genre": "rock-nacional",
+        "released": "1973"
+      },
+      {
+        "title": "Retalhos de Cetim",
+        "artist": "Benito di Paula",
+        "genre": "samba",
+        "released": "1973"
+      },
+      {
+        "title": "Proposta",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1973-12"
+      },
+      {
+        "title": "Rosa de Hiroshima",
+        "artist": "Secos & Molhados",
+        "genre": "rock-nacional",
+        "released": "1973"
+      },
+      {
+        "title": "Gostava Tanto de Você",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1973"
+      },
+      {
+        "title": "Tristeza Pé no Chão",
+        "artist": "Clara Nunes",
+        "genre": "samba",
+        "released": "1973"
+      },
+      {
+        "title": "Sangue Latino",
+        "artist": "Secos & Molhados",
+        "genre": "rock-nacional",
+        "released": "1973"
+      },
+      {
+        "title": "Eu Só Quero um Xodó",
+        "artist": "Gilberto Gil",
+        "genre": "forro",
+        "released": "1973"
+      }
+    ]
+  },
+  "1974": {
+    "songs": [
+      {
+        "title": "Gita",
+        "artist": "Raul Seixas",
+        "genre": "rock-nacional",
+        "released": "1974"
+      },
+      {
+        "title": "Feelings",
+        "artist": "Morris Albert",
+        "genre": "pop-br",
+        "released": "1974"
+      },
+      {
+        "title": "Águas de Março",
+        "artist": "Elis Regina & Tom Jobim",
+        "genre": "bossa-nova",
+        "released": "1974"
+      },
+      {
+        "title": "Canta, Canta, Minha Gente",
+        "artist": "Martinho da Vila",
+        "genre": "samba",
+        "released": "1974"
+      },
+      {
+        "title": "O Portão",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1974-12"
+      },
+      {
+        "title": "Pavão Mysteriozo",
+        "artist": "Ednardo",
+        "genre": "mpb",
+        "released": "1974"
+      },
+      {
+        "title": "Dois pra Lá, Dois pra Cá",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1974"
+      },
+      {
+        "title": "O Mestre-Sala dos Mares",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1974"
+      },
+      {
+        "title": "Conto de Areia",
+        "artist": "Clara Nunes",
+        "genre": "samba",
+        "released": "1974"
+      },
+      {
+        "title": "Os Alquimistas Estão Chegando",
+        "artist": "Jorge Ben",
+        "genre": "mpb",
+        "released": "1974"
+      }
+    ]
+  },
+  "1975": {
+    "songs": [
+      {
+        "title": "Charlie Brown",
+        "artist": "Benito di Paula",
+        "genre": "samba",
+        "released": "1975"
+      },
+      {
+        "title": "Ovelha Negra",
+        "artist": "Rita Lee",
+        "genre": "rock-nacional",
+        "released": "1975"
+      },
+      {
+        "title": "Além do Horizonte",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1975-12"
+      },
+      {
+        "title": "Tente Outra Vez",
+        "artist": "Raul Seixas",
+        "genre": "rock-nacional",
+        "released": "1975"
+      },
+      {
+        "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+        "artist": "Hyldon",
+        "genre": "soul-br",
+        "released": "1975"
+      },
+      {
+        "title": "Não Deixe o Samba Morrer",
+        "artist": "Alcione",
+        "genre": "samba",
+        "released": "1975"
+      },
+      {
+        "title": "Moça",
+        "artist": "Wando",
+        "genre": "brega",
+        "released": "1975"
+      },
+      {
+        "title": "Pecado Capital",
+        "artist": "Paulinho da Viola",
+        "genre": "samba",
+        "released": "1975"
+      },
+      {
+        "title": "Juventude Transviada",
+        "artist": "Luiz Melodia",
+        "genre": "mpb",
+        "released": "1975"
+      },
+      {
+        "title": "O Mar Serenou",
+        "artist": "Clara Nunes",
+        "genre": "samba",
+        "released": "1975"
+      }
+    ]
+  },
+  "1976": {
+    "songs": [
+      {
+        "title": "Meu Mundo e Nada Mais",
+        "artist": "Guilherme Arantes",
+        "genre": "pop-br",
+        "released": "1976"
+      },
+      {
+        "title": "Como Nossos Pais",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1976"
+      },
+      {
+        "title": "O Que Será (À Flor da Pele)",
+        "artist": "Chico Buarque & Milton Nascimento",
+        "genre": "mpb",
+        "released": "1976"
+      },
+      {
+        "title": "Eu Nasci Há Dez Mil Anos Atrás",
+        "artist": "Raul Seixas",
+        "genre": "rock-nacional",
+        "released": "1976"
+      },
+      {
+        "title": "Nuvem Passageira",
+        "artist": "Hermes Aquino",
+        "genre": "pop-br",
+        "released": "1976"
+      },
+      {
+        "title": "Apenas um Rapaz Latino-Americano",
+        "artist": "Belchior",
+        "genre": "mpb",
+        "released": "1976"
+      },
+      {
+        "title": "Arrombou a Festa",
+        "artist": "Rita Lee",
+        "genre": "rock-nacional",
+        "released": "1976"
+      },
+      {
+        "title": "Xica da Silva",
+        "artist": "Jorge Ben",
+        "genre": "mpb",
+        "released": "1976"
+      },
+      {
+        "title": "Retirantes",
+        "artist": "Dorival Caymmi",
+        "genre": "mpb",
+        "released": "1976"
+      },
+      {
+        "title": "A Lua e Eu",
+        "artist": "Cassiano",
+        "genre": "soul-br",
+        "released": "1976"
+      }
+    ]
+  },
+  "1977": {
+    "songs": [
+      {
+        "title": "Amigo",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1977-12"
+      },
+      {
+        "title": "Sonhos",
+        "artist": "Peninha",
+        "genre": "pop-br",
+        "released": "1977"
+      },
+      {
+        "title": "Se Te Agarro com Outro Te Mato",
+        "artist": "Sidney Magal",
+        "genre": "brega",
+        "released": "1977"
+      },
+      {
+        "title": "Maluco Beleza",
+        "artist": "Raul Seixas",
+        "genre": "rock-nacional",
+        "released": "1977"
+      },
+      {
+        "title": "Sítio do Picapau Amarelo",
+        "artist": "Gilberto Gil",
+        "genre": "infantil",
+        "released": "1977"
+      },
+      {
+        "title": "O Leãozinho",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1977"
+      },
+      {
+        "title": "Cavalgada",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1977-12"
+      },
+      {
+        "title": "Tigresa",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1977"
+      },
+      {
+        "title": "Romaria",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1977"
+      },
+      {
+        "title": "Começaria Tudo Outra Vez",
+        "artist": "Gonzaguinha",
+        "genre": "mpb",
+        "released": "1977"
+      }
+    ]
+  },
+  "1978": {
+    "songs": [
+      {
+        "title": "Dancin' Days",
+        "artist": "As Frenéticas",
+        "genre": "pop-br",
+        "released": "1978"
+      },
+      {
+        "title": "Sossego",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1978"
+      },
+      {
+        "title": "Chão de Giz",
+        "artist": "Zé Ramalho",
+        "genre": "mpb",
+        "released": "1978"
+      },
+      {
+        "title": "Sandra Rosa Madalena, a Cigana",
+        "artist": "Sidney Magal",
+        "genre": "brega",
+        "released": "1978"
+      },
+      {
+        "title": "Vou Festejar",
+        "artist": "Beth Carvalho",
+        "genre": "samba",
+        "released": "1978"
+      },
+      {
+        "title": "Força Estranha",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1978-12"
+      },
+      {
+        "title": "Sampa",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1978"
+      },
+      {
+        "title": "Explode Coração",
+        "artist": "Maria Bethânia",
+        "genre": "mpb",
+        "released": "1978"
+      },
+      {
+        "title": "Sufoco",
+        "artist": "Alcione",
+        "genre": "samba",
+        "released": "1978"
+      },
+      {
+        "title": "Cálice",
+        "artist": "Chico Buarque & Milton Nascimento",
+        "genre": "mpb",
+        "released": "1978"
+      }
+    ]
+  },
+  "1979": {
+    "songs": [
+      {
+        "title": "Pai",
+        "artist": "Fábio Jr.",
+        "genre": "pop-br",
+        "released": "1979"
+      },
+      {
+        "title": "Mania de Você",
+        "artist": "Rita Lee",
+        "genre": "pop-br",
+        "released": "1979"
+      },
+      {
+        "title": "O Bêbado e a Equilibrista",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1979"
+      },
+      {
+        "title": "Admirável Gado Novo",
+        "artist": "Zé Ramalho",
+        "genre": "mpb",
+        "released": "1979"
+      },
+      {
+        "title": "Realce",
+        "artist": "Gilberto Gil",
+        "genre": "mpb",
+        "released": "1979"
+      },
+      {
+        "title": "Começar de Novo",
+        "artist": "Simone",
+        "genre": "mpb",
+        "released": "1979"
+      },
+      {
+        "title": "Coisinha do Pai",
+        "artist": "Beth Carvalho",
+        "genre": "samba",
+        "released": "1979"
+      },
+      {
+        "title": "Não Chore Mais",
+        "artist": "Gilberto Gil",
+        "genre": "reggae-br",
+        "released": "1979"
+      },
+      {
+        "title": "Frevo Mulher",
+        "artist": "Amelinha",
+        "genre": "forro",
+        "released": "1979"
+      },
+      {
+        "title": "Marrom Glacê",
+        "artist": "Ronaldo Resedá",
+        "genre": "soul-br",
+        "released": "1979"
+      }
+    ]
+  },
+  "1980": {
+    "songs": [
+      {
+        "title": "Lança Perfume",
+        "artist": "Rita Lee",
+        "genre": "pop-br",
+        "released": "1980"
+      },
+      {
+        "title": "Menino do Rio",
+        "artist": "Baby Consuelo",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Coração Bobo",
+        "artist": "Alceu Valença",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Meu Bem Querer",
+        "artist": "Djavan",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Alô Alô Marciano",
+        "artist": "Elis Regina",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Noturno (Coração Alado)",
+        "artist": "Fagner",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Morena de Angola",
+        "artist": "Clara Nunes",
+        "genre": "samba",
+        "released": "1980"
+      },
+      {
+        "title": "A Guerra dos Meninos",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1980-12"
+      },
+      {
+        "title": "Bandolins",
+        "artist": "Oswaldo Montenegro",
+        "genre": "mpb",
+        "released": "1980"
+      },
+      {
+        "title": "Sangrando",
+        "artist": "Gonzaguinha",
+        "genre": "mpb",
+        "released": "1980"
+      }
+    ]
+  },
+  "1981": {
+    "songs": [
+      {
+        "title": "Planeta Água",
+        "artist": "Guilherme Arantes",
+        "genre": "pop-br",
+        "released": "1981"
+      },
+      {
+        "title": "Caçador de Mim",
+        "artist": "Milton Nascimento",
+        "genre": "mpb",
+        "released": "1981"
+      },
+      {
+        "title": "Emoções",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1981-12"
+      },
+      {
+        "title": "Festa do Interior",
+        "artist": "Gal Costa",
+        "genre": "mpb",
+        "released": "1981"
+      },
+      {
+        "title": "Saúde",
+        "artist": "Rita Lee",
+        "genre": "pop-br",
+        "released": "1981"
+      },
+      {
+        "title": "Homem com H",
+        "artist": "Ney Matogrosso",
+        "genre": "mpb",
+        "released": "1981"
+      },
+      {
+        "title": "Sapato Velho",
+        "artist": "Roupa Nova",
+        "genre": "pop-br",
+        "released": "1981"
+      },
+      {
+        "title": "Faltando um Pedaço",
+        "artist": "Djavan",
+        "genre": "mpb",
+        "released": "1981"
+      },
+      {
+        "title": "Meu Bem, Meu Mal",
+        "artist": "Gal Costa",
+        "genre": "mpb",
+        "released": "1981"
+      },
+      {
+        "title": "Daquilo Que Eu Sei",
+        "artist": "Ivan Lins",
+        "genre": "mpb",
+        "released": "1981"
+      }
+    ]
+  },
+  "1982": {
+    "songs": [
+      {
+        "title": "Você Não Soube Me Amar",
+        "artist": "Blitz",
+        "genre": "rock-nacional",
+        "released": "1982"
+      },
+      {
+        "title": "De Repente Califórnia",
+        "artist": "Lulu Santos",
+        "genre": "pop-br",
+        "released": "1982"
+      },
+      {
+        "title": "Fio de Cabelo",
+        "artist": "Chitãozinho & Xororó",
+        "genre": "sertanejo",
+        "released": "1982"
+      },
+      {
+        "title": "Andar com Fé",
+        "artist": "Gilberto Gil",
+        "genre": "mpb",
+        "released": "1982"
+      },
+      {
+        "title": "Cor de Rosa Choque",
+        "artist": "Rita Lee",
+        "genre": "pop-br",
+        "released": "1982"
+      },
+      {
+        "title": "Queixa",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1982"
+      },
+      {
+        "title": "Bate Coração",
+        "artist": "Elba Ramalho",
+        "genre": "forro",
+        "released": "1982"
+      },
+      {
+        "title": "Morena Tropicana",
+        "artist": "Alceu Valença",
+        "genre": "mpb",
+        "released": "1982"
+      },
+      {
+        "title": "O Que É, o Que É?",
+        "artist": "Gonzaguinha",
+        "genre": "mpb",
+        "released": "1982"
+      },
+      {
+        "title": "Fera Ferida",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1982-12"
+      }
+    ]
+  },
+  "1983": {
+    "songs": [
+      {
+        "title": "Menina Veneno",
+        "artist": "Ritchie",
+        "genre": "pop-br",
+        "released": "1983"
+      },
+      {
+        "title": "Me Dê Motivo",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1983"
+      },
+      {
+        "title": "Como uma Onda",
+        "artist": "Lulu Santos",
+        "genre": "pop-br",
+        "released": "1983"
+      },
+      {
+        "title": "Superfantástico",
+        "artist": "Turma do Balão Mágico",
+        "genre": "infantil",
+        "released": "1983"
+      },
+      {
+        "title": "Eva",
+        "artist": "Rádio Táxi",
+        "genre": "rock-nacional",
+        "released": "1983-07"
+      },
+      {
+        "title": "Pro Dia Nascer Feliz",
+        "artist": "Barão Vermelho",
+        "genre": "rock-nacional",
+        "released": "1983"
+      },
+      {
+        "title": "Inútil",
+        "artist": "Ultraje a Rigor",
+        "genre": "rock-nacional",
+        "released": "1983"
+      },
+      {
+        "title": "Masculino e Feminino",
+        "artist": "Pepeu Gomes",
+        "genre": "mpb",
+        "released": "1983"
+      },
+      {
+        "title": "Anunciação",
+        "artist": "Alceu Valença",
+        "genre": "mpb",
+        "released": "1983"
+      },
+      {
+        "title": "Banho de Cheiro",
+        "artist": "Elba Ramalho",
+        "genre": "forro",
+        "released": "1983"
+      }
+    ]
+  },
+  "1984": {
+    "songs": [
+      {
+        "title": "Pintura Íntima",
+        "artist": "Kid Abelha",
+        "genre": "rock-nacional",
+        "released": "1984"
+      },
+      {
+        "title": "Fullgás",
+        "artist": "Marina Lima",
+        "genre": "pop-br",
+        "released": "1984"
+      },
+      {
+        "title": "Óculos",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1984"
+      },
+      {
+        "title": "Sonífera Ilha",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1984"
+      },
+      {
+        "title": "Vamos Fugir",
+        "artist": "Gilberto Gil",
+        "genre": "reggae-br",
+        "released": "1984"
+      },
+      {
+        "title": "Caminhoneiro",
+        "artist": "Roberto Carlos",
+        "genre": "pop-br",
+        "released": "1984-12"
+      },
+      {
+        "title": "Meu Erro",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1984"
+      },
+      {
+        "title": "Bete Balanço",
+        "artist": "Barão Vermelho",
+        "genre": "rock-nacional",
+        "released": "1984"
+      },
+      {
+        "title": "Vai Passar",
+        "artist": "Chico Buarque",
+        "genre": "samba",
+        "released": "1984"
+      },
+      {
+        "title": "Chuva de Prata",
+        "artist": "Gal Costa",
+        "genre": "mpb",
+        "released": "1984"
+      }
+    ]
+  },
+  "1985": {
+    "songs": [
+      {
+        "title": "Olhar 43",
+        "artist": "RPM",
+        "genre": "rock-nacional",
+        "released": "1985"
+      },
+      {
+        "title": "Será",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1985-01"
+      },
+      {
+        "title": "Um Dia de Domingo",
+        "artist": "Gal Costa & Tim Maia",
+        "genre": "pop-br",
+        "released": "1985"
+      },
+      {
+        "title": "Exagerado",
+        "artist": "Cazuza",
+        "genre": "rock-nacional",
+        "released": "1985"
+      },
+      {
+        "title": "Sorte",
+        "artist": "Gal Costa & Caetano Veloso",
+        "genre": "mpb",
+        "released": "1985"
+      },
+      {
+        "title": "Louras Geladas",
+        "artist": "RPM",
+        "genre": "rock-nacional",
+        "released": "1985"
+      },
+      {
+        "title": "Lágrimas e Chuva",
+        "artist": "Kid Abelha",
+        "genre": "rock-nacional",
+        "released": "1985"
+      },
+      {
+        "title": "Fricote",
+        "artist": "Luiz Caldas",
+        "genre": "axe",
+        "released": "1985"
+      },
+      {
+        "title": "Nós Vamos Invadir Sua Praia",
+        "artist": "Ultraje a Rigor",
+        "genre": "rock-nacional",
+        "released": "1985"
+      },
+      {
+        "title": "A Fórmula do Amor",
+        "artist": "Léo Jaime & Kid Abelha",
+        "genre": "rock-nacional",
+        "released": "1985"
+      }
+    ]
+  },
+  "1986": {
+    "songs": [
+      {
+        "title": "Tempo Perdido",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Eduardo e Mônica",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Alagados",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Do Leme ao Pontal",
+        "artist": "Tim Maia",
+        "genre": "soul-br",
+        "released": "1986"
+      },
+      {
+        "title": "Índios",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Polícia",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Doce Mel (Bom Estar com Você)",
+        "artist": "Xuxa",
+        "genre": "infantil",
+        "released": "1986"
+      },
+      {
+        "title": "Tédio",
+        "artist": "Biquini Cavadão",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Envelheço na Cidade",
+        "artist": "Ira!",
+        "genre": "rock-nacional",
+        "released": "1986"
+      },
+      {
+        "title": "Malandragem Dá um Tempo",
+        "artist": "Bezerra da Silva",
+        "genre": "samba",
+        "released": "1986"
+      }
+    ]
+  },
+  "1987": {
+    "songs": [
+      {
+        "title": "Faroeste Caboclo",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Faraó (Divindade do Egito)",
+        "artist": "Banda Mel",
+        "genre": "axe",
+        "released": "1987"
+      },
+      {
+        "title": "Que País É Este",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Comida",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "O Amor e o Poder (Como uma Deusa)",
+        "artist": "Rosana",
+        "genre": "pop-br",
+        "released": "1987"
+      },
+      {
+        "title": "Infinita Highway",
+        "artist": "Engenheiros do Hawaii",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Camila, Camila",
+        "artist": "Nenhum de Nós",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Vida Bandida",
+        "artist": "Lobão",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Kátia Flávia",
+        "artist": "Fausto Fawcett",
+        "genre": "rock-nacional",
+        "released": "1987"
+      },
+      {
+        "title": "Virgem",
+        "artist": "Marina Lima",
+        "genre": "pop-br",
+        "released": "1987"
+      }
+    ]
+  },
+  "1988": {
+    "songs": [
+      {
+        "title": "Ilariê",
+        "artist": "Xuxa",
+        "genre": "infantil",
+        "released": "1988"
+      },
+      {
+        "title": "Fogo e Paixão",
+        "artist": "Wando",
+        "genre": "brega",
+        "released": "1988"
+      },
+      {
+        "title": "Vou de Táxi",
+        "artist": "Angélica",
+        "genre": "infantil",
+        "released": "1988"
+      },
+      {
+        "title": "Brasil",
+        "artist": "Cazuza",
+        "genre": "rock-nacional",
+        "released": "1988"
+      },
+      {
+        "title": "O Tempo Não Para",
+        "artist": "Cazuza",
+        "genre": "rock-nacional",
+        "released": "1988-12"
+      },
+      {
+        "title": "Adocica",
+        "artist": "Beto Barbosa",
+        "genre": "forro",
+        "released": "1988"
+      },
+      {
+        "title": "Toda Forma de Amor",
+        "artist": "Lulu Santos",
+        "genre": "pop-br",
+        "released": "1988"
+      },
+      {
+        "title": "Ideologia",
+        "artist": "Cazuza",
+        "genre": "rock-nacional",
+        "released": "1988"
+      },
+      {
+        "title": "Somos Quem Podemos Ser",
+        "artist": "Engenheiros do Hawaii",
+        "genre": "rock-nacional",
+        "released": "1988"
+      },
+      {
+        "title": "Manuel",
+        "artist": "Ed Motta",
+        "genre": "soul-br",
+        "released": "1988"
+      }
+    ]
+  },
+  "1989": {
+    "songs": [
+      {
+        "title": "Lambada (Chorando Se Foi)",
+        "artist": "Kaoma",
+        "genre": "pop-br",
+        "released": "1989"
+      },
+      {
+        "title": "Bem Que Se Quis",
+        "artist": "Marisa Monte",
+        "genre": "mpb",
+        "released": "1989"
+      },
+      {
+        "title": "Entre Tapas e Beijos",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1989"
+      },
+      {
+        "title": "Há Tempos",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1989-10"
+      },
+      {
+        "title": "Oceano",
+        "artist": "Djavan",
+        "genre": "mpb",
+        "released": "1989"
+      },
+      {
+        "title": "Lanterna dos Afogados",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1989"
+      },
+      {
+        "title": "Tieta",
+        "artist": "Luiz Caldas",
+        "genre": "axe",
+        "released": "1989"
+      },
+      {
+        "title": "Flores",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1989"
+      },
+      {
+        "title": "Meia Lua Inteira",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1989"
+      },
+      {
+        "title": "Astronauta de Mármore",
+        "artist": "Nenhum de Nós",
+        "genre": "rock-nacional",
+        "released": "1989"
+      }
+    ]
+  },
+  "1990": {
+    "songs": [
+      {
+        "title": "Evidências",
+        "artist": "Chitãozinho & Xororó",
+        "genre": "sertanejo",
+        "released": "1990"
+      },
+      {
+        "title": "Pense em Mim",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1990"
+      },
+      {
+        "title": "Pais e Filhos",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1990"
+      },
+      {
+        "title": "Me Chama Que Eu Vou",
+        "artist": "Sidney Magal",
+        "genre": "brega",
+        "released": "1990"
+      },
+      {
+        "title": "Lua de Cristal",
+        "artist": "Xuxa",
+        "genre": "infantil",
+        "released": "1990"
+      },
+      {
+        "title": "W/Brasil (Chama o Síndico)",
+        "artist": "Jorge Ben Jor",
+        "genre": "mpb",
+        "released": "1990"
+      },
+      {
+        "title": "Era um Garoto Que Como Eu Amava os Beatles e os Rolling Stones",
+        "artist": "Engenheiros do Hawaii",
+        "genre": "rock-nacional",
+        "released": "1990"
+      },
+      {
+        "title": "O Poeta Está Vivo",
+        "artist": "Barão Vermelho",
+        "genre": "rock-nacional",
+        "released": "1990"
+      },
+      {
+        "title": "Coração Pirata",
+        "artist": "Roupa Nova",
+        "genre": "pop-br",
+        "released": "1990"
+      },
+      {
+        "title": "Nuvem de Lágrimas",
+        "artist": "Fafá de Belém",
+        "genre": "mpb",
+        "released": "1990"
+      }
+    ]
+  },
+  "1991": {
+    "songs": [
+      {
+        "title": "É o Amor",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1991"
+      },
+      {
+        "title": "Cheia de Manias",
+        "artist": "Raça Negra",
+        "genre": "pagode",
+        "released": "1991"
+      },
+      {
+        "title": "Ainda Lembro",
+        "artist": "Marisa Monte & Ed Motta",
+        "genre": "mpb",
+        "released": "1991"
+      },
+      {
+        "title": "Vento no Litoral",
+        "artist": "Legião Urbana",
+        "genre": "rock-nacional",
+        "released": "1991"
+      },
+      {
+        "title": "Swing da Cor",
+        "artist": "Daniela Mercury",
+        "genre": "axe",
+        "released": "1991"
+      },
+      {
+        "title": "Grand' Hotel",
+        "artist": "Kid Abelha",
+        "genre": "rock-nacional",
+        "released": "1991"
+      },
+      {
+        "title": "Beija Eu",
+        "artist": "Marisa Monte",
+        "genre": "mpb",
+        "released": "1991"
+      },
+      {
+        "title": "Tendo a Lua",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1991"
+      },
+      {
+        "title": "Planeta Azul",
+        "artist": "Chitãozinho & Xororó",
+        "genre": "sertanejo",
+        "released": "1991"
+      },
+      {
+        "title": "Cigana",
+        "artist": "Raça Negra",
+        "genre": "pagode",
+        "released": "1991"
+      }
+    ]
+  },
+  "1992": {
+    "songs": [
+      {
+        "title": "O Canto da Cidade",
+        "artist": "Daniela Mercury",
+        "genre": "axe",
+        "released": "1992"
+      },
+      {
+        "title": "Rio 40 Graus",
+        "artist": "Fernanda Abreu",
+        "genre": "pop-br",
+        "released": "1992"
+      },
+      {
+        "title": "Tô Feliz (Matei o Presidente)",
+        "artist": "Gabriel o Pensador",
+        "genre": "rap-br",
+        "released": "1992"
+      },
+      {
+        "title": "Apenas Mais uma de Amor",
+        "artist": "Lulu Santos",
+        "genre": "pop-br",
+        "released": "1992"
+      },
+      {
+        "title": "No Dia em Que Eu Saí de Casa",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1992"
+      },
+      {
+        "title": "Se...",
+        "artist": "Djavan",
+        "genre": "mpb",
+        "released": "1992"
+      },
+      {
+        "title": "Paz na Cama",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1992"
+      },
+      {
+        "title": "Batuque",
+        "artist": "Daniela Mercury",
+        "genre": "axe",
+        "released": "1992"
+      },
+      {
+        "title": "Ninguém = Ninguém",
+        "artist": "Engenheiros do Hawaii",
+        "genre": "rock-nacional",
+        "released": "1992"
+      },
+      {
+        "title": "Parabolicamará",
+        "artist": "Gilberto Gil",
+        "genre": "mpb",
+        "released": "1992"
+      }
+    ]
+  },
+  "1993": {
+    "songs": [
+      {
+        "title": "Lôraburra",
+        "artist": "Gabriel o Pensador",
+        "genre": "rap-br",
+        "released": "1993"
+      },
+      {
+        "title": "Doce Paixão",
+        "artist": "Raça Negra",
+        "genre": "pagode",
+        "released": "1993"
+      },
+      {
+        "title": "Saudade Bandida",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1993"
+      },
+      {
+        "title": "Sonho por Sonho",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1993"
+      },
+      {
+        "title": "Será Que É Isso Que Eu Necessito?",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1993"
+      },
+      {
+        "title": "Tanto (I Want You)",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1993"
+      },
+      {
+        "title": "Alô Paixão",
+        "artist": "Banda Eva",
+        "genre": "axe",
+        "released": "1993"
+      },
+      {
+        "title": "Que Se Chama Amor",
+        "artist": "Só Pra Contrariar",
+        "genre": "pagode",
+        "released": "1993"
+      },
+      {
+        "title": "Fim de Semana no Parque",
+        "artist": "Racionais MC's",
+        "genre": "rap-br",
+        "released": "1993"
+      },
+      {
+        "title": "Haiti",
+        "artist": "Caetano Veloso & Gilberto Gil",
+        "genre": "mpb",
+        "released": "1993"
+      }
+    ]
+  },
+  "1994": {
+    "songs": [
+      {
+        "title": "Essa Tal Liberdade",
+        "artist": "Só Pra Contrariar",
+        "genre": "pagode",
+        "released": "1994"
+      },
+      {
+        "title": "Rap da Felicidade",
+        "artist": "Cidinho & Doca",
+        "genre": "funk",
+        "released": "1994"
+      },
+      {
+        "title": "Assim Caminha a Humanidade",
+        "artist": "Lulu Santos",
+        "genre": "pop-br",
+        "released": "1994"
+      },
+      {
+        "title": "A Sombra da Maldade",
+        "artist": "Cidade Negra",
+        "genre": "reggae-br",
+        "released": "1994"
+      },
+      {
+        "title": "Jackie Tequila",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1994"
+      },
+      {
+        "title": "Catedral",
+        "artist": "Zélia Duncan",
+        "genre": "mpb",
+        "released": "1994"
+      },
+      {
+        "title": "Música de Rua",
+        "artist": "Daniela Mercury",
+        "genre": "axe",
+        "released": "1994"
+      },
+      {
+        "title": "Coração Está em Pedaços",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1994"
+      },
+      {
+        "title": "Selim",
+        "artist": "Raimundos",
+        "genre": "rock-nacional",
+        "released": "1994"
+      },
+      {
+        "title": "Malandragem",
+        "artist": "Cássia Eller",
+        "genre": "rock-nacional",
+        "released": "1994"
+      }
+    ]
+  },
+  "1995": {
+    "songs": [
+      {
+        "title": "Pelados em Santos",
+        "artist": "Mamonas Assassinas",
+        "genre": "rock-nacional",
+        "released": "1995-06"
+      },
+      {
+        "title": "É Tarde Demais",
+        "artist": "Raça Negra",
+        "genre": "pagode",
+        "released": "1995"
+      },
+      {
+        "title": "Robocop Gay",
+        "artist": "Mamonas Assassinas",
+        "genre": "rock-nacional",
+        "released": "1995-06"
+      },
+      {
+        "title": "Melô do Tchan",
+        "artist": "Gera Samba",
+        "genre": "axe",
+        "released": "1995"
+      },
+      {
+        "title": "Uma Brasileira",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1995"
+      },
+      {
+        "title": "Desculpe, Mas Eu Vou Chorar",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1995"
+      },
+      {
+        "title": "Eu Quero Ver o Oco",
+        "artist": "Raimundos",
+        "genre": "rock-nacional",
+        "released": "1995"
+      },
+      {
+        "title": "Vira-Vira",
+        "artist": "Mamonas Assassinas",
+        "genre": "rock-nacional",
+        "released": "1995-06"
+      },
+      {
+        "title": "Mulheres",
+        "artist": "Martinho da Vila",
+        "genre": "samba",
+        "released": "1995"
+      },
+      {
+        "title": "Rap do Silva",
+        "artist": "Bob Rum",
+        "genre": "funk",
+        "released": "1995"
+      }
+    ]
+  },
+  "1996": {
+    "songs": [
+      {
+        "title": "Garota Nacional",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1996"
+      },
+      {
+        "title": "Segura o Tchan",
+        "artist": "É o Tchan",
+        "genre": "axe",
+        "released": "1996"
+      },
+      {
+        "title": "Milla",
+        "artist": "Netinho",
+        "genre": "axe",
+        "released": "1996"
+      },
+      {
+        "title": "Estou Apaixonado",
+        "artist": "João Paulo & Daniel",
+        "genre": "sertanejo",
+        "released": "1996"
+      },
+      {
+        "title": "Na Boquinha da Garrafa",
+        "artist": "Companhia do Pagode",
+        "genre": "axe",
+        "released": "1996"
+      },
+      {
+        "title": "Onde Você Mora?",
+        "artist": "Cidade Negra",
+        "genre": "reggae-br",
+        "released": "1996"
+      },
+      {
+        "title": "Encontrar Alguém",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "1996"
+      },
+      {
+        "title": "Cilada",
+        "artist": "Molejo",
+        "genre": "pagode",
+        "released": "1996"
+      },
+      {
+        "title": "É uma Partida de Futebol",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1996"
+      },
+      {
+        "title": "Temporal",
+        "artist": "Art Popular",
+        "genre": "pagode",
+        "released": "1996"
+      }
+    ]
+  },
+  "1997": {
+    "songs": [
+      {
+        "title": "Mineirinho",
+        "artist": "Só Pra Contrariar",
+        "genre": "pagode",
+        "released": "1997"
+      },
+      {
+        "title": "Os Cegos do Castelo",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1997"
+      },
+      {
+        "title": "Proibida pra Mim (Grazon)",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "1997"
+      },
+      {
+        "title": "Brincadeira de Criança",
+        "artist": "Molejo",
+        "genre": "pagode",
+        "released": "1997"
+      },
+      {
+        "title": "Diário de um Detento",
+        "artist": "Racionais MC's",
+        "genre": "rap-br",
+        "released": "1997"
+      },
+      {
+        "title": "Rapunzel",
+        "artist": "Daniela Mercury",
+        "genre": "axe",
+        "released": "1997"
+      },
+      {
+        "title": "Levada Louca",
+        "artist": "Banda Eva",
+        "genre": "axe",
+        "released": "1997"
+      },
+      {
+        "title": "Cachimbo da Paz",
+        "artist": "Gabriel o Pensador",
+        "genre": "rap-br",
+        "released": "1997"
+      },
+      {
+        "title": "Liberar Geral",
+        "artist": "Terra Samba",
+        "genre": "axe",
+        "released": "1997"
+      },
+      {
+        "title": "O Coro Vai Comê!",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "1997"
+      }
+    ]
+  },
+  "1998": {
+    "songs": [
+      {
+        "title": "A Estrada",
+        "artist": "Cidade Negra",
+        "genre": "reggae-br",
+        "released": "1998-07"
+      },
+      {
+        "title": "Sozinho",
+        "artist": "Caetano Veloso",
+        "genre": "mpb",
+        "released": "1998"
+      },
+      {
+        "title": "É Preciso Saber Viver",
+        "artist": "Titãs",
+        "genre": "rock-nacional",
+        "released": "1998"
+      },
+      {
+        "title": "Resposta",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1998"
+      },
+      {
+        "title": "Fácil",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "1998"
+      },
+      {
+        "title": "Um Sonhador",
+        "artist": "Leandro & Leonardo",
+        "genre": "sertanejo",
+        "released": "1998"
+      },
+      {
+        "title": "Ralando o Tchan (Dança do Ventre)",
+        "artist": "É o Tchan",
+        "genre": "axe",
+        "released": "1998"
+      },
+      {
+        "title": "Arerê",
+        "artist": "Banda Eva",
+        "genre": "axe",
+        "released": "1998"
+      },
+      {
+        "title": "Ela Disse Adeus",
+        "artist": "Os Paralamas do Sucesso",
+        "genre": "rock-nacional",
+        "released": "1998"
+      },
+      {
+        "title": "Dança da Manivela",
+        "artist": "Asa de Águia",
+        "genre": "axe",
+        "released": "1998"
+      }
+    ]
+  },
+  "1999": {
+    "songs": [
+      {
+        "title": "Anna Júlia",
+        "artist": "Los Hermanos",
+        "genre": "rock-nacional",
+        "released": "1999"
+      },
+      {
+        "title": "As Quatro Estações",
+        "artist": "Sandy & Junior",
+        "genre": "pop-br",
+        "released": "1999-01"
+      },
+      {
+        "title": "Zóio de Lula",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "1999"
+      },
+      {
+        "title": "O Segundo Sol",
+        "artist": "Cássia Eller",
+        "genre": "rock-nacional",
+        "released": "1999"
+      },
+      {
+        "title": "Mulher de Fases",
+        "artist": "Raimundos",
+        "genre": "rock-nacional",
+        "released": "1999"
+      },
+      {
+        "title": "Minha Alma (A Paz Que Eu Não Quero)",
+        "artist": "O Rappa",
+        "genre": "rock-nacional",
+        "released": "1999"
+      },
+      {
+        "title": "Vamo Pulá!",
+        "artist": "Sandy & Junior",
+        "genre": "pop-br",
+        "released": "1999-01"
+      },
+      {
+        "title": "Vem Neném",
+        "artist": "Harmonia do Samba",
+        "genre": "axe",
+        "released": "1999-09"
+      },
+      {
+        "title": "Canibal",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "1999"
+      },
+      {
+        "title": "Mandrake e os Cubanos",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "1999"
+      }
+    ]
+  },
+  "2000": {
+    "songs": [
+      {
+        "title": "A Dor Desse Amor",
+        "artist": "KLB",
+        "genre": "pop-br",
+        "released": "2000"
+      },
+      {
+        "title": "Primeiros Erros (Chove)",
+        "artist": "Capital Inicial",
+        "genre": "rock-nacional",
+        "released": "2000"
+      },
+      {
+        "title": "Se Eu Não Te Amasse Tanto Assim",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2000-05"
+      },
+      {
+        "title": "Amor I Love You",
+        "artist": "Marisa Monte",
+        "genre": "mpb",
+        "released": "2000"
+      },
+      {
+        "title": "Girassol",
+        "artist": "Cidade Negra",
+        "genre": "reggae-br",
+        "released": "2000"
+      },
+      {
+        "title": "O Que Eu Também Não Entendo",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "2000"
+      },
+      {
+        "title": "Três Lados",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "2000"
+      },
+      {
+        "title": "O Amor Não Deixa",
+        "artist": "Wanessa Camargo",
+        "genre": "pop-br",
+        "released": "2000"
+      },
+      {
+        "title": "Empurra-Empurra",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2000"
+      },
+      {
+        "title": "Adoro Amar Você",
+        "artist": "Daniel",
+        "genre": "sertanejo",
+        "released": "2000"
+      }
+    ]
+  },
+  "2001": {
+    "songs": [
+      {
+        "title": "Tchutchuca",
+        "artist": "Bonde do Tigrão",
+        "genre": "funk",
+        "released": "2001"
+      },
+      {
+        "title": "Festa",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2001-12"
+      },
+      {
+        "title": "Amor pra Recomeçar",
+        "artist": "Frejat",
+        "genre": "rock-nacional",
+        "released": "2001"
+      },
+      {
+        "title": "Lugar ao Sol",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "2001"
+      },
+      {
+        "title": "Baba",
+        "artist": "Kelly Key",
+        "genre": "pop-br",
+        "released": "2001"
+      },
+      {
+        "title": "Dormi na Praça",
+        "artist": "Bruno & Marrone",
+        "genre": "sertanejo",
+        "released": "2001"
+      },
+      {
+        "title": "Telegrama",
+        "artist": "Exaltasamba",
+        "genre": "pagode",
+        "released": "2001"
+      },
+      {
+        "title": "Deixa Acontecer",
+        "artist": "Grupo Revelação",
+        "genre": "pagode",
+        "released": "2001"
+      },
+      {
+        "title": "Relicário",
+        "artist": "Cássia Eller",
+        "genre": "mpb",
+        "released": "2001"
+      },
+      {
+        "title": "Pra Não Pensar em Você",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "2001"
+      }
+    ]
+  },
+  "2002": {
+    "songs": [
+      {
+        "title": "Já Sei Namorar",
+        "artist": "Tribalistas",
+        "genre": "mpb",
+        "released": "2002-11"
+      },
+      {
+        "title": "Ragatanga",
+        "artist": "Rouge",
+        "genre": "pop-br",
+        "released": "2002"
+      },
+      {
+        "title": "Deixa a Vida Me Levar",
+        "artist": "Zeca Pagodinho",
+        "genre": "samba",
+        "released": "2002"
+      },
+      {
+        "title": "Fico Assim Sem Você",
+        "artist": "Claudinho & Buchecha",
+        "genre": "funk",
+        "released": "2002"
+      },
+      {
+        "title": "Só Hoje",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "2002"
+      },
+      {
+        "title": "Dias Atrás",
+        "artist": "CPM 22",
+        "genre": "rock-nacional",
+        "released": "2002"
+      },
+      {
+        "title": "Outro Lugar",
+        "artist": "Detonautas Roque Clube",
+        "genre": "rock-nacional",
+        "released": "2002"
+      },
+      {
+        "title": "Natasha",
+        "artist": "Capital Inicial",
+        "genre": "rock-nacional",
+        "released": "2002"
+      },
+      {
+        "title": "Cachorrinho",
+        "artist": "Kelly Key",
+        "genre": "pop-br",
+        "released": "2002"
+      },
+      {
+        "title": "Nada Sei (Apnéia)",
+        "artist": "Kid Abelha",
+        "genre": "pop-br",
+        "released": "2002"
+      }
+    ]
+  },
+  "2003": {
+    "songs": [
+      {
+        "title": "Sorte Grande (Poeira)",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2003-12"
+      },
+      {
+        "title": "Tô Nem Aí",
+        "artist": "Luka",
+        "genre": "pop-br",
+        "released": "2003"
+      },
+      {
+        "title": "Encontros e Despedidas",
+        "artist": "Maria Rita",
+        "genre": "mpb",
+        "released": "2003"
+      },
+      {
+        "title": "Velha Infância",
+        "artist": "Tribalistas",
+        "genre": "mpb",
+        "released": "2003"
+      },
+      {
+        "title": "Vou Deixar",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "2003"
+      },
+      {
+        "title": "Admirável Chip Novo",
+        "artist": "Pitty",
+        "genre": "rock-nacional",
+        "released": "2003"
+      },
+      {
+        "title": "Desperdiçou",
+        "artist": "Sandy & Junior",
+        "genre": "pop-br",
+        "released": "2003"
+      },
+      {
+        "title": "Encostar na Tua",
+        "artist": "Ana Carolina",
+        "genre": "mpb",
+        "released": "2003"
+      },
+      {
+        "title": "Do Seu Lado",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "2003"
+      },
+      {
+        "title": "Qual É?",
+        "artist": "Marcelo D2",
+        "genre": "rap-br",
+        "released": "2003"
+      }
+    ]
+  },
+  "2004": {
+    "songs": [
+      {
+        "title": "Festa no Apê",
+        "artist": "Latino",
+        "genre": "pop-br",
+        "released": "2004"
+      },
+      {
+        "title": "A Lua Me Traiu",
+        "artist": "Banda Calypso",
+        "genre": "brega",
+        "released": "2004-10"
+      },
+      {
+        "title": "Ai, Ai, Ai",
+        "artist": "Vanessa da Mata",
+        "genre": "mpb",
+        "released": "2004"
+      },
+      {
+        "title": "Vida Boa",
+        "artist": "Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2004"
+      },
+      {
+        "title": "Sinônimos",
+        "artist": "Chitãozinho & Xororó & Zé Ramalho",
+        "genre": "sertanejo",
+        "released": "2004-09"
+      },
+      {
+        "title": "Quando o Sol Se For",
+        "artist": "Detonautas Roque Clube",
+        "genre": "rock-nacional",
+        "released": "2004"
+      },
+      {
+        "title": "Máscara",
+        "artist": "Pitty",
+        "genre": "rock-nacional",
+        "released": "2004"
+      },
+      {
+        "title": "Por um Minuto",
+        "artist": "Bruno & Marrone",
+        "genre": "sertanejo",
+        "released": "2004-11"
+      },
+      {
+        "title": "Tô Ficando Atoladinha",
+        "artist": "Bola de Fogo e as Foguentas",
+        "genre": "funk",
+        "released": "2004"
+      },
+      {
+        "title": "Vem Habib (Wala Wala)",
+        "artist": "Rouge",
+        "genre": "pop-br",
+        "released": "2004"
+      }
+    ]
+  },
+  "2005": {
+    "songs": [
+      {
+        "title": "É Isso Aí",
+        "artist": "Ana Carolina & Seu Jorge",
+        "genre": "mpb",
+        "released": "2005-11"
+      },
+      {
+        "title": "Um Minuto para o Fim do Mundo",
+        "artist": "CPM 22",
+        "genre": "rock-nacional",
+        "released": "2005"
+      },
+      {
+        "title": "Na Sua Estante",
+        "artist": "Pitty",
+        "genre": "rock-nacional",
+        "released": "2005"
+      },
+      {
+        "title": "Ela Vai Voltar (Todos os Defeitos de uma Mulher Perfeita)",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "2005"
+      },
+      {
+        "title": "Bola de Sabão",
+        "artist": "Babado Novo",
+        "genre": "axe",
+        "released": "2005"
+      },
+      {
+        "title": "Na Moral",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "2005"
+      },
+      {
+        "title": "Você Vai Ver",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "2005"
+      },
+      {
+        "title": "Abalou",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2005"
+      },
+      {
+        "title": "Sorri, Sou Rei",
+        "artist": "Natiruts",
+        "genre": "reggae-br",
+        "released": "2005"
+      },
+      {
+        "title": "Você Sempre Será",
+        "artist": "Marjorie Estiano",
+        "genre": "pop-br",
+        "released": "2005"
+      }
+    ]
+  },
+  "2006": {
+    "songs": [
+      {
+        "title": "Ela Só Pensa em Beijar",
+        "artist": "MC Leozinho",
+        "genre": "funk",
+        "released": "2006"
+      },
+      {
+        "title": "Dias de Luta, Dias de Glória",
+        "artist": "Charlie Brown Jr.",
+        "genre": "rock-nacional",
+        "released": "2006"
+      },
+      {
+        "title": "Rosas",
+        "artist": "Ana Carolina",
+        "genre": "mpb",
+        "released": "2006-12"
+      },
+      {
+        "title": "Quando a Chuva Passar",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2006"
+      },
+      {
+        "title": "Leilão",
+        "artist": "César Menotti & Fabiano",
+        "genre": "sertanejo",
+        "released": "2006"
+      },
+      {
+        "title": "Razões e Emoções",
+        "artist": "NX Zero",
+        "genre": "rock-nacional",
+        "released": "2006"
+      },
+      {
+        "title": "Glamurosa",
+        "artist": "MC Marcinho",
+        "genre": "funk",
+        "released": "2006"
+      },
+      {
+        "title": "Desde Quando Você Se Foi",
+        "artist": "Fresno",
+        "genre": "rock-nacional",
+        "released": "2006"
+      },
+      {
+        "title": "Vilarejo",
+        "artist": "Marisa Monte",
+        "genre": "mpb",
+        "released": "2006"
+      },
+      {
+        "title": "Olhos Certos",
+        "artist": "Detonautas Roque Clube",
+        "genre": "rock-nacional",
+        "released": "2006"
+      }
+    ]
+  },
+  "2007": {
+    "songs": [
+      {
+        "title": "Ainda Bem",
+        "artist": "Vanessa da Mata",
+        "genre": "mpb",
+        "released": "2007"
+      },
+      {
+        "title": "Boa Sorte / Good Luck",
+        "artist": "Vanessa da Mata & Ben Harper",
+        "genre": "mpb",
+        "released": "2007"
+      },
+      {
+        "title": "Berimbau Metalizado",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2007-12"
+      },
+      {
+        "title": "Me Apaixonei pela Pessoa Errada",
+        "artist": "Exaltasamba",
+        "genre": "pagode",
+        "released": "2007"
+      },
+      {
+        "title": "Ela Une Todas as Coisas",
+        "artist": "Jorge Vercillo",
+        "genre": "mpb",
+        "released": "2007"
+      },
+      {
+        "title": "Pela Última Vez",
+        "artist": "NX Zero",
+        "genre": "rock-nacional",
+        "released": "2007"
+      },
+      {
+        "title": "Burguesinha",
+        "artist": "Seu Jorge",
+        "genre": "samba",
+        "released": "2007"
+      },
+      {
+        "title": "Colorir Papel",
+        "artist": "Jammil e Uma Noites",
+        "genre": "axe",
+        "released": "2007"
+      },
+      {
+        "title": "Não Sei Viver Sem Ter Você",
+        "artist": "CPM 22",
+        "genre": "rock-nacional",
+        "released": "2007"
+      },
+      {
+        "title": "Mina do Condomínio",
+        "artist": "Seu Jorge",
+        "genre": "samba",
+        "released": "2007"
+      }
+    ]
+  },
+  "2008": {
+    "songs": [
+      {
+        "title": "Borboletas",
+        "artist": "Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2008-09"
+      },
+      {
+        "title": "Pode Chorar",
+        "artist": "Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2008"
+      },
+      {
+        "title": "Faz um Milagre em Mim",
+        "artist": "Regis Danese",
+        "genre": "gospel",
+        "released": "2008-07"
+      },
+      {
+        "title": "Dança do Créu",
+        "artist": "MC Créu",
+        "genre": "funk",
+        "released": "2008"
+      },
+      {
+        "title": "Sutilmente",
+        "artist": "Skank",
+        "genre": "rock-nacional",
+        "released": "2008"
+      },
+      {
+        "title": "Exttravasa",
+        "artist": "Claudia Leitte",
+        "genre": "axe",
+        "released": "2008"
+      },
+      {
+        "title": "Cedo ou Tarde",
+        "artist": "NX Zero",
+        "genre": "rock-nacional",
+        "released": "2008"
+      },
+      {
+        "title": "La Plata",
+        "artist": "Jota Quest",
+        "genre": "pop-br",
+        "released": "2008"
+      },
+      {
+        "title": "Desabafo",
+        "artist": "Marcelo D2",
+        "genre": "rap-br",
+        "released": "2008"
+      },
+      {
+        "title": "Ainda Gosto Dela",
+        "artist": "Skank & Negra Li",
+        "genre": "rock-nacional",
+        "released": "2008"
+      }
+    ]
+  },
+  "2009": {
+    "songs": [
+      {
+        "title": "Meteoro",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2009"
+      },
+      {
+        "title": "Chora, Me Liga",
+        "artist": "João Bosco & Vinícius",
+        "genre": "sertanejo",
+        "released": "2009"
+      },
+      {
+        "title": "Você Não Vale Nada",
+        "artist": "Calcinha Preta",
+        "genre": "forro",
+        "released": "2009"
+      },
+      {
+        "title": "Pássaro de Fogo",
+        "artist": "Paula Fernandes",
+        "genre": "sertanejo",
+        "released": "2009"
+      },
+      {
+        "title": "Deus e Eu no Sertão",
+        "artist": "Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2009"
+      },
+      {
+        "title": "Rebolation",
+        "artist": "Parangolé",
+        "genre": "axe",
+        "released": "2009"
+      },
+      {
+        "title": "Tô de Cara",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2009-02"
+      },
+      {
+        "title": "Cadê Dalila",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2009"
+      },
+      {
+        "title": "Shimbalaiê",
+        "artist": "Maria Gadú",
+        "genre": "mpb",
+        "released": "2009"
+      },
+      {
+        "title": "Amo Noite e Dia",
+        "artist": "Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2009"
+      }
+    ]
+  },
+  "2010": {
+    "songs": [
+      {
+        "title": "Tá Vendo Aquela Lua",
+        "artist": "Exaltasamba",
+        "genre": "pagode",
+        "released": "2010"
+      },
+      {
+        "title": "Fugidinha",
+        "artist": "Michel Teló",
+        "genre": "sertanejo",
+        "released": "2010"
+      },
+      {
+        "title": "Adrenalina",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2010"
+      },
+      {
+        "title": "Chupa Que É de Uva",
+        "artist": "Aviões do Forró",
+        "genre": "forro",
+        "released": "2010"
+      },
+      {
+        "title": "Inventor dos Amores",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2010"
+      },
+      {
+        "title": "Rosas, Versos e Vinhos",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2010"
+      },
+      {
+        "title": "Recomeçar",
+        "artist": "Restart",
+        "genre": "pop-br",
+        "released": "2010"
+      },
+      {
+        "title": "Acelera Aê (Noite do Bem)",
+        "artist": "Ivete Sangalo",
+        "genre": "axe",
+        "released": "2010"
+      },
+      {
+        "title": "Paga Pau",
+        "artist": "Fernando & Sorocaba",
+        "genre": "sertanejo",
+        "released": "2010"
+      },
+      {
+        "title": "Sou Eu",
+        "artist": "Fiuk",
+        "genre": "pop-br",
+        "released": "2010"
+      }
+    ]
+  },
+  "2011": {
+    "songs": [
+      {
+        "title": "Ai Se Eu Te Pego",
+        "artist": "Michel Teló",
+        "genre": "sertanejo",
+        "released": "2011-07"
+      },
+      {
+        "title": "Balada (Tchê Tcherere Tchê Tchê)",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2011"
+      },
+      {
+        "title": "Química do Amor",
+        "artist": "Luan Santana & Ivete Sangalo",
+        "genre": "sertanejo",
+        "released": "2011"
+      },
+      {
+        "title": "Amar Não É Pecado",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2011"
+      },
+      {
+        "title": "Ei, Psiu! Beijo Me Liga",
+        "artist": "Michel Teló",
+        "genre": "sertanejo",
+        "released": "2011"
+      },
+      {
+        "title": "Assim Você Mata o Papai",
+        "artist": "Sorriso Maroto",
+        "genre": "pagode",
+        "released": "2011"
+      },
+      {
+        "title": "Xirley",
+        "artist": "Gaby Amarantos",
+        "genre": "brega",
+        "released": "2011"
+      },
+      {
+        "title": "Amor de Chocolate",
+        "artist": "Naldo Benny",
+        "genre": "funk",
+        "released": "2011"
+      },
+      {
+        "title": "Não Precisa",
+        "artist": "Paula Fernandes & Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2011"
+      },
+      {
+        "title": "Lê Lê Lê",
+        "artist": "João Neto & Frederico",
+        "genre": "sertanejo",
+        "released": "2011"
+      }
+    ]
+  },
+  "2012": {
+    "songs": [
+      {
+        "title": "Eu Quero Tchu, Eu Quero Tcha",
+        "artist": "João Lucas & Marcelo",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Camaro Amarelo",
+        "artist": "Munhoz & Mariano",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Te Vivo",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Ousadia e Alegria",
+        "artist": "Thiaguinho",
+        "genre": "pagode",
+        "released": "2012"
+      },
+      {
+        "title": "Ela É Top",
+        "artist": "MC Bola",
+        "genre": "funk",
+        "released": "2012"
+      },
+      {
+        "title": "Sogrão Caprichou",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Vem Ni Mim Dodge Ram",
+        "artist": "Israel Novaes",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Plaque de 100",
+        "artist": "MC Guimê",
+        "genre": "funk",
+        "released": "2012"
+      },
+      {
+        "title": "Gatinha Assanhada",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2012"
+      },
+      {
+        "title": "Sorte Que Cê Beija Bem",
+        "artist": "Maria Cecília & Rodolfo",
+        "genre": "sertanejo",
+        "released": "2012"
+      }
+    ]
+  },
+  "2013": {
+    "songs": [
+      {
+        "title": "Show das Poderosas",
+        "artist": "Anitta",
+        "genre": "pop-br",
+        "released": "2013-04"
+      },
+      {
+        "title": "Te Esperando",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2013"
+      },
+      {
+        "title": "Vidro Fumê",
+        "artist": "Bruno & Marrone",
+        "genre": "sertanejo",
+        "released": "2013"
+      },
+      {
+        "title": "Beijinho no Ombro",
+        "artist": "Valesca Popozuda",
+        "genre": "funk",
+        "released": "2013-12"
+      },
+      {
+        "title": "Lepo Lepo",
+        "artist": "Psirico",
+        "genre": "axe",
+        "released": "2013"
+      },
+      {
+        "title": "Cuida Bem Dela",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2013"
+      },
+      {
+        "title": "Ah Lelek Lek Lek",
+        "artist": "MC Federado e os Leleks",
+        "genre": "funk",
+        "released": "2013"
+      },
+      {
+        "title": "Piradinha",
+        "artist": "Gabriel Valim",
+        "genre": "sertanejo",
+        "released": "2013"
+      },
+      {
+        "title": "Logo Eu",
+        "artist": "Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2013"
+      },
+      {
+        "title": "Maus Bocados",
+        "artist": "Cristiano Araújo",
+        "genre": "sertanejo",
+        "released": "2013"
+      }
+    ]
+  },
+  "2014": {
+    "songs": [
+      {
+        "title": "Domingo de Manhã",
+        "artist": "Marcos & Belutti",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "Cê Topa",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "Suíte 14",
+        "artist": "Henrique & Diego & MC Guimê",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "Mozão",
+        "artist": "Lucas Lucco",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "O Tempo Não Apaga",
+        "artist": "Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "País do Futebol",
+        "artist": "MC Guimê & Emicida",
+        "genre": "funk",
+        "released": "2014"
+      },
+      {
+        "title": "Vou Te Amarrar na Minha Cama",
+        "artist": "Bruno & Marrone",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "Guerra Fria",
+        "artist": "Sorriso Maroto & Jorge & Mateus",
+        "genre": "pagode",
+        "released": "2014"
+      },
+      {
+        "title": "Tudo com Você",
+        "artist": "Victor & Leo",
+        "genre": "sertanejo",
+        "released": "2014"
+      },
+      {
+        "title": "Flores em Vida",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "2014"
+      }
+    ]
+  },
+  "2015": {
+    "songs": [
+      {
+        "title": "Escreve Aí",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Bang",
+        "artist": "Anitta",
+        "genre": "pop-br",
+        "released": "2015-10"
+      },
+      {
+        "title": "Camarote",
+        "artist": "Wesley Safadão",
+        "genre": "forro",
+        "released": "2015"
+      },
+      {
+        "title": "Aquele 1%",
+        "artist": "Marcos & Belutti & Wesley Safadão",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Mudando de Assunto",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "10 Minutos Longe de Você",
+        "artist": "Victor & Leo & Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Agora",
+        "artist": "Bruno & Marrone",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Sapequinha",
+        "artist": "Eduardo Costa",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Farra, Pinga e Foguete",
+        "artist": "Bruno & Barretto",
+        "genre": "sertanejo",
+        "released": "2015"
+      },
+      {
+        "title": "Vai Vendo",
+        "artist": "Lucas Lucco",
+        "genre": "sertanejo",
+        "released": "2015"
+      }
+    ]
+  },
+  "2016": {
+    "songs": [
+      {
+        "title": "Bumbum Granada",
+        "artist": "MCs Zaac & Jerry",
+        "genre": "funk",
+        "released": "2016"
+      },
+      {
+        "title": "50 Reais",
+        "artist": "Naiara Azevedo & Maiara & Maraisa",
+        "genre": "sertanejo",
+        "released": "2016"
+      },
+      {
+        "title": "Deu Onda",
+        "artist": "MC G15",
+        "genre": "funk",
+        "released": "2016"
+      },
+      {
+        "title": "Malandramente",
+        "artist": "Dennis & MCs Nandinho & Nego Bam",
+        "genre": "funk",
+        "released": "2016"
+      },
+      {
+        "title": "Infiel",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2016"
+      },
+      {
+        "title": "Eu, Você, o Mar e Ela",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2016"
+      },
+      {
+        "title": "Sim ou Não",
+        "artist": "Anitta & Maluma",
+        "genre": "pop-br",
+        "released": "2016-01"
+      },
+      {
+        "title": "Cheia de Marra",
+        "artist": "MC Livinho",
+        "genre": "funk",
+        "released": "2016"
+      },
+      {
+        "title": "A Rosa e o Beija-Flor",
+        "artist": "Matheus & Kauan",
+        "genre": "sertanejo",
+        "released": "2016"
+      },
+      {
+        "title": "Ar-Condicionado no 15",
+        "artist": "Wesley Safadão",
+        "genre": "forro",
+        "released": "2016"
+      }
+    ]
+  },
+  "2017": {
+    "songs": [
+      {
+        "title": "Vidinha de Balada",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2017"
+      },
+      {
+        "title": "Você Partiu Meu Coração",
+        "artist": "Nego do Borel & Anitta & Wesley Safadão",
+        "genre": "pop-br",
+        "released": "2017-01"
+      },
+      {
+        "title": "Bum Bum Tam Tam",
+        "artist": "MC Fioti",
+        "genre": "funk",
+        "released": "2017-03"
+      },
+      {
+        "title": "Loka",
+        "artist": "Simone & Simaria & Anitta",
+        "genre": "sertanejo",
+        "released": "2017"
+      },
+      {
+        "title": "Amante Não Tem Lar",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2017"
+      },
+      {
+        "title": "Que Tiro Foi Esse",
+        "artist": "Jojo Todynho",
+        "genre": "funk",
+        "released": "2017-12"
+      },
+      {
+        "title": "K.O.",
+        "artist": "Pabllo Vittar",
+        "genre": "pop-br",
+        "released": "2017"
+      },
+      {
+        "title": "Paradinha",
+        "artist": "Anitta",
+        "genre": "pop-br",
+        "released": "2017-05"
+      },
+      {
+        "title": "O Grave Bater",
+        "artist": "MC Kevinho",
+        "genre": "funk",
+        "released": "2017"
+      },
+      {
+        "title": "Acordando o Prédio",
+        "artist": "Luan Santana",
+        "genre": "sertanejo",
+        "released": "2017"
+      }
+    ]
+  },
+  "2018": {
+    "songs": [
+      {
+        "title": "Largado às Traças",
+        "artist": "Zé Neto & Cristiano",
+        "genre": "sertanejo",
+        "released": "2018"
+      },
+      {
+        "title": "Envolvimento",
+        "artist": "MC Loma e as Gêmeas Lacração",
+        "genre": "brega",
+        "released": "2018"
+      },
+      {
+        "title": "Amor de Verdade",
+        "artist": "MC Kekel & MC Rita",
+        "genre": "funk",
+        "released": "2018"
+      },
+      {
+        "title": "Ciumeira",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2018"
+      },
+      {
+        "title": "Atrasadinha",
+        "artist": "Felipe Araújo & Ferrugem",
+        "genre": "sertanejo",
+        "released": "2018"
+      },
+      {
+        "title": "Propaganda",
+        "artist": "Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2018"
+      },
+      {
+        "title": "Fuleragem",
+        "artist": "MC WM",
+        "genre": "funk",
+        "released": "2018"
+      },
+      {
+        "title": "Só Quer Vrau",
+        "artist": "MC MM & DJ RD",
+        "genre": "funk",
+        "released": "2018"
+      },
+      {
+        "title": "Tá Tum Tum",
+        "artist": "Kevinho & Simone & Simaria",
+        "genre": "funk",
+        "released": "2018"
+      },
+      {
+        "title": "Amor Falso",
+        "artist": "Wesley Safadão & Aldair Playboy & Kevinho",
+        "genre": "forro",
+        "released": "2018"
+      }
+    ]
+  },
+  "2019": {
+    "songs": [
+      {
+        "title": "Todo Mundo Vai Sofrer",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Supera",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Vou Ter Que Superar",
+        "artist": "Matheus & Kauan & Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Tijolão",
+        "artist": "Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Terremoto",
+        "artist": "Anitta & Kevinho",
+        "genre": "funk",
+        "released": "2019"
+      },
+      {
+        "title": "Quarta Cadeira",
+        "artist": "Matheus & Kauan & Jorge & Mateus",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Bebaça",
+        "artist": "Marília Mendonça & Maiara & Maraisa",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Milu",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2019"
+      },
+      {
+        "title": "Algo Mais (Amante)",
+        "artist": "Xand Avião & Gusttavo Lima",
+        "genre": "forro",
+        "released": "2019"
+      },
+      {
+        "title": "Quem Tem o Dom",
+        "artist": "Jerry Smith & Wesley Safadão",
+        "genre": "funk",
+        "released": "2019"
+      }
+    ]
+  },
+  "2020": {
+    "songs": [
+      {
+        "title": "Graveto",
+        "artist": "Marília Mendonça",
+        "genre": "sertanejo",
+        "released": "2020"
+      },
+      {
+        "title": "Basta Você Me Ligar",
+        "artist": "Os Barões da Pisadinha & Xand Avião",
+        "genre": "piseiro",
+        "released": "2020"
+      },
+      {
+        "title": "Recairei",
+        "artist": "Os Barões da Pisadinha",
+        "genre": "piseiro",
+        "released": "2020"
+      },
+      {
+        "title": "Volta por Baixo",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2020"
+      },
+      {
+        "title": "Oh Juliana",
+        "artist": "MC Niack",
+        "genre": "funk",
+        "released": "2020"
+      },
+      {
+        "title": "S de Saudade",
+        "artist": "Luíza & Maurílio & Zé Neto & Cristiano",
+        "genre": "sertanejo",
+        "released": "2020"
+      },
+      {
+        "title": "Poesia Acústica #9: Melhor Forma",
+        "artist": "L7NNON, Chris, Xamã, Lourena, Cesar Mc, Djonga & Filipe Ret",
+        "genre": "rap-br",
+        "released": "2020"
+      },
+      {
+        "title": "Ainda Tô Aí",
+        "artist": "Eduardo Costa",
+        "genre": "sertanejo",
+        "released": "2020"
+      },
+      {
+        "title": "Deus É por Nós",
+        "artist": "MC Marks",
+        "genre": "funk",
+        "released": "2020"
+      },
+      {
+        "title": "Te Prometo",
+        "artist": "Dennis & MC Don Juan",
+        "genre": "funk",
+        "released": "2020"
+      }
+    ]
+  },
+  "2021": {
+    "songs": [
+      {
+        "title": "Batom de Cereja",
+        "artist": "Israel & Rodolffo",
+        "genre": "sertanejo",
+        "released": "2021-02"
+      },
+      {
+        "title": "Esquema Preferido",
+        "artist": "Os Barões da Pisadinha",
+        "genre": "piseiro",
+        "released": "2021"
+      },
+      {
+        "title": "Baby Me Atende",
+        "artist": "Matheus Fernandes & Dilsinho",
+        "genre": "piseiro",
+        "released": "2021"
+      },
+      {
+        "title": "Tapão na Raba",
+        "artist": "Raí Saia Rodada",
+        "genre": "piseiro",
+        "released": "2021"
+      },
+      {
+        "title": "Bipolar",
+        "artist": "MC Don Juan, MC Davi & MC Pedrinho",
+        "genre": "funk",
+        "released": "2021"
+      },
+      {
+        "title": "Coração Gelado 2",
+        "artist": "DJ Boy, MC V7, MC Letto, MC Leozinho ZS, MC IG, MC Joãozinho VT, MC Davi & MC Kako",
+        "genre": "funk",
+        "released": "2021"
+      },
+      {
+        "title": "Volta Comigo BB",
+        "artist": "Zé Vaqueiro",
+        "genre": "piseiro",
+        "released": "2021"
+      },
+      {
+        "title": "Vida Louca",
+        "artist": "MC Poze do Rodo",
+        "genre": "funk",
+        "released": "2021"
+      },
+      {
+        "title": "Se Joga no Passinho",
+        "artist": "Brisa Star & Thiago Jhonathan",
+        "genre": "brega",
+        "released": "2021"
+      },
+      {
+        "title": "A Cara do Crime (Nós Incomoda)",
+        "artist": "MC Poze do Rodo, Bielzin, PL Quest & MC Cabelinho",
+        "genre": "trap-br",
+        "released": "2021"
+      }
+    ]
+  },
+  "2022": {
+    "songs": [
+      {
+        "title": "Malvada",
+        "artist": "Zé Felipe",
+        "genre": "sertanejo",
+        "released": "2022"
+      },
+      {
+        "title": "Termina Comigo Antes",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2022"
+      },
+      {
+        "title": "Vontade de Morder",
+        "artist": "Simone & Simaria & Zé Felipe",
+        "genre": "sertanejo",
+        "released": "2022"
+      },
+      {
+        "title": "Pipoco",
+        "artist": "Ana Castela, Melody & DJ Chris no Beat",
+        "genre": "sertanejo",
+        "released": "2022"
+      },
+      {
+        "title": "Balanço da Rede",
+        "artist": "Matheus Fernandes & Xand Avião",
+        "genre": "piseiro",
+        "released": "2022"
+      },
+      {
+        "title": "sentaDONA (Remix) s2",
+        "artist": "Luísa Sonza, Davi Kneip, MC Frog & DJ Gabriel do Borel",
+        "genre": "funk",
+        "released": "2022"
+      },
+      {
+        "title": "Comunicação Falhou",
+        "artist": "Mari Fernandez & Nattan",
+        "genre": "forro",
+        "released": "2022"
+      },
+      {
+        "title": "Seu Perfil",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2022"
+      },
+      {
+        "title": "Depende",
+        "artist": "DJ Guuga, Wesley Safadão & Zé Felipe",
+        "genre": "forro",
+        "released": "2022"
+      },
+      {
+        "title": "Botadinha Saliente",
+        "artist": "Rogerinho",
+        "genre": "funk",
+        "released": "2022"
+      }
+    ]
+  },
+  "2023": {
+    "songs": [
+      {
+        "title": "Nosso Quadro",
+        "artist": "AgroPlay & Ana Castela",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Erro Gostoso",
+        "artist": "Simone Mendes",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Oi Balde",
+        "artist": "Zé Neto & Cristiano",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Seu Brilho Sumiu",
+        "artist": "Israel & Rodolffo & Mari Fernandez",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Me Atraiu",
+        "artist": "Gabriela Rocha",
+        "genre": "gospel",
+        "released": "2023"
+      },
+      {
+        "title": "Palhaça",
+        "artist": "Naiara Azevedo & Ana Castela",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Desejo Imortal",
+        "artist": "Gusttavo Lima",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Pátio do Posto",
+        "artist": "Zé Neto & Cristiano",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Ela Pirou na Dodge Ram",
+        "artist": "Luan Pereira & MC Ryan SP",
+        "genre": "sertanejo",
+        "released": "2023"
+      },
+      {
+        "title": "Solteiro Forçado",
+        "artist": "Ana Castela",
+        "genre": "sertanejo",
+        "released": "2023"
+      }
+    ]
+  },
+  "2024": {
+    "songs": [
+      {
+        "title": "The Box Medley Funk 2",
+        "artist": "The Box, MC Brinquedo, MC Cebezinho, MC Tuto & MC Laranjinha",
+        "genre": "funk",
+        "released": "2024"
+      },
+      {
+        "title": "Gosta de Rua",
+        "artist": "Felipe & Rodrigo",
+        "genre": "sertanejo",
+        "released": "2024"
+      },
+      {
+        "title": "Resenha do Arrocha",
+        "artist": "J. Eskine & Alef Donk",
+        "genre": "arrocha",
+        "released": "2024-11"
+      },
+      {
+        "title": "Dois Tristes",
+        "artist": "Simone Mendes",
+        "genre": "sertanejo",
+        "released": "2024"
+      },
+      {
+        "title": "Passa Lá em Casa Jesus",
+        "artist": "Kailane Frauches & Todah Music",
+        "genre": "gospel",
+        "released": "2024"
+      },
+      {
+        "title": "Torre Eiffel",
+        "artist": "Manu & Guilherme & Benuto",
+        "genre": "sertanejo",
+        "released": "2024"
+      },
+      {
+        "title": "Bênçãos Que Não Têm Fim",
+        "artist": "Isadora Pompeo",
+        "genre": "gospel",
+        "released": "2024"
+      },
+      {
+        "title": "Melhor Vibe",
+        "artist": "MC Ryan SP, Filipe Ret, Caio Luccas, Chefin & Rocco",
+        "genre": "trap-br",
+        "released": "2024"
+      },
+      {
+        "title": "Casca de Bala",
+        "artist": "Thullio Milionário",
+        "genre": "piseiro",
+        "released": "2024"
+      },
+      {
+        "title": "Haverá Sinais",
+        "artist": "Jorge & Mateus & Lauana Prado",
+        "genre": "sertanejo",
+        "released": "2024"
+      }
+    ]
+  },
+  "2025": {
+    "songs": [
+      {
+        "title": "P do Pecado",
+        "artist": "Grupo Menos É Mais & Simone Mendes",
+        "genre": "pagode",
+        "released": "2025-04"
+      },
+      {
+        "title": "Tubarões",
+        "artist": "Diego & Victor Hugo",
+        "genre": "sertanejo",
+        "released": "2025-02"
+      },
+      {
+        "title": "Apaga Apaga Apaga",
+        "artist": "Danilo & Davi",
+        "genre": "sertanejo",
+        "released": "2025"
+      },
+      {
+        "title": "Oh Garota Eu Quero Você Só pra Mim",
+        "artist": "Oruam, Zé Felipe & MC Tuto",
+        "genre": "funk",
+        "released": "2025"
+      },
+      {
+        "title": "Mãe Solteira",
+        "artist": "DG e Batidão Stronda, MC Davi, J. Eskine & MC G15",
+        "genre": "funk",
+        "released": "2025"
+      },
+      {
+        "title": "Última Saudade",
+        "artist": "Henrique & Juliano",
+        "genre": "sertanejo",
+        "released": "2025"
+      },
+      {
+        "title": "Fui Mlk",
+        "artist": "Nilo, DJ Di Marques & MC Paiva",
+        "genre": "funk",
+        "released": "2025"
+      },
+      {
+        "title": "Pilantra e Meio",
+        "artist": "Eric Land & Natanzinho Lima",
+        "genre": "piseiro",
+        "released": "2025"
+      },
+      {
+        "title": "Coração Partido (Corazón Partío)",
+        "artist": "Grupo Menos É Mais",
+        "genre": "pagode",
+        "released": "2025"
+      },
+      {
+        "title": "Eu Menti",
+        "artist": "Simone Mendes",
+        "genre": "sertanejo",
+        "released": "2025"
+      }
+    ]
+  }
 }

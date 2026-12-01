@@ -1,4 +1,5 @@
-import { INTERNACIONAL } from "@/data/internacional";
+// Listas por ANO DE LANÇAMENTO: as 10 mais tocadas entre as lançadas em cada ano.
+import internacionalJson from "@/data/internacional.json";
 import brasilJson from "@/data/brasil.json";
 import { GENEROS, isGenero, type Genero, type Origem } from "./generos";
 
@@ -87,18 +88,18 @@ function criarMusica(ano: number, titulo: string, artista: string, genero: strin
   };
 }
 
-type BrasilJson = Record<string, { source?: string; songs: { title: string; artist: string; genre: string }[] }>;
+// Formato dos arquivos de dados: { "1970": { "songs": [{ title, artist, genre, released? }] } }
+type ListaJson = Record<string, { source?: string; songs: { title: string; artist: string; genre: string; released?: string }[] }>;
+
+function carregar(lista: ListaJson, origem: Origem): Musica[] {
+  return Object.entries(lista).flatMap(([ano, { songs }]) =>
+    songs.map((s) => criarMusica(Number(ano), s.title, s.artist, s.genre, origem)),
+  );
+}
 
 const TODAS: Musica[] = [
-  ...Object.entries(INTERNACIONAL).flatMap(([ano, linhas]) =>
-    linhas.map((l) => {
-      const [titulo, artista, genero] = l.split("|");
-      return criarMusica(Number(ano), titulo, artista, genero, "internacional");
-    }),
-  ),
-  ...Object.entries(brasilJson as BrasilJson).flatMap(([ano, { songs }]) =>
-    songs.map((s) => criarMusica(Number(ano), s.title, s.artist, s.genre, "brasil")),
-  ),
+  ...carregar(internacionalJson as ListaJson, "internacional"),
+  ...carregar(brasilJson as ListaJson, "brasil"),
 ];
 
 const POR_ID = new Map(TODAS.map((m) => [m.id, m]));

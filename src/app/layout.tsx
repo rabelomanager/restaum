@@ -1,19 +1,39 @@
-import type { Metadata } from "next";
-import { Bebas_Neue, Playfair_Display } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Roboto_Flex } from "next/font/google";
+import { PlayerBar } from "@/components/PlayerBar";
 import "./globals.css";
 
-const bebas = Bebas_Neue({ variable: "--font-bebas", weight: "400", subsets: ["latin", "latin-ext"] });
-const playfair = Playfair_Display({ variable: "--font-playfair", weight: ["600", "800"], subsets: ["latin", "latin-ext"] });
+const roboto = Roboto_Flex({ variable: "--font-roboto-flex", subsets: ["latin", "latin-ext"] });
+
+// Material Symbols Rounded — só os ícones usados (lista em ordem alfabética, exigência da API).
+const ICONES = [
+  "album", "arrow_back", "arrow_forward", "bolt", "calendar_month", "check", "check_circle", "chevron_left",
+  "chevron_right", "close", "content_copy", "emoji_events", "expand_less", "expand_more", "graphic_eq",
+  "leaderboard", "library_music", "music_note", "open_in_new", "pause", "play_arrow", "queue_music",
+  "restart_alt", "smart_display", "swords",
+].sort();
+const URL_ICONES =
+  "https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=block&icon_names=" +
+  ICONES.join(",");
 
 export const metadata: Metadata = {
   title: "Resta Um — Músicas",
   description: "Uma música por ano. Só uma resta. Vote nas maiores músicas internacionais e brasileiras de cada ano.",
 };
 
+export const viewport: Viewport = { themeColor: "#111014" };
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR" className={`${bebas.variable} ${playfair.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="pt-BR" className={`${roboto.variable} h-full`}>
+      <head>
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link rel="stylesheet" href={URL_ICONES} />
+      </head>
+      <body className="flex min-h-full flex-col">
+        {children}
+        <PlayerBar />
+      </body>
     </html>
   );
 }

@@ -7,7 +7,8 @@ import { nomeGenero } from "@/lib/generos";
 import { anosSelecionados, lerProgresso } from "@/lib/progresso";
 import { iniciarExportacaoSpotify, spotifyConfigurado } from "@/lib/spotify";
 import { Capa } from "./Capa";
-import { BotaoFechar, Discos } from "./Moldura";
+import { Icone } from "./Icone";
+import { CabecalhoTela } from "./Moldura";
 
 export function Escolhas({ modulo }: { modulo: string }) {
   const mod = getModulo(modulo)!;
@@ -32,44 +33,44 @@ export function Escolhas({ modulo }: { modulo: string }) {
   if (!escolhas) return null;
 
   return (
-    <main className="relative flex flex-1 flex-col items-center overflow-hidden px-4 pb-16">
-      <Discos />
-      <div className="relative z-10 flex w-full max-w-4xl justify-end pt-4">
-        <BotaoFechar href={`/${modulo}`} />
-      </div>
-      <h1 className="titulo-ouro relative z-10 text-center text-[clamp(2.4rem,7vw,4.5rem)] font-extrabold leading-none">SUAS ESCOLHAS</h1>
-      <p className="relative z-10 mt-2 text-lg text-texto/70">
-        {mod.nome} · {escolhas.length}/{anos.length} anos
-      </p>
+    <main className="flex flex-1 flex-col pb-32">
+      <CabecalhoTela voltar={`/${modulo}`} titulo="Suas escolhas" subtitulo={`${mod.nome} · ${escolhas.length}/${anos.length} anos`} />
 
-      {escolhas.length === 0 ? (
-        <div className="relative z-10 mt-6 text-center">
-          <p className="text-xl text-texto/70">Você ainda não salvou nenhuma música.</p>
-          <Link href={`/${modulo}/jogar`} className="btn btn-ouro mx-auto mt-4 w-60">
-            Começar
-          </Link>
-        </div>
-      ) : (
-        <>
-          <ExportarPlaylist modulo={modulo} nomeModulo={mod.nome} musicas={escolhas} />
-          <ul className="relative z-10 mt-6 grid w-full max-w-4xl grid-cols-1 gap-2 sm:grid-cols-2">
-            {escolhas.map((m) => (
-              <li key={m.id} className="flex items-center gap-3 rounded-md border border-white/15 bg-black/55 p-2">
-                <Capa musica={m} tamanho="sm" comPlay={false} />
-                <div className="min-w-0 flex-1">
-                  <p className="truncate text-lg leading-tight text-[#f7d58b]">{m.titulo}</p>
-                  <p className="truncate font-sans text-sm tracking-normal text-texto/70">
-                    {m.artista} · {nomeGenero(m.genero)}
-                  </p>
-                </div>
-                <Link href={`/${modulo}/jogar?ano=${m.ano}`} className="text-xl text-ouro hover:underline" title="Trocar a escolha deste ano">
-                  {m.ano}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </>
-      )}
+      <div className="mx-auto w-full max-w-5xl px-4">
+        {escolhas.length === 0 ? (
+          <div className="cartao mt-6 flex flex-col items-center p-8 text-center">
+            <Icone nome="library_music" tamanho={40} className="text-texto-3" />
+            <p className="mt-3 text-lg font-semibold">Você ainda não salvou nenhuma música.</p>
+            <Link href={`/${modulo}`} className="botao botao-cheio mt-5">
+              <Icone nome="play_arrow" cheio /> Começar
+            </Link>
+          </div>
+        ) : (
+          <div className="mt-6 grid items-start gap-4 lg:grid-cols-[1fr_340px]">
+            <ul className="cartao divide-y divide-contorno/60 overflow-hidden">
+              {escolhas.map((m) => (
+                <li key={m.id} className="flex items-center gap-3 px-3 py-2.5">
+                  <Capa musica={m} tamanho="sm" comPlay={false} />
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-[15px] font-medium">{m.titulo}</p>
+                    <p className="truncate text-[13px] text-texto-3">
+                      {m.artista} · {nomeGenero(m.genero)}
+                    </p>
+                  </div>
+                  <Link
+                    href={`/${modulo}/jogar?ano=${m.ano}`}
+                    className="rounded-full px-3 py-1.5 text-sm font-semibold tabular-nums text-texto-2 hover:bg-sup-2 hover:text-texto"
+                    title="Trocar a escolha deste ano"
+                  >
+                    {m.ano}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <ExportarPlaylist modulo={modulo} nomeModulo={mod.nome} musicas={escolhas} />
+          </div>
+        )}
+      </div>
     </main>
   );
 }
@@ -114,9 +115,14 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
   }
 
   return (
-    <section className="relative z-10 mt-6 w-full max-w-xl rounded-lg border border-ouro/40 bg-black/60 p-4">
-      <h2 className="text-center text-2xl text-ouro">Criar playlist com suas escolhas</h2>
-      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+    <aside className="cartao p-5 lg:sticky lg:top-6">
+      <div className="flex items-center gap-2">
+        <Icone nome="queue_music" className="text-texto-2" />
+        <h2 className="text-lg font-semibold">Criar playlist</h2>
+      </div>
+      <p className="mt-1 text-sm text-texto-3">Leve as {musicas.length} músicas que você salvou para o seu app de música.</p>
+
+      <div className="mt-4 flex flex-col gap-2">
         <button
           type="button"
           disabled={!spotifyConfigurado}
@@ -128,46 +134,45 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
               voltarPara: `/${modulo}/escolhas`,
             })
           }
-          className="btn border-[#1ed760] text-[#1ed760] hover:bg-[#1ed760]/10"
+          className="botao botao-tonal w-full justify-start"
           title={spotifyConfigurado ? "Entrar no Spotify e criar a playlist" : "Spotify ainda não configurado"}
         >
-          Spotify
+          <Icone nome="library_music" tamanho={20} /> Salvar no Spotify
         </button>
-        <button
-          type="button"
-          onClick={youtube}
-          disabled={estadoYt === "buscando"}
-          className="btn border-[#ff3b3b] text-[#ff5c5c] hover:bg-[#ff3b3b]/10"
-        >
-          {estadoYt === "buscando" ? "Buscando vídeos…" : "YouTube"}
+        <button type="button" onClick={youtube} disabled={estadoYt === "buscando"} className="botao botao-tonal w-full justify-start">
+          <Icone nome="smart_display" tamanho={20} />
+          {estadoYt === "buscando" ? "Buscando vídeos…" : "Abrir no YouTube"}
+        </button>
+        <button type="button" onClick={copiar} className="botao botao-texto w-full justify-start">
+          <Icone nome={copiado ? "check" : "content_copy"} tamanho={20} />
+          {copiado ? "Lista copiada" : "Copiar lista em texto"}
         </button>
       </div>
 
-      {!spotifyConfigurado && (
-        <p className="mt-2 text-center font-sans text-xs tracking-normal text-texto/45">Spotify: falta configurar o app (em breve).</p>
-      )}
+      {!spotifyConfigurado && <p className="mt-3 text-xs text-texto-3">Spotify: falta configurar o app (em breve).</p>}
+
       {estadoYt === "pronto" && (
-        <div className="mt-3 flex flex-col gap-1 text-center font-sans text-sm tracking-normal">
-          {linksYt.length === 0 && <p className="text-texto/60">Não encontrei os vídeos.</p>}
+        <div className="mt-4 flex flex-col gap-1 text-sm">
+          {linksYt.length === 0 && <p className="text-texto-3">Não encontrei os vídeos.</p>}
           {linksYt.map((l, i) => (
-            <a key={l} href={l} target="_blank" rel="noopener noreferrer" className="text-ouro underline">
-              Abrir playlist no YouTube {linksYt.length > 1 ? `(parte ${i + 1})` : ""}
+            <a key={l} href={l} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-eletrico hover:underline">
+              Abrir playlist no YouTube {linksYt.length > 1 ? `(parte ${i + 1})` : ""} <Icone nome="open_in_new" tamanho={16} />
             </a>
           ))}
-          <p className="text-xs text-texto/45">Para guardar, use “Salvar” na playlist dentro do YouTube.</p>
+          <p className="text-xs text-texto-3">Para guardar, use “Salvar” na playlist dentro do YouTube.</p>
         </div>
       )}
       {(estadoYt === "sem-chave" || estadoYt === "erro") && (
-        <div className="mt-3 font-sans text-sm tracking-normal">
-          <p className="text-center text-texto/60">
-            {estadoYt === "sem-chave" ? "A busca automática no YouTube ainda não foi configurada." : "Não deu certo agora."} Abra
-            cada música:
+        <div className="mt-4 text-sm">
+          <p className="text-texto-3">
+            {estadoYt === "sem-chave" ? "A busca automática no YouTube ainda não foi configurada." : "Não deu certo agora."} Abra cada
+            música:
           </p>
-          <ul className="mt-2 max-h-56 overflow-y-auto">
+          <ul className="mt-2 max-h-56 overflow-y-auto rounded-[10px] bg-sup-2 p-1">
             {musicas.map((m) => (
               <li key={m.id}>
                 <a
-                  className="block truncate py-0.5 text-ouro hover:underline"
+                  className="block truncate rounded-md px-2 py-1 text-texto-2 hover:bg-sup-3 hover:text-texto"
                   target="_blank"
                   rel="noopener noreferrer"
                   href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${m.artista} ${m.titulo}`)}`}
@@ -179,9 +184,6 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
           </ul>
         </div>
       )}
-      <button type="button" onClick={copiar} className="mx-auto mt-3 block font-sans text-sm tracking-normal text-texto/60 underline hover:text-ouro">
-        {copiado ? "Lista copiada!" : "Copiar lista em texto"}
-      </button>
-    </section>
+    </aside>
   );
 }

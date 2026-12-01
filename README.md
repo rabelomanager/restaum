@@ -27,8 +27,11 @@ escolhas do próprio aparelho.
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `src/data/internacional.ts` | 10 por ano, base Billboard Year-End (curadoria). Linha: `"Título\|Artista\|gênero"` |
-| `src/data/brasil.json` | 10 por ano, mais tocadas no Brasil (YouTube Charts / Crowley / Nopem) |
+| `src/data/internacional.json` | 10 por ano de **lançamento**: as mais tocadas entre as lançadas naquele ano |
+| `src/data/brasil.json` | 10 por ano de **lançamento**: as brasileiras mais tocadas entre as lançadas naquele ano |
+
+Formato: `{ "1970": { "songs": [{ "title", "artist", "genre", "released": "1970-05" }] } }`.
+O ano é sempre o do lançamento do single (ou do álbum, se não houve single), não o do auge.
 
 O `id` de cada música é gerado de `ano + título + artista`; trocar a ordem não embaralha votos,
 mas **renomear** uma música cria um id novo (os votos antigos ficam órfãos).

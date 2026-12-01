@@ -3,11 +3,13 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { getMusica, type Musica } from "@/lib/catalogo";
-import { pararPrevia } from "@/lib/faixa";
+import { pausarPrevia } from "@/lib/faixa";
+import { nomeGenero } from "@/lib/generos";
 import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMata as MM } from "@/lib/progresso";
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
 import { Capa } from "./Capa";
-import { BotaoFechar, Discos } from "./Moldura";
+import { Icone } from "./Icone";
+import { CabecalhoTela } from "./Moldura";
 
 function embaralhar<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -51,12 +53,11 @@ export function MataMata({ modulo }: { modulo: string }) {
     setMm(atual);
     /* eslint-enable react-hooks/set-state-in-effect */
     rankingMataMata(modulo).then(setRanking);
-    return () => pararPrevia();
   }, [modulo]);
 
   async function escolher(vencedor: string) {
     if (!mm) return;
-    pararPrevia();
+    pausarPrevia();
     const rodadas = mm.rodadas.map((r) => r.map((c) => ({ ...c })));
     const rodada = rodadas[rodadas.length - 1];
     const c = rodada.find((x) => !x.vencedor)!;
@@ -96,134 +97,144 @@ export function MataMata({ modulo }: { modulo: string }) {
   const confronto = rodadaAtual?.find((c) => !c.vencedor);
   const campeao = mm?.campeao ? getMusica(mm.campeao) : undefined;
   const totalVitorias = ranking?.reduce((s, r) => s + r.vitorias, 0) ?? 0;
+  const duelos = rodadaAtual?.filter((c) => c.b) ?? [];
+  const feitosNaRodada = duelos.filter((c) => c.vencedor).length;
 
   return (
-    <main className="relative flex flex-1 flex-col items-center overflow-hidden px-4 pb-16">
-      <Discos />
-      <div className="relative z-10 flex w-full max-w-5xl justify-end pt-4">
-        <BotaoFechar href={`/${modulo}`} />
-      </div>
-      <h1 className="titulo-ouro relative z-10 text-center text-[clamp(2.4rem,7vw,4.5rem)] font-extrabold leading-none">
-        {campeao ? "A ÚLTIMA QUE RESTA" : "MATA-MATA"}
-      </h1>
+    <main className="flex flex-1 flex-col pb-32">
+      <CabecalhoTela voltar={`/${modulo}`} titulo={campeao ? "A última que resta" : "Mata-mata"} subtitulo="Suas músicas salvas em duelos até sobrar uma" />
 
-      {escolhas.length < 2 && (
-        <div className="relative z-10 mt-6 max-w-md text-center">
-          <p className="text-xl text-texto/80">Salve pelo menos 2 anos para montar o seu mata-mata.</p>
-          <p className="mt-1 font-sans text-sm tracking-normal text-texto/55">
-            Suas músicas salvas se enfrentam em duelos até sobrar uma só.
-          </p>
-          <Link href={`/${modulo}/jogar`} className="btn btn-ouro mx-auto mt-4 w-60">
-            Jogar
-          </Link>
-        </div>
-      )}
-
-      {confronto && rodadaAtual && mm && (
-        <section className="relative z-10 mt-4 flex w-full max-w-3xl flex-col items-center">
-          <p className="text-lg text-texto/70">
-            Rodada {mm.rodadas.length} · duelo {rodadaAtual.indexOf(confronto) + 1} de {rodadaAtual.filter((c) => c.b).length}
-          </p>
-          <p className="mb-3 font-sans text-sm tracking-normal text-texto/50">Qual fica?</p>
-          <div className="grid w-full grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-6">
-            <Lutador musica={getMusica(confronto.a)!} aoEscolher={() => escolher(confronto.a)} />
-            <span className="titulo-ouro text-3xl font-extrabold sm:text-5xl">VS</span>
-            <Lutador musica={getMusica(confronto.b!)!} aoEscolher={() => escolher(confronto.b!)} />
-          </div>
-        </section>
-      )}
-
-      {campeao && (
-        <section className="relative z-10 mt-4 flex flex-col items-center">
-          <p className="text-xl text-texto/70">{campeao.ano}</p>
-          <div className="mt-2 w-[min(300px,70vw)] rounded-lg border-4 border-ouro p-1 shadow-[0_0_40px_rgba(252,196,25,.35)]">
-            <Capa musica={campeao} tamanho="lg" />
-          </div>
-          <p className="titulo-ouro mt-4 text-center text-3xl font-extrabold">
-            {campeao.titulo} — {campeao.artista}
-          </p>
-          <div className="mt-4 flex gap-2">
-            <button type="button" onClick={refazer} className="btn px-5 text-lg">
-              Refazer mata-mata
-            </button>
-            <Link href={`/${modulo}/escolhas`} className="btn btn-ouro px-5 text-lg">
-              Criar playlist
+      <div className="mx-auto w-full max-w-5xl px-4">
+        {escolhas.length < 2 && (
+          <div className="cartao mt-6 flex flex-col items-center p-8 text-center">
+            <Icone nome="swords" tamanho={40} className="text-texto-3" />
+            <p className="mt-3 text-lg font-semibold">Salve pelo menos 2 anos para montar o seu mata-mata.</p>
+            <Link href={`/${modulo}`} className="botao botao-cheio mt-5">
+              <Icone nome="play_arrow" cheio /> Jogar
             </Link>
           </div>
-        </section>
-      )}
+        )}
 
-      <section className="relative z-10 mt-10 w-full max-w-2xl">
-        <h2 className="titulo-ouro border-t border-white/20 pt-6 text-center text-3xl font-extrabold">Ranking geral do mata-mata</h2>
-        {!modoOnline ? (
-          <p className="mt-2 text-center font-sans text-sm tracking-normal text-texto/55">
-            Disponível quando o Supabase estiver conectado.
-          </p>
-        ) : !ranking ? (
-          <p className="mt-2 text-center text-texto/50">Carregando…</p>
-        ) : ranking.length === 0 ? (
-          <p className="mt-2 text-center text-texto/50">Ninguém terminou um mata-mata ainda. Seja o primeiro!</p>
-        ) : (
-          <>
-            <p className="mt-1 text-center text-texto/55">{totalVitorias} mata-matas concluídos</p>
-            <ol className="mt-3 flex flex-col gap-1">
-              {ranking.slice(0, 100).map((r, i) => {
-                const m = getMusica(r.musica_id);
-                if (!m) return null;
+        {confronto && rodadaAtual && mm && (
+          <section className="mt-6">
+            <div className="mb-4 flex items-center justify-between text-sm">
+              <span className="font-semibold">Rodada {mm.rodadas.length}</span>
+              <span className="text-texto-2 tabular-nums">
+                Duelo {feitosNaRodada + 1} de {duelos.length}
+              </span>
+            </div>
+            <div className="progresso mb-6">
+              <span style={{ width: `${(feitosNaRodada / Math.max(duelos.length, 1)) * 100}%` }} />
+            </div>
+            <div className="mx-auto grid max-w-2xl grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-6">
+              <Lutador musica={getMusica(confronto.a)!} aoEscolher={() => escolher(confronto.a)} />
+              <span className="flex h-11 w-11 items-center justify-center rounded-full bg-sup-2 text-sm font-bold text-texto-2 sm:h-14 sm:w-14 sm:text-base">
+                VS
+              </span>
+              <Lutador musica={getMusica(confronto.b!)!} aoEscolher={() => escolher(confronto.b!)} />
+            </div>
+          </section>
+        )}
+
+        {campeao && (
+          <section className="cartao mt-6 grid items-center gap-6 p-5 sm:grid-cols-[260px_1fr] sm:p-8">
+            <Capa musica={campeao} />
+            <div>
+              <p className="flex items-center gap-2 text-sm font-medium text-texto-2">
+                <Icone nome="emoji_events" cheio tamanho={20} className="text-eletrico" /> Campeã · {campeao.ano}
+              </p>
+              <p className="mt-2 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{campeao.titulo}</p>
+              <p className="mt-1 text-lg text-texto-2">{campeao.artista}</p>
+              <div className="mt-6 flex flex-wrap gap-2">
+                <Link href={`/${modulo}/escolhas`} className="botao botao-cheio">
+                  <Icone nome="queue_music" tamanho={20} /> Criar playlist
+                </Link>
+                <button type="button" onClick={refazer} className="botao botao-contorno">
+                  <Icone nome="restart_alt" tamanho={20} /> Refazer mata-mata
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+
+        <section className="mt-10">
+          <h2 className="text-xl font-bold">Ranking geral do mata-mata</h2>
+          {!modoOnline ? (
+            <p className="mt-1 text-sm text-texto-3">Disponível quando o Supabase estiver conectado.</p>
+          ) : !ranking ? (
+            <p className="mt-1 text-sm text-texto-3">Carregando…</p>
+          ) : ranking.length === 0 ? (
+            <p className="mt-1 text-sm text-texto-3">Ninguém terminou um mata-mata ainda. Seja o primeiro!</p>
+          ) : (
+            <>
+              <p className="mt-1 text-sm text-texto-3">{totalVitorias} mata-matas concluídos</p>
+              <ol className="cartao mt-3 divide-y divide-contorno/60 overflow-hidden">
+                {ranking.slice(0, 100).map((r, i) => {
+                  const m = getMusica(r.musica_id);
+                  if (!m) return null;
+                  return (
+                    <li key={r.musica_id} className="flex items-center gap-3 px-3 py-2.5 text-sm">
+                      <span className="w-6 text-right font-semibold text-texto-3 tabular-nums">{i + 1}</span>
+                      <Capa musica={m} tamanho="sm" comPlay={false} />
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate font-medium">{m.titulo}</span>
+                        <span className="block truncate text-texto-3">
+                          {m.artista} · {m.ano}
+                        </span>
+                      </span>
+                      <span className="text-right tabular-nums text-texto-2">
+                        {Math.round((r.vitorias / totalVitorias) * 1000) / 10}%
+                        <span className="block text-xs text-texto-3">{r.vitorias} vitórias</span>
+                      </span>
+                    </li>
+                  );
+                })}
+              </ol>
+            </>
+          )}
+        </section>
+
+        {mm && mm.rodadas.some((r) => r.some((c) => c.b && c.vencedor)) && (
+          <section className="mt-10">
+            <h2 className="text-xl font-bold">Seu chaveamento</h2>
+            <div className="mt-3 grid gap-3 md:grid-cols-2">
+              {mm.rodadas.map((r, i) => {
+                const feitos = r.filter((c) => c.b && c.vencedor);
+                if (!feitos.length) return null;
                 return (
-                  <li key={r.musica_id} className="flex items-center gap-3 rounded border border-white/10 bg-black/40 px-3 pb-1 pt-1.5 text-lg">
-                    <span className="w-8 text-ouro">{i + 1}</span>
-                    <span className="flex-1 truncate">
-                      {m.titulo} <span className="text-texto/50">— {m.artista} · {m.ano}</span>
-                    </span>
-                    <span className="text-texto/70">
-                      {Math.round((r.vitorias / totalVitorias) * 1000) / 10}% ({r.vitorias})
-                    </span>
-                  </li>
+                  <div key={i} className="cartao p-4">
+                    <h3 className="mb-2 text-sm font-semibold text-texto-2">Rodada {i + 1}</h3>
+                    <ul className="flex flex-col gap-1.5">
+                      {feitos.map((c, j) => (
+                        <li key={j} className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 text-[13px]">
+                          <Lado id={c.a} venceu={c.vencedor === c.a} />
+                          <span className="text-texto-3">vs</span>
+                          <Lado id={c.b!} venceu={c.vencedor === c.b} />
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 );
               })}
-            </ol>
-          </>
-        )}
-      </section>
-
-      {mm && mm.rodadas.some((r) => r.some((c) => c.b && c.vencedor)) && (
-        <section className="relative z-10 mt-10 w-full max-w-2xl">
-          <h2 className="titulo-ouro border-t border-white/20 pt-6 text-center text-3xl font-extrabold">Seu chaveamento</h2>
-          {mm.rodadas.map((r, i) => (
-            <div key={i} className="mt-4">
-              <h3 className="text-xl text-ouro">Rodada {i + 1}</h3>
-              <ul className="mt-1 flex flex-col gap-1">
-                {r
-                  .filter((c) => c.b && c.vencedor)
-                  .map((c, j) => (
-                    <li key={j} className="grid grid-cols-[1fr_auto_1fr] gap-2 font-sans text-sm tracking-normal">
-                      <Lado id={c.a} venceu={c.vencedor === c.a} />
-                      <span className="text-texto/40">vs</span>
-                      <Lado id={c.b!} venceu={c.vencedor === c.b} />
-                    </li>
-                  ))}
-              </ul>
             </div>
-          ))}
-        </section>
-      )}
+          </section>
+        )}
+      </div>
     </main>
   );
 }
 
 function Lutador({ musica, aoEscolher }: { musica: Musica; aoEscolher: () => void }) {
   return (
-    <div className="flex flex-col items-center gap-2">
-      <div className="w-full max-w-[260px] rounded-md border-[5px] border-[#f3ecdc] p-0.5">
-        <Capa musica={musica} />
-      </div>
-      <p className="text-center text-lg leading-tight text-[#f7d58b] sm:text-xl">{musica.titulo}</p>
-      <p className="-mt-1 text-center text-sm text-texto/75">
-        {musica.artista} · {musica.ano}
+    <div className="cartao flex flex-col p-2.5 sm:p-4">
+      <Capa musica={musica} />
+      <p className="mt-3 line-clamp-2 text-base font-semibold leading-snug sm:text-lg">{musica.titulo}</p>
+      <p className="line-clamp-1 text-sm text-texto-2">{musica.artista}</p>
+      <p className="mt-1 text-xs text-texto-3">
+        {musica.ano} · {nomeGenero(musica.genero)}
       </p>
-      <button type="button" onClick={aoEscolher} className="btn btn-ouro w-28 py-1.5 text-lg">
-        Fica
+      <button type="button" onClick={aoEscolher} className="botao botao-tonal mt-3 h-10 w-full text-sm">
+        <Icone nome="check" tamanho={18} /> Fica
       </button>
     </div>
   );
@@ -233,8 +244,11 @@ function Lado({ id, venceu }: { id: string; venceu: boolean }) {
   const m = getMusica(id);
   if (!m) return <span />;
   return (
-    <span className={`truncate ${venceu ? "text-ouro" : "text-texto/40 line-through"}`}>
-      {m.ano} · {m.titulo}
+    <span className={`flex min-w-0 items-center gap-1 ${venceu ? "text-texto" : "text-texto-3 line-through"}`}>
+      {venceu && <Icone nome="check" tamanho={14} className="shrink-0 text-eletrico" />}
+      <span className="truncate">
+        {m.ano} · {m.titulo}
+      </span>
     </span>
   );
 }
