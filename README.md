@@ -41,8 +41,8 @@ Sempre que mudar `src/data/*.json`, rode `node scripts/gerar-catalogo-sql.mjs` e
 
 ## Segurança
 
-- Votos e mata-mata passam por funções no banco que validam módulo, ano e música, e limitam
-  votos e aparelhos novos por IP (o banco guarda só um hash do IP).
+- Votos e mata-mata passam por funções no banco que validam módulo, ano e música. Não há limite
+  de votos: cada aparelho tem 1 voto por ano e jogar de novo só troca o voto.
 - As tabelas não podem ser lidas nem gravadas direto com a chave pública.
 - `/api/faixa` e `/api/youtube` aceitam só IDs do catálogo e têm limite por IP; a do YouTube só
   responde ao próprio site.
@@ -53,8 +53,8 @@ Sempre que mudar `src/data/*.json`, rode `node scripts/gerar-catalogo-sql.mjs` e
 
 Copie `.env.example` para `.env.local` e preencha.
 
-1. **Supabase**: crie um projeto, rode no SQL Editor, em ordem, `0001_votacao.sql`, `0002_seguranca.sql`
-   e `0003_catalogo_dados.sql` (pasta `supabase/migrations`), e
+1. **Supabase**: crie um projeto, rode no SQL Editor, em ordem, `0001_votacao.sql`, `0002_seguranca.sql`,
+   `0003_catalogo_dados.sql` e `0004_sem_limite_ip.sql` (pasta `supabase/migrations`), e
    copie a `Project URL` e a chave publicável (sb_publishable_...) para `NEXT_PUBLIC_SUPABASE_URL` e
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
    `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.

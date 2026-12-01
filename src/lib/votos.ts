@@ -33,10 +33,7 @@ export async function votar(modulo: string, ano: number, musicaId: string): Prom
   });
   if (!error) return null;
   console.warn("[votar]", error.message);
-  // 53400 = limite de votos por endereço (definido no banco)
-  return error.code === "53400"
-    ? "Muitos votos vindos da sua rede agora. Sua escolha ficou salva aqui, mas não entrou no placar geral."
-    : "Não deu para registrar o voto no placar geral. Sua escolha ficou salva neste aparelho.";
+  return "Não deu para registrar o voto no placar geral. Sua escolha ficou salva neste aparelho.";
 }
 
 function totaisLocais(modulo: string, ano?: number): Totais {
