@@ -74,7 +74,7 @@ const dados = Object.fromEntries(arquivos.map((f) => [f, JSON.parse(readFileSync
 
 // onde cada música aparece
 const ondeEsta = new Map();
-for (const [f, d] of Object.entries(dados))
+for (const d of Object.values(dados))
   for (const [ano, { songs }] of Object.entries(d.anos))
     for (const s of songs) {
       const k = chave(s.title, s.artist);
