@@ -1,6 +1,7 @@
 "use client";
 
-import { alternarPrevia, buscarPrevia, capaNoTamanho, fecharPlayer, usePlayer } from "@/lib/faixa";
+import { alternarPrevia, buscarPrevia, capaNoTamanho, fecharPlayer, irParaProxima, usePlayer } from "@/lib/faixa";
+import { ATRIBUTOS_LINK, artistaDaLoja, linkVinil } from "@/lib/amazon";
 import { nomeGenero } from "@/lib/generos";
 import { Icone } from "./Icone";
 
@@ -14,7 +15,7 @@ function tempo(s: number) {
  * (Material dynamic color); play e progresso continuam no roxo da marca.
  */
 export function PlayerBar() {
-  const { musica, faixa, tocando, progresso, duracao, cor } = usePlayer();
+  const { musica, faixa, tocando, progresso, duracao, cor, temProxima } = usePlayer();
   if (!musica || !faixa) return null;
 
   const fundo = cor
@@ -71,6 +72,20 @@ export function PlayerBar() {
         >
           <Icone nome={tocando ? "pause" : "play_arrow"} cheio tamanho={26} />
         </button>
+        {temProxima && (
+          <button type="button" onClick={irParaProxima} className="botao-icone" aria-label="Próxima prévia" title="Próxima prévia">
+            <Icone nome="skip_next" cheio tamanho={24} />
+          </button>
+        )}
+        <a
+          href={linkVinil(musica.artista)}
+          {...ATRIBUTOS_LINK}
+          className="botao-icone"
+          aria-label={`Comprar o disco de ${artistaDaLoja(musica.artista)} na Amazon (indicação)`}
+          title="Comprar o disco na Amazon (indicação, link de associado)"
+        >
+          <Icone nome="shopping_bag" tamanho={20} />
+        </a>
         {faixa.link && (
           <a
             href={faixa.link}

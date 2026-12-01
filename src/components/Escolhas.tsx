@@ -7,6 +7,7 @@ import { nomeGenero } from "@/lib/generos";
 import { anosSelecionados, lerProgresso } from "@/lib/progresso";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
+import { Prateleira } from "./Indicacoes";
 import { CabecalhoTela } from "./CabecalhoTela";
 
 export function Escolhas({ modulo, nome, musicas }: { modulo: string; nome: string; musicas: Musica[] }) {
@@ -66,7 +67,10 @@ export function Escolhas({ modulo, nome, musicas }: { modulo: string; nome: stri
                 </li>
               ))}
             </ul>
-            <ExportarPlaylist nomeModulo={nome} musicas={escolhas} />
+            <div className="flex flex-col gap-4">
+              <ExportarPlaylist nomeModulo={nome} musicas={escolhas} />
+              <Prateleira variante="bloco" />
+            </div>
           </div>
         )}
       </div>

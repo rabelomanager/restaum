@@ -4,6 +4,8 @@ import Link from "next/link";
 import { PlayerBar } from "@/components/PlayerBar";
 import { Subwoofers } from "@/components/Subwoofers";
 import { Transicao } from "@/components/Transicao";
+import { PrateleiraLateral } from "@/components/Indicacoes";
+import { AVISO_ASSOCIADO } from "@/lib/amazon";
 import "./globals.css";
 
 const roboto = Roboto_Flex({ variable: "--font-roboto-flex", subsets: ["latin", "latin-ext"] });
@@ -13,7 +15,7 @@ const ICONES = [
   "album", "arrow_back", "arrow_forward", "bolt", "calendar_month", "check", "check_circle", "chevron_left",
   "chevron_right", "close", "content_copy", "emoji_events", "expand_less", "expand_more", "graphic_eq",
   "leaderboard", "library_music", "music_note", "open_in_new", "pause", "play_arrow", "queue_music",
-  "restart_alt", "share", "smart_display", "swords", "download",
+  "restart_alt", "share", "skip_next", "smart_display", "swords", "download", "headphones", "speaker", "shopping_bag", "hourglass_top",
 ].sort();
 const URL_ICONES =
   "https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..600,0..1,0&display=block&icon_names=" +
@@ -50,7 +52,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/privacidade" className="underline-offset-2 hover:text-texto hover:underline">
             Privacidade
           </Link>
+          <span className="mt-1 block px-4 text-[11px]">{AVISO_ASSOCIADO}</span>
         </footer>
+        <PrateleiraLateral />
         <PlayerBar />
         <Transicao />
       </body>

@@ -26,7 +26,8 @@ export default function Privacidade() {
       <article className="mx-auto w-full max-w-2xl px-4">
         <p className="mt-8 rounded-2xl bg-sup-2 p-4 text-[15px] leading-relaxed text-texto-2">
           Resumo: o Resta Um não tem login, não pede nome, e-mail nem telefone, e não usa cookies. Para contar os votos,
-          o seu navegador guarda um código aleatório que não identifica você.
+          o seu navegador guarda um código aleatório que não identifica você. As indicações da Amazon são links de
+          associado.
         </p>
 
         <Secao titulo="O que fica guardado no seu aparelho">
@@ -82,6 +83,19 @@ export default function Privacidade() {
           </p>
         </Secao>
 
+        <Secao titulo="Indicações e links da Amazon">
+          <p>
+            O site mostra indicações de discos e equipamentos de som com links do Programa de Associados da Amazon.
+            Como associado da Amazon, o Resta Um ganha com compras qualificadas, sem custo a mais para você. Os links são
+            sempre marcados como indicação.
+          </p>
+          <p>
+            Ao clicar, você vai para o site da Amazon, que usa cookies próprios para saber que a visita veio do Resta Um e
+            segue a política de privacidade dela. O Resta Um não recebe seus dados de compra, só relatórios com o total de
+            cliques e vendas.
+          </p>
+        </Secao>
+
         <Secao titulo="Como apagar os seus dados">
           <ul className="list-disc space-y-1.5 pl-5">
             <li>
@@ -98,8 +112,8 @@ export default function Privacidade() {
 
         <Secao titulo="Mudanças">
           <p>
-            Se o site passar a usar algo novo, como anúncios ou cookies, esta página será atualizada antes e você verá um
-            aviso.
+            Se o site passar a usar algo novo, como outros anúncios ou cookies, esta página será atualizada antes e você
+            verá um aviso.
           </p>
         </Secao>
 

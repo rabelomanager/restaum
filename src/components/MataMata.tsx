@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Musica } from "@/lib/tipos";
 import {
   carregarFaixa,
+  definirProxima,
   encerrarPrevia,
   fecharPlayer,
   pausarPrevia,
@@ -19,6 +20,7 @@ import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMat
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { CompartilharCampea } from "./CompartilharCampea";
+import { LevePraCasa } from "./Indicacoes";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
 
@@ -57,6 +59,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   // qual lado do duelo está tocando (0 = esquerda, 1 = direita)
   const [lado, setLado] = useState<0 | 1 | null>(null);
   const [semAutoplay, setSemAutoplay] = useState(false);
+  const pularRef = useRef<(() => void) | null>(null);
   const player = usePlayer();
 
   useEffect(() => {
@@ -103,6 +106,16 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
       };
       const cancelar = quandoTocar(m.id, TOCA_S, seguir);
       cancelamentos.push(cancelar);
+      // botão "próxima" do player: da primeira pula direto para a segunda
+      pularRef.current =
+        i === 0
+          ? () => {
+              if (!vivo || feito) return;
+              feito = true;
+              cancelar();
+              tocar(1);
+            }
+          : null;
       // nunca fica preso numa música que não carrega
       timers.push(window.setTimeout(seguir, 30_000));
       carregarFaixa(m).then((f) => {
@@ -117,10 +130,14 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     timers.push(window.setTimeout(() => tocar(0), 400));
     return () => {
       vivo = false;
+      pularRef.current = null;
       timers.forEach(clearTimeout);
       cancelamentos.forEach((c) => c());
     };
   }, [chaveDuelo, porId]);
+
+  // o player mostra "próxima" enquanto a primeira música do duelo toca
+  useEffect(() => definirProxima(lado === 0 ? () => pularRef.current?.() : null), [lado]);
 
   // sair do mata-mata fecha o player
   useEffect(() => () => fecharPlayer(), []);
@@ -246,6 +263,9 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
                 <button type="button" onClick={refazer} className="botao botao-contorno">
                   <Icone nome="restart_alt" tamanho={20} /> Refazer mata-mata
                 </button>
+              </div>
+              <div className="mt-5 max-w-md">
+                <LevePraCasa musica={campeao} titulo="O vinil da sua campeã" />
               </div>
             </div>
           </section>

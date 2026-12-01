@@ -7,6 +7,7 @@ import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import {
   carregarFaixa,
+  definirProxima,
   encerrarPrevia,
   fecharPlayer,
   pausarPrevia,
@@ -26,11 +27,14 @@ import {
 } from "@/lib/progresso";
 import { modoOnline, totaisDoAno, votar, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
+import { CartaoIndicacao, LevePraCasa } from "./Indicacoes";
 import { navegar, useTransicaoAtiva } from "./Transicao";
 import { Icone } from "./Icone";
 
 const TOCA_S = 10; // segundos de áudio que cada música toca na revelação
 const PAUSA_MS = 700; // silêncio antes da próxima
+const PAUSA_ANO_S = 5; // pausa entre um ano e outro, com uma indicação
+const PULAR_DEPOIS_S = 2; // a partir daí dá para pular a pausa
 const FADE_MS = 250; // a música que sai abaixa nesse tempo (encerrarPrevia)
 
 export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; musicas: Musica[]; anoInicial: number | null }) {
@@ -45,6 +49,9 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   const [escolhas, setEscolhas] = useState<Record<number, string>>({});
   const [decadas, setDecadas] = useState<number[] | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
+  // pausa de 5 s entre anos (com indicação da Amazon); "vezes" alterna o que aparece
+  const [pausa, setPausa] = useState<{ para: number; resta: number } | null>(null);
+  const vezesPausa = useRef(0);
   // Revelação: no modo normal as músicas aparecem uma por vez, já tocando.
   const [contagem, setContagem] = useState<number | null>(null);
   const [revelados, setRevelados] = useState(0);
@@ -133,6 +140,21 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     };
   }, [revelando, contagem, revelados, musicas, semPrevia]);
 
+  // botão "próxima" do player: na revelação, revela e toca a seguinte na hora;
+  // com todas à mostra, toca a seguinte da lista
+  const atualId = player.musica?.id;
+  useEffect(() => {
+    if (contagem !== null || resultado) return;
+    let acao: (() => void) | null = null;
+    if (revelando && revelados < musicas.length) acao = () => setRevelados((r) => Math.min(r + 1, musicas.length));
+    else {
+      const i = musicas.findIndex((m) => m.id === atualId);
+      const proxima = i >= 0 && i + 1 < revelados ? musicas[i + 1] : undefined;
+      if (proxima) acao = () => void carregarFaixa(proxima).then((f) => tocarPrevia(proxima, f));
+    }
+    return definirProxima(acao);
+  }, [contagem, resultado, revelando, revelados, musicas, atualId]);
+
   // sair da partida fecha o player
   useEffect(() => () => fecharPlayer(), []);
 
@@ -169,6 +191,28 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     setRevelando(false);
     setRevelados(musicas.length);
   }
+
+  /** Avança para o próximo ano passando pela pausa (fora do modo rápido e antes do mata-mata). */
+  function avancar() {
+    if (rapido || proximo === null) return irPara(proximo);
+    vezesPausa.current += 1;
+    setPausa({ para: proximo, resta: PAUSA_ANO_S });
+  }
+
+  // contagem da pausa; no fim, vai para o ano seguinte
+  useEffect(() => {
+    if (!pausa) return;
+    if (pausa.resta <= 0) {
+      const para = pausa.para;
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- fim da pausa
+      setPausa(null);
+      irPara(para);
+      return;
+    }
+    const t = window.setTimeout(() => setPausa((p) => (p ? { ...p, resta: p.resta - 1 } : p)), 1000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- irPara é recriada a cada render
+  }, [pausa]);
 
   function irPara(a: number | null) {
     pausarPrevia();
@@ -209,6 +253,35 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
 
   return (
     <main className="flex flex-1 flex-col pb-32">
+      {pausa && (
+        <div
+          className="aparecer fixed inset-0 z-[65] flex flex-col items-center justify-center gap-6 bg-fundo/95 px-4"
+          role="dialog"
+          aria-label={`Indo para ${pausa.para}`}
+        >
+          <div className="text-center">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-texto-3">Próximo ano</p>
+            <p className="mt-1 text-7xl font-extrabold tabular-nums tracking-tight">{pausa.para}</p>
+          </div>
+          <CartaoIndicacao
+            salva={musicas.find((m) => m.id === escolhaDoAno) ?? null}
+            vez={vezesPausa.current}
+          />
+          <div className="flex flex-col items-center gap-2">
+            <div className="progresso h-1 w-40">
+              <span style={{ width: `${((PAUSA_ANO_S - pausa.resta) / PAUSA_ANO_S) * 100}%`, transition: "width 1s linear" }} />
+            </div>
+            {pausa.resta <= PAUSA_ANO_S - PULAR_DEPOIS_S ? (
+              <button type="button" onClick={() => setPausa({ ...pausa, resta: 0 })} className="botao botao-texto h-9 text-sm">
+                Pular <Icone nome="skip_next" tamanho={18} />
+              </button>
+            ) : (
+              <p className="h-9 text-sm leading-9 text-texto-3 tabular-nums">Pular em {pausa.resta - (PAUSA_ANO_S - PULAR_DEPOIS_S)}</p>
+            )}
+            <span className="text-[11px] text-texto-3">Indicação · link de associado Amazon</span>
+          </div>
+        </div>
+      )}
       {contagem !== null && (
         <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-fundo/90 backdrop-blur-md" role="dialog" aria-label="Contagem regressiva">
           <Link
@@ -248,7 +321,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
             <button
               type="button"
               className="botao-icone"
-              onClick={() => irPara(proximo)}
+              onClick={avancar}
               disabled={!escolhaDoAno && !escolhas[ano]}
               aria-label={proximo ? "Próximo ano" : "Ir ao mata-mata"}
               title={!escolhaDoAno ? "Salve uma música para avançar" : undefined}
@@ -361,7 +434,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
           escolhida={resultado.escolhida}
           totais={resultado.totais}
           ano={ano}
-          aoAvancar={() => irPara(proximo)}
+          aoAvancar={avancar}
           aoTrocar={() => setResultado(null)}
           ultimo={proximo === null}
         />
@@ -460,6 +533,9 @@ function Resultado({
           <button type="button" onClick={aoTrocar} className="botao botao-texto w-full">
             Trocar escolha
           </button>
+        </div>
+        <div className="mt-4">
+          <LevePraCasa musica={m} />
         </div>
       </div>
 
