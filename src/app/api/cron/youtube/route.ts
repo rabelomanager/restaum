@@ -1,4 +1,4 @@
-// Tarefa diária (Vercel Cron, ver vercel.json): busca o vídeo do YouTube das
+// Tarefa diária (Vercel Schedules, "youtube-videos" no vercel.json): busca o vídeo do YouTube das
 // músicas do catálogo que ainda não têm, até ~90 por dia (9.000 da cota de 10.000).
 // Só roda com o cabeçalho Authorization: Bearer <CRON_SECRET>, que o Vercel envia.
 import { timingSafeEqual } from "node:crypto";

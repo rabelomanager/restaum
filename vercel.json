@@ -1,4 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "crons": [{ "path": "/api/cron/youtube", "schedule": "0 9 * * *" }]
+  "schedules": {
+    "youtube-videos": {
+      "schedule": "0 9 * * *",
+      "path": "/api/cron/youtube",
+      "requestMethod": "GET"
+    }
+  }
 }
