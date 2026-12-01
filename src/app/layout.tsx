@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Roboto_Flex } from "next/font/google";
 import { PlayerBar } from "@/components/PlayerBar";
+import { Subwoofers } from "@/components/Subwoofers";
 import "./globals.css";
 
 const roboto = Roboto_Flex({ variable: "--font-roboto-flex", subsets: ["latin", "latin-ext"] });
@@ -31,7 +32,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <link rel="stylesheet" href={URL_ICONES} />
       </head>
       <body className="flex min-h-full flex-col">
-        {children}
+        <Subwoofers />
+        <div className="relative z-10 flex flex-1 flex-col">{children}</div>
         <PlayerBar />
       </body>
     </html>

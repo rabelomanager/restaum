@@ -58,7 +58,7 @@ html {
 }
 
 body {
-  background: var(--fundo);
+  /* sem fundo próprio: o fundo do html aparece e os subwoofers ficam entre ele e o conteúdo */
   color: var(--texto);
   font-family: var(--font-roboto-flex), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -255,4 +255,23 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .eq > i { animation: none; }
   .play:hover { transform: none; }
+}
+
+/* Subwoofers do fundo: pulsam de leve enquanto uma prévia toca */
+.subwoofers .sw-cone {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.subwoofers.tocando .sw-cone {
+  animation: bater 0.47s ease-in-out infinite;
+}
+@keyframes bater {
+  0%, 100% { transform: scale(1); }
+  35% { transform: scale(1.045); }
+}
+.subwoofers .sw-peca {
+  transition: opacity 0.6s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .subwoofers.tocando .sw-cone { animation: none; }
 }

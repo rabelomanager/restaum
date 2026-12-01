@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
-import { modoOnline, totaisDoModulo, type Totais } from "@/lib/votos";
+import { modoOnline, rankingMataMata, totaisDoModulo, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
@@ -13,9 +13,12 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
   const [totais, setTotais] = useState<Totais | null>(null);
   const [aberto, setAberto] = useState<number | null>(null);
   const [decada, setDecada] = useState<number | null>(null);
+  const [campeas, setCampeas] = useState<{ musica_id: string; vitorias: number }[] | null>(null);
+  const porId = useMemo(() => new Map(musicas.map((m) => [m.id, m])), [musicas]);
 
   useEffect(() => {
     totaisDoModulo(modulo).then(setTotais);
+    rankingMataMata(modulo).then(setCampeas);
   }, [modulo]);
 
   const decadas = useMemo(() => {
@@ -28,6 +31,15 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
   }, [porAno]);
 
   const v = (m: Musica) => totais?.[m.id] ?? 0;
+  const totalVotos = totais ? Object.values(totais).reduce((a, b) => a + b, 0) : 0;
+  const maisSalvas = totais
+    ? Object.entries(totais)
+        .filter(([id]) => porId.has(id))
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 20)
+        .map(([id, votos]) => ({ m: porId.get(id)!, votos }))
+    : null;
+  const totalVitorias = campeas?.reduce((a, c) => a + c.vitorias, 0) ?? 0;
   const anosVisiveis = [...porAno.entries()].filter(([ano]) => decada === null || Math.floor(ano / 10) * 10 === decada);
 
   return (
@@ -39,7 +51,72 @@ export function Rankings({ modulo, musicas }: { modulo: string; musicas: Musica[
       />
 
       <div className="mx-auto w-full max-w-5xl px-4">
-        <h2 className="mt-8 text-lg font-semibold">Líderes de cada década</h2>
+        <div className="mt-8 grid gap-4 lg:grid-cols-[1.4fr_1fr]">
+          <section className="cartao p-4 sm:p-5" aria-labelledby="titulo-mais-salvas">
+            <h2 id="titulo-mais-salvas" className="flex items-center gap-2 text-lg font-semibold">
+              <Icone nome="leaderboard" tamanho={20} className="text-texto-2" /> Mais salvas de todos os tempos
+            </h2>
+            <p className="text-sm text-texto-3">{totalVotos} voto(s) no total</p>
+            {!maisSalvas ? (
+              <p className="mt-4 text-sm text-texto-3">Carregando…</p>
+            ) : maisSalvas.length === 0 ? (
+              <p className="mt-4 text-sm text-texto-2">Ninguém votou ainda.</p>
+            ) : (
+              <ol className="mt-3 flex flex-col gap-1">
+                {maisSalvas.map(({ m, votos }, i) => (
+                  <li key={m.id} className="flex items-center gap-3 rounded-xl px-1.5 py-1.5 hover:bg-sup-2">
+                    <span className="w-6 text-right text-sm font-bold tabular-nums text-texto-3">{i + 1}</span>
+                    <Capa musica={m} tamanho="sm" comPlay={false} />
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-medium">{m.titulo}</span>
+                      <span className="block truncate text-xs text-texto-3">
+                        {m.artista} · {m.ano} · {nomeGenero(m.genero)}
+                      </span>
+                    </span>
+                    <span className="text-right text-sm font-semibold tabular-nums">
+                      {votos}
+                      <span className="block text-[11px] font-normal text-texto-3">
+                        {Math.round((votos / Math.max(totalVotos, 1)) * 1000) / 10}%
+                      </span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </section>
+
+          <section className="cartao self-start p-4 sm:p-5" aria-labelledby="titulo-campeas">
+            <h2 id="titulo-campeas" className="flex items-center gap-2 text-lg font-semibold">
+              <Icone nome="emoji_events" tamanho={20} className="text-texto-2" /> Campeãs do mata-mata
+            </h2>
+            <p className="text-sm text-texto-3">
+              {modoOnline ? `${totalVitorias} mata-mata(s) concluído(s)` : "Disponível com o placar online."}
+            </p>
+            {campeas && campeas.length > 0 ? (
+              <ol className="mt-3 flex flex-col gap-1">
+                {campeas.slice(0, 10).map((c, i) => {
+                  const m = porId.get(c.musica_id);
+                  if (!m) return null;
+                  return (
+                    <li key={c.musica_id} className="flex items-center gap-3 rounded-xl px-1.5 py-1.5">
+                      <span className="w-6 text-right text-sm font-bold tabular-nums text-texto-3">{i + 1}</span>
+                      <Capa musica={m} tamanho="sm" comPlay={false} />
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate text-sm font-medium">{m.titulo}</span>
+                        <span className="block truncate text-xs text-texto-3">{m.artista} · {m.ano}</span>
+                      </span>
+                      <span className="text-sm font-semibold tabular-nums">{c.vitorias}</span>
+                    </li>
+                  );
+                })}
+              </ol>
+            ) : (
+              modoOnline && campeas && <p className="mt-4 text-sm text-texto-2">Ninguém terminou um mata-mata ainda.</p>
+            )}
+          </section>
+        </div>
+
+        <h2 className="mt-10 text-lg font-semibold">Líderes de cada década</h2>
         <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {decadas.map(([dec, lista]) => {
             const lider = [...lista].sort((a, b) => v(b) - v(a))[0];

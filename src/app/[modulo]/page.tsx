@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { anosDoModulo, getModulo, MIN_ANOS_MODULO, MODULOS, MODULOS_ATIVOS, musicasDoModulo } from "@/lib/catalogo";
+import { anosDoModulo, getModulo, MODULOS, MODULOS_ATIVOS, musicasDoModulo } from "@/lib/catalogo";
 import { Icone } from "@/components/Icone";
 import { BarraTopo } from "@/components/Moldura";
 import { MenuModulo } from "@/components/MenuModulo";
+import { RankingResumo } from "@/components/RankingResumo";
 
 export function generateStaticParams() {
   return MODULOS_ATIVOS.map((m) => ({ modulo: m.slug }));
@@ -25,7 +26,8 @@ export default async function PaginaModulo(props: PageProps<"/[modulo]">) {
   const principal = MODULOS.find((x) => x.tipo === "principal" && x.origem === m.origem)!;
   const estilos = MODULOS.filter((x) => x.tipo === "estilo" && x.origem === m.origem);
   const ativos = estilos.filter((x) => x.ativo);
-  const emBreve = estilos.filter((x) => !x.ativo);
+  // só mostra como "em breve" os estilos que já têm músicas suficientes
+  const emBreve = estilos.filter((x) => !x.ativo && x.pronto);
   const ehEstilo = m.tipo === "estilo";
 
   return (
@@ -57,49 +59,47 @@ export default async function PaginaModulo(props: PageProps<"/[modulo]">) {
               <dt className="text-texto-3">Músicas</dt>
               <dd className="text-xl font-bold">{musicas.length}</dd>
             </div>
-            {!ehEstilo && (
-              <div>
-                <dt className="text-texto-3">Estilos para jogar</dt>
-                <dd className="text-xl font-bold">{ativos.length}</dd>
-              </div>
-            )}
           </dl>
         </section>
 
         <MenuModulo modulo={m.slug} musicas={musicas} />
 
+        <RankingResumo modulo={m.slug} musicas={musicas} />
+
         <section className="mt-12" aria-labelledby="titulo-estilos">
           <h2 id="titulo-estilos" className="text-lg font-semibold">
-            {ehEstilo ? "Outros estilos" : "Jogue por estilo"}
+            {ativos.length > 0 ? "Jogue por estilo" : "Em breve: jogue por estilo"}
           </h2>
-          <p className="text-sm text-texto-3">Cada estilo tem o seu próprio jogo e ranking.</p>
-          <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-            {ativos
-              .filter((x) => x.slug !== m.slug)
-              .map((x) => (
-                <li key={x.slug}>
-                  <Link href={`/${x.slug}`} className="cartao flex h-full flex-col gap-1 p-3.5 transition hover:bg-sup-2">
-                    <span className="font-semibold">{x.nome}</span>
-                    <span className="text-xs text-texto-3">
-                      {x.totalAnos} anos · {x.totalMusicas} músicas
-                    </span>
-                  </Link>
-                </li>
-              ))}
-          </ul>
-          {emBreve.length > 0 && (
-            <>
-              <p className="mt-5 text-sm text-texto-3">
-                Em breve (ainda com menos de {MIN_ANOS_MODULO} anos de músicas):
-              </p>
-              <ul className="mt-2 flex flex-wrap gap-2">
-                {emBreve.map((e) => (
-                  <li key={e.slug} className="flex h-8 items-center rounded-[10px] bg-sup-1 px-3 text-sm text-texto-3">
-                    {e.nome}
+          <p className="text-sm text-texto-3">
+            {ativos.length > 0
+              ? "Cada estilo tem o seu próprio jogo e ranking."
+              : "Cada estilo vai ter o seu próprio jogo e ranking."}
+          </p>
+          {ativos.length > 0 && (
+            <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+              {ativos
+                .filter((x) => x.slug !== m.slug)
+                .map((x) => (
+                  <li key={x.slug}>
+                    <Link href={`/${x.slug}`} className="cartao flex h-full flex-col gap-1 p-3.5 transition hover:bg-sup-2">
+                      <span className="font-semibold">{x.nome}</span>
+                      <span className="text-xs text-texto-3">
+                        {x.totalAnos} anos · {x.totalMusicas} músicas
+                      </span>
+                    </Link>
                   </li>
                 ))}
-              </ul>
-            </>
+            </ul>
+          )}
+          {emBreve.length > 0 && (
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {emBreve.map((e) => (
+                <li key={e.slug} className="flex h-9 items-center gap-2 rounded-[10px] bg-sup-1 px-3.5 text-sm text-texto-3">
+                  {e.nome}
+                  <span className="rounded-full bg-sup-3 px-2 py-0.5 text-[11px] text-texto-2">em breve</span>
+                </li>
+              ))}
+            </ul>
           )}
         </section>
       </main>

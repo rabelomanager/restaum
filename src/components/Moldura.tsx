@@ -22,6 +22,15 @@ export function BarraTopo({ origem }: { origem: "internacional" | "brasil" }) {
     <header className="sticky top-0 z-40 border-b border-contorno/60 bg-fundo/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
         <Logo />
+        <div className="flex items-center gap-1 sm:gap-2">
+        <Link
+          href={`/${principais.find((m) => m.origem === origem)?.slug ?? "internacionais"}/rankings`}
+          className="botao-icone"
+          aria-label="Rankings"
+          title="Rankings"
+        >
+          <Icone nome="leaderboard" />
+        </Link>
         <nav className="flex rounded-full border border-contorno-forte p-0.5" aria-label="Módulos">
           {principais.map((m) => {
             const ativo = m.origem === origem;
@@ -40,6 +49,7 @@ export function BarraTopo({ origem }: { origem: "internacional" | "brasil" }) {
             );
           })}
         </nav>
+        </div>
       </div>
     </header>
   );

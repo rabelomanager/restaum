@@ -10,6 +10,9 @@ export type { Modulo, Musica } from "./tipos";
 
 /** Um estilo (ou grupo de estilos parecidos) só vira módulo ativo com pelo menos isto de anos. */
 export const MIN_ANOS_MODULO = 10;
+
+/** Chave geral dos módulos por estilo. Desligado: o site começa só com Nacionais e Internacionais. */
+export const ESTILOS_LIBERADOS = false;
 const MIN_MUSICAS_ANO = 5;
 const MAX_MUSICAS_ANO = 10;
 
@@ -142,7 +145,8 @@ function montarModulo(
     generos,
     totalAnos,
     totalMusicas: musicas.length,
-    ativo: tipo === "principal" || totalAnos >= MIN_ANOS_MODULO,
+    ativo: tipo === "principal" || (ESTILOS_LIBERADOS && totalAnos >= MIN_ANOS_MODULO),
+    pronto: tipo === "principal" || totalAnos >= MIN_ANOS_MODULO,
   };
 }
 

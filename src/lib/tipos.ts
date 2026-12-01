@@ -24,6 +24,7 @@ export type Modulo = {
   origem: Origem;
   generos: Genero[]; // vazio nos principais
   ativo: boolean;
+  pronto: boolean; // tem anos suficientes; vira ativo quando os estilos forem liberados
   totalAnos: number;
   totalMusicas: number;
 };
