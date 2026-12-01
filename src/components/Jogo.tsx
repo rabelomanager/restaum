@@ -30,7 +30,7 @@ import { Capa } from "./Capa";
 import { navegar, useTransicaoAtiva } from "./Transicao";
 import { Icone } from "./Icone";
 
-const TOCA_S = 10; // segundos de áudio que cada música toca na revelação
+const TOCA_S = 7; // segundos de áudio que cada música toca na revelação
 const PAUSA_MS = 700; // silêncio antes da próxima
 const FADE_MS = 250; // a música que sai abaixa nesse tempo (encerrarPrevia)
 
@@ -106,7 +106,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     return () => clearTimeout(t);
   }, [contagem, transicaoAtiva]);
 
-  // cada música toca 10 s de áudio de verdade (carregamento lento não conta), para,
+  // cada música toca 7 s de áudio de verdade (carregamento lento não conta), para,
   // e 0,7 s depois aparece a próxima
   useEffect(() => {
     if (!revelando || contagem !== null || revelados === 0) return;

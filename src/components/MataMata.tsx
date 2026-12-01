@@ -23,7 +23,7 @@ import { CompartilharCampea } from "./CompartilharCampea";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
 
-const TOCA_S = 10; // segundos de áudio que cada música do duelo toca
+const TOCA_S = 7; // segundos de áudio que cada música do duelo toca
 const PAUSA_MS = 700; // silêncio entre as duas
 const FADE_MS = 250; // a que sai abaixa nesse tempo (encerrarPrevia)
 
@@ -81,7 +81,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   const rodadaAtualId = mm?.rodadas[mm.rodadas.length - 1]?.find((c) => !c.vencedor);
   const chaveDuelo = rodadaAtualId?.b ? `${rodadaAtualId.a}|${rodadaAtualId.b}` : null;
 
-  // Em cada duelo, toca 10 s da primeira, 0,7 s de silêncio e 10 s da segunda.
+  // Em cada duelo, toca 7 s da primeira, 0,7 s de silêncio e 7 s da segunda.
   useEffect(() => {
     if (!chaveDuelo) return;
     const ids = chaveDuelo.split("|");
@@ -93,7 +93,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
       const m = porId.get(ids[i]);
       if (!vivo || !m) return;
       setLado(i);
-      // 10 s de áudio tocando de verdade (carregamento lento não conta)
+      // 7 s de áudio tocando de verdade (carregamento lento não conta)
       let feito = false;
       const seguir = () => {
         if (!vivo || feito) return;
@@ -178,7 +178,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     setMm(n);
   }
 
-  /** Quanto dos 10 s esta música já tocou (0 a 1). */
+  /** Quanto dos 7 s esta música já tocou (0 a 1). */
   const progressoDe = (id: string) =>
     player.musica?.id === id ? Math.min(1, (player.progresso * player.duracao) / TOCA_S) : 0;
 
