@@ -13,6 +13,7 @@ import {
   type Progresso,
 } from "@/lib/progresso";
 import { Icone } from "./Icone";
+import { navegar } from "./Transicao";
 import { Tutorial, tutorialJaVisto } from "./Tutorial";
 
 function rotuloDecadas(decadas: number[] | null | undefined, todas: number[]): string {
@@ -62,7 +63,7 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
     iniciarJogo(modulo, lista, primeiro);
     gravarMataMata(modulo, null);
     const destino = `/${modulo}/jogar?ano=${primeiro}`;
-    if (tutorialJaVisto()) router.push(destino);
+    if (tutorialJaVisto()) navegar(router, destino);
     else {
       router.prefetch(destino);
       setTutorialPara(destino);
@@ -72,7 +73,7 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
       {tutorialPara && (
-        <Tutorial aoFechar={() => router.push(tutorialPara)} aoCancelar={() => setTutorialPara(null)} />
+        <Tutorial aoFechar={() => navegar(router, tutorialPara)} aoCancelar={() => setTutorialPara(null)} />
       )}
       {/* Cartão principal: começar / continuar */}
       <section className="cartao p-5 sm:p-7" aria-live="polite">

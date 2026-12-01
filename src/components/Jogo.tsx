@@ -26,6 +26,7 @@ import {
 } from "@/lib/progresso";
 import { modoOnline, totaisDoAno, votar, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
+import { navegar, useTransicaoAtiva } from "./Transicao";
 import { Icone } from "./Icone";
 
 const TOCA_S = 10; // segundos de áudio que cada música toca na revelação
@@ -91,9 +92,10 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     if (proximo) for (const m of (porAno.get(proximo) ?? []).slice(0, 3)) carregarFaixa(m);
   }, [ano, modulo, proximo, porAno]);
 
-  // contagem regressiva antes do primeiro ano
+  // contagem regressiva antes do primeiro ano (espera a transição de tela sumir)
+  const transicaoAtiva = useTransicaoAtiva();
   useEffect(() => {
-    if (contagem === null) return;
+    if (contagem === null || transicaoAtiva) return;
     const t = setTimeout(() => {
       if (contagem <= 1) {
         setContagem(null);
@@ -101,7 +103,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
       } else setContagem(contagem - 1);
     }, 900);
     return () => clearTimeout(t);
-  }, [contagem]);
+  }, [contagem, transicaoAtiva]);
 
   // cada música toca 10 s de áudio de verdade (carregamento lento não conta), para,
   // e 0,7 s depois aparece a próxima
@@ -171,7 +173,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   function irPara(a: number | null) {
     pausarPrevia();
     if (a === null) {
-      router.push(`/${modulo}/mata-mata`);
+      navegar(router, `/${modulo}/mata-mata`);
       return;
     }
     // o resultado é do ano atual; some antes de trocar o ano

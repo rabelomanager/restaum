@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { MODULOS } from "@/lib/catalogo";
 import { Icone } from "./Icone";
-import { LinkModo } from "./TrocaModo";
 
 export function Logo() {
   return (
@@ -36,18 +35,17 @@ export function BarraTopo({ origem }: { origem: "internacional" | "brasil" }) {
           {principais.map((m) => {
             const ativo = m.origem === origem;
             return (
-              <LinkModo
+              <Link
                 key={m.slug}
                 href={`/${m.slug}`}
-                nome={m.nomeCurto}
-                ativo={ativo}
+                aria-current={ativo ? "page" : undefined}
                 className={`flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium transition sm:px-4 ${
                   ativo ? "bg-sup-3 text-texto" : "text-texto-2 hover:text-texto"
                 }`}
               >
                 {ativo && <Icone nome="check" tamanho={18} className="hidden sm:inline-block" />}
                 {m.nomeCurto}
-              </LinkModo>
+              </Link>
             );
           })}
         </nav>

@@ -3,7 +3,7 @@ import { Roboto_Flex } from "next/font/google";
 import Link from "next/link";
 import { PlayerBar } from "@/components/PlayerBar";
 import { Subwoofers } from "@/components/Subwoofers";
-import { CortinaModo } from "@/components/TrocaModo";
+import { Transicao } from "@/components/Transicao";
 import "./globals.css";
 
 const roboto = Roboto_Flex({ variable: "--font-roboto-flex", subsets: ["latin", "latin-ext"] });
@@ -52,7 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </Link>
         </footer>
         <PlayerBar />
-        <CortinaModo />
+        <Transicao />
       </body>
     </html>
   );
