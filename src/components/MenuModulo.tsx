@@ -29,6 +29,7 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
   const [prog, setProg] = useState<Progresso | null>(null);
   const [verAnos, setVerAnos] = useState(false);
   const [escolhendo, setEscolhendo] = useState(false);
+  const [confirmandoNovo, setConfirmandoNovo] = useState(false);
 
   useEffect(() => {
     // localStorage só existe no navegador
@@ -42,6 +43,15 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
   const anoContinuar =
     (prog?.anoAtual && anos.includes(prog.anoAtual) ? prog.anoAtual : null) ?? anos.find((a) => !prog?.escolhas[a]) ?? anos[0];
   const mostrarSeletor = prog !== null && (feitos === 0 || escolhendo);
+
+  /** Novo jogo: apaga todas as escolhas e o mata-mata deste módulo e volta ao seletor de décadas. */
+  function resetar() {
+    iniciarJogo(modulo, prog?.decadas ?? null, todosAnos[0]);
+    gravarMataMata(modulo, null);
+    setProg(lerProgresso(modulo));
+    setConfirmandoNovo(false);
+    setEscolhendo(true);
+  }
 
   function comecar(decadas: number[]) {
     const lista = decadas.length === todasDecadas.length ? null : decadas;
@@ -84,20 +94,54 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
                 <span style={{ width: `${(feitos / anos.length) * 100}%` }} />
               </div>
             </div>
-            <div className="mt-auto flex flex-wrap gap-2 pt-6">
-              {completo ? (
-                <Link href={`/${modulo}/mata-mata`} className="botao botao-cheio">
-                  <Icone nome="swords" tamanho={20} /> Jogar o mata-mata
+            {confirmandoNovo ? (
+              <div className="mt-6 rounded-2xl border border-contorno-forte bg-sup-2 p-4" role="alertdialog" aria-labelledby="titulo-novo">
+                <p id="titulo-novo" className="font-semibold">
+                  Começar do zero?
+                </p>
+                <p className="mt-1 text-sm text-texto-2">
+                  Isso apaga as {feitos} escolhas deste módulo e o seu mata-mata. Quando você votar de novo, o placar geral troca o
+                  seu voto antigo pelo novo.
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <button type="button" onClick={resetar} className="botao botao-cheio">
+                    <Icone nome="restart_alt" tamanho={20} /> Apagar e começar
+                  </button>
+                  <button type="button" onClick={() => setConfirmandoNovo(false)} className="botao botao-texto">
+                    Cancelar
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <div className="mt-6 grid gap-2 sm:grid-cols-2">
+                <Link
+                  href={completo ? `/${modulo}/jogar?ano=${anos[0]}` : `/${modulo}/jogar?ano=${anoContinuar}`}
+                  className="group flex items-start gap-3 rounded-2xl bg-roxo p-4 text-white transition hover:bg-roxo-claro"
+                >
+                  <Icone nome="play_arrow" cheio tamanho={26} className="mt-0.5" />
+                  <span>
+                    <span className="block font-semibold">Continuar</span>
+                    <span className="block text-sm text-white/80">Abre com os votos que você já fez ({feitos} salvos)</span>
+                  </span>
                 </Link>
-              ) : (
-                <Link href={`/${modulo}/jogar?ano=${anoContinuar}`} className="botao botao-cheio">
-                  <Icone nome="play_arrow" cheio tamanho={22} /> Continuar
-                </Link>
-              )}
-              <button type="button" onClick={() => setEscolhendo(true)} className="botao botao-contorno">
-                <Icone nome="restart_alt" tamanho={20} /> Novo jogo
-              </button>
-            </div>
+                <button
+                  type="button"
+                  onClick={() => setConfirmandoNovo(true)}
+                  className="flex items-start gap-3 rounded-2xl border border-contorno-forte p-4 text-left transition hover:bg-sup-2"
+                >
+                  <Icone nome="restart_alt" tamanho={24} className="mt-0.5 text-texto-2" />
+                  <span>
+                    <span className="block font-semibold">Novo jogo</span>
+                    <span className="block text-sm text-texto-3">Reseta todas as suas escolhas</span>
+                  </span>
+                </button>
+              </div>
+            )}
+            {completo && !confirmandoNovo && (
+              <Link href={`/${modulo}/mata-mata`} className="botao botao-contorno mt-2">
+                <Icone nome="swords" tamanho={20} /> Jogar o mata-mata
+              </Link>
+            )}
           </div>
         )}
       </section>
