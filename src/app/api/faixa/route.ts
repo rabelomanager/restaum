@@ -9,6 +9,8 @@ import {
   buscarNaApple,
   FalhaBusca,
   limpar,
+  mesmoArtista,
+  notaDoTitulo,
   previasGuardadas,
   VAZIO,
   type Corpo,
@@ -57,8 +59,8 @@ async function previaInteira(url: string): Promise<boolean> {
   }
 }
 
-async function buscarDeezer(q: string): Promise<DeezerTrack | null> {
-  const r = await fetch(`https://api.deezer.com/search?limit=3&q=${encodeURIComponent(q)}`, {
+async function buscarDeezer(q: string): Promise<DeezerTrack[]> {
+  const r = await fetch(`https://api.deezer.com/search?limit=10&q=${encodeURIComponent(q)}`, {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(5000),
   });
@@ -66,22 +68,36 @@ async function buscarDeezer(q: string): Promise<DeezerTrack | null> {
   const j = (await r.json()) as { data?: DeezerTrack[]; error?: unknown };
   // O Deezer avisa excesso de chamadas com status 200 e { error } no corpo.
   if (j.error) throw new FalhaBusca("erro do Deezer");
-  // fica com o primeiro resultado que tenha a prévia inteira
-  for (const faixa of (j.data ?? []).filter((x) => x.preview)) if (await previaInteira(faixa.preview)) return faixa;
-  return null;
+  return (j.data ?? []).filter((x) => x.preview);
 }
 
-async function viaDeezer(m: Musica): Promise<Corpo> {
-  const t = limpar(m.titulo);
+const corpoDeezer = (faixa: DeezerTrack): Corpo => ({
+  capa: urlSegura(faixa.album.cover_big || faixa.album.cover_medium, HOSTS_DEEZER),
+  previa: urlSegura(faixa.preview, HOSTS_DEEZER),
+  link: urlSegura(faixa.link, HOSTS_DEEZER),
+});
+
+/**
+ * Procura no Deezer a gravação certa: mesmo artista, título com nota boa (sem "parte 2",
+ * remix, ao vivo...) e prévia inteira. Devolve também um palpite (o 1º do artista) para
+ * usar só se nenhuma fonte achar a certa.
+ */
+async function viaDeezer(m: Musica): Promise<{ achada: Corpo; palpite: DeezerTrack | null }> {
   const a = artistaPrincipal(m.artista);
-  const buscar = (q: string) => comRetentativa(() => buscarDeezer(q));
-  const faixa = (await buscar(`artist:"${a}" track:"${t}"`)) ?? (await buscar(`${t} ${a}`)) ?? (await buscar(t));
-  if (!faixa) return VAZIO;
-  return {
-    capa: urlSegura(faixa.album.cover_big || faixa.album.cover_medium, HOSTS_DEEZER),
-    previa: urlSegura(faixa.preview, HOSTS_DEEZER),
-    link: urlSegura(faixa.link, HOSTS_DEEZER),
-  };
+  const completo = m.titulo.replace(/["\\]/g, " ");
+  const curto = limpar(m.titulo);
+  const consultas = [`artist:"${a}" track:"${completo}"`, `artist:"${a}" track:"${curto}"`, `${curto} ${a}`];
+  let palpite: DeezerTrack | null = null;
+  for (const q of [...new Set(consultas)]) {
+    const doArtista = (await comRetentativa(() => buscarDeezer(q))).filter((x) => mesmoArtista(m.artista, x.artist.name));
+    palpite ??= doArtista[0] ?? null;
+    const boas = doArtista
+      .map((x) => ({ x, nota: notaDoTitulo(m.titulo, x.title) }))
+      .filter((p) => p.nota >= 40)
+      .sort((p, q2) => q2.nota - p.nota);
+    for (const { x } of boas) if (await previaInteira(x.preview)) return { achada: corpoDeezer(x), palpite };
+  }
+  return { achada: VAZIO, palpite };
 }
 
 export async function GET(req: Request) {
@@ -112,20 +128,24 @@ export async function GET(req: Request) {
   if (emCache && Date.now() - emCache.quando < VALIDADE)
     return Response.json(emCache.corpo, { headers: CABECALHOS_AO_VIVO });
 
+  // 1. Deezer, gravação certa; 2. Apple, gravação certa; 3. palpite do Deezer; 4. palpite da Apple
   let corpo: Corpo = VAZIO;
+  let palpite: DeezerTrack | null = null;
   let falhou = false;
   try {
-    corpo = await viaDeezer(musica);
+    ({ achada: corpo, palpite } = await viaDeezer(musica));
   } catch {
     falhou = true;
   }
   if (!corpo.previa) {
     try {
-      const apple = await comRetentativa(() => buscarNaApple(musica, false));
-      if (apple.previa) corpo = { capa: corpo.capa ?? apple.capa, previa: apple.previa, link: corpo.link ?? apple.link };
+      const certa = await comRetentativa(() => buscarNaApple(musica, true));
+      if (certa.previa) corpo = certa;
+      else if (palpite && (await previaInteira(palpite.preview))) corpo = corpoDeezer(palpite);
+      else corpo = await comRetentativa(() => buscarNaApple(musica, false));
       falhou = false;
     } catch {
-      /* fica com o que o Deezer trouxe */
+      if (palpite) corpo = corpoDeezer(palpite);
     }
   }
 

@@ -88,42 +88,86 @@ export function artistaPrincipal(a: string) {
   return limpar(a).split(/\s*(?:&|,| e | x | com )\s*/i)[0];
 }
 
-const normal = (s: string) =>
+export const normal = (s: string) =>
   s
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
 
+// Versões diferentes da gravação original (só contam se o título do catálogo não tiver a palavra).
+const VERSOES =
+  /\b(remix|mix|live|ao vivo|ac[uú]stic[oa]|acoustic|version|vers[aã]o|edit|instrumental|karaok[eê]|cover|demo|remaster(ed)?|radio|extended|reprise|sped up|slowed|playback)\b/gi;
+
+/**
+ * Nota de 0 a 100 de quanto o título encontrado é a música do catálogo.
+ * Evita pegar a "parte 2" (ex.: "Tô Feliz (Matei o Presidente) 2"), remix, ao vivo etc.
+ * 40 ou mais = aceitável.
+ */
+export function notaDoTitulo(original: string, encontrado: string): number {
+  const o = normal(original);
+  const c = normal(encontrado);
+  const oL = normal(limpar(original));
+  const cL = normal(limpar(encontrado));
+  let nota: number;
+  if (c === o) nota = 100;
+  else if (cL === oL || c === oL || cL === o) nota = 85;
+  else if (c.startsWith(o) || o.startsWith(c) || cL.startsWith(oL) || oL.startsWith(cL)) nota = 50;
+  else return 0;
+  const minusculo = original.toLowerCase();
+  const versoes = (encontrado.match(VERSOES) ?? []).filter((v) => !minusculo.includes(v.toLowerCase()));
+  nota -= 35 * versoes.length;
+  // número que a original não tem: "2", "Pt. 2", "Vol. 3"
+  const numerosO: string[] = original.match(/\d+/g) ?? [];
+  if ((encontrado.match(/\d+/g) ?? []).some((n) => !numerosO.includes(n))) nota -= 60;
+  return Math.max(0, nota);
+}
+
+/** O artista encontrado é o do catálogo? (compara o artista principal) */
+export function mesmoArtista(original: string, encontrado: string): boolean {
+  const a = normal(artistaPrincipal(original));
+  const e = normal(encontrado);
+  return Boolean(a) && (e.includes(a) || a.includes(e));
+}
+
 /**
  * Busca a música na Apple. `estrito`: só aceita o mesmo artista e título parecido
  * (para guardar); sem ele, aceita o melhor palpite (para tocar na hora).
  */
 export async function buscarNaApple(m: Pick<Musica, "titulo" | "artista" | "origem">, estrito: boolean): Promise<Corpo> {
+  return (await procurarNaApple(m, estrito)).corpo;
+}
+
+/** Igual a buscarNaApple, mas diz também o nome da faixa escolhida (para conferência). */
+export async function procurarNaApple(
+  m: Pick<Musica, "titulo" | "artista" | "origem">,
+  estrito: boolean,
+  pais: "BR" | "US" = m.origem === "brasil" ? "BR" : "US",
+): Promise<{ corpo: Corpo; nome: string | null }> {
   const a = artistaPrincipal(m.artista);
   const t = limpar(m.titulo);
-  const pais = m.origem === "brasil" ? "BR" : "US";
   const url =
     `https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${pais}` +
     `&term=${encodeURIComponent(`${a} ${t}`)}`;
   const r = await fetch(url, { signal: AbortSignal.timeout(5000) });
   if (r.status === 403 || r.status === 429) throw new FalhaBusca(`Apple HTTP ${r.status}`);
-  if (!r.ok) return VAZIO;
+  if (!r.ok) return { corpo: VAZIO, nome: null };
   const j = (await r.json()) as { results?: AppleTrack[] };
   const lista = (j.results ?? []).filter((x) => x.previewUrl);
-  const na = normal(a);
-  const nt = normal(t);
-  const doArtista = lista.filter((x) => normal(x.artistName).includes(na) || na.includes(normal(x.artistName)));
-  const mesmoTitulo = (x: AppleTrack) => {
-    const n = normal(limpar(x.trackName));
-    return n === nt || n.startsWith(nt) || nt.startsWith(n);
-  };
-  const faixa = doArtista.find(mesmoTitulo) ?? (estrito ? undefined : (doArtista[0] ?? lista[0]));
-  if (!faixa) return VAZIO;
+  const doArtista = lista.filter((x) => mesmoArtista(m.artista, x.artistName));
+  // a de melhor nota de título; sem nenhuma boa, só no modo solto fica com um palpite
+  const melhor = doArtista
+    .map((x) => ({ x, nota: notaDoTitulo(m.titulo, x.trackName) }))
+    .sort((p, q) => q.nota - p.nota)[0];
+  const faixa = melhor && melhor.nota >= 40 ? melhor.x : estrito ? undefined : (doArtista[0] ?? lista[0]);
+  if (!faixa) return { corpo: VAZIO, nome: null };
   return {
-    capa: urlSegura(faixa.artworkUrl100?.replace(/\/\d+x\d+bb\./, "/600x600bb."), HOSTS_APPLE),
-    previa: urlSegura(faixa.previewUrl, HOSTS_APPLE),
-    link: urlSegura(faixa.trackViewUrl, HOSTS_APPLE),
+    corpo: {
+      capa: urlSegura(faixa.artworkUrl100?.replace(/\/\d+x\d+bb\./, "/600x600bb."), HOSTS_APPLE),
+      previa: urlSegura(faixa.previewUrl, HOSTS_APPLE),
+      link: urlSegura(faixa.trackViewUrl, HOSTS_APPLE),
+    },
+    nome: `${faixa.trackName} - ${faixa.artistName}`,
   };
 }
 
