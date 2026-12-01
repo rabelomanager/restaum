@@ -5,6 +5,7 @@
 // Só aceita músicas do catálogo: o servidor monta a busca, então a rota não vira um proxy aberto.
 import { getMusica } from "@/lib/catalogo";
 import {
+  artistaParaBusca,
   artistaPrincipal,
   buscarNaApple,
   FalhaBusca,
@@ -83,10 +84,17 @@ const corpoDeezer = (faixa: DeezerTrack): Corpo => ({
  * usar só se nenhuma fonte achar a certa.
  */
 async function viaDeezer(m: Musica): Promise<{ achada: Corpo; palpite: DeezerTrack | null }> {
-  const a = artistaPrincipal(m.artista);
+  // crédito inteiro primeiro ("Jorge & Mateus"), depois só o principal (colaborações)
+  const a = artistaParaBusca(m.artista);
+  const p = artistaPrincipal(m.artista);
   const completo = m.titulo.replace(/["\\]/g, " ");
   const curto = limpar(m.titulo);
-  const consultas = [`artist:"${a}" track:"${completo}"`, `artist:"${a}" track:"${curto}"`, `${curto} ${a}`];
+  const consultas = [
+    `artist:"${a}" track:"${completo}"`,
+    `artist:"${a}" track:"${curto}"`,
+    `artist:"${p}" track:"${curto}"`,
+    `${curto} ${a}`,
+  ];
   let palpite: DeezerTrack | null = null;
   for (const q of [...new Set(consultas)]) {
     const doArtista = (await comRetentativa(() => buscarDeezer(q))).filter((x) => mesmoArtista(m.artista, x.artist.name));

@@ -125,9 +125,38 @@ export function notaDoTitulo(original: string, encontrado: string): number {
 
 /** O artista encontrado é o do catálogo? (compara o artista principal) */
 export function mesmoArtista(original: string, encontrado: string): boolean {
-  const a = normal(artistaPrincipal(original));
-  const e = normal(encontrado);
-  return Boolean(a) && (e.includes(a) || a.includes(e));
+  original = ajustarArtista(original);
+  encontrado = ajustarArtista(encontrado);
+  // nome inteiro (sem participações): "Jorge & Mateus" = "Jorge & Mateus", "Future feat. Drake" = "Future"
+  const o = normal(limpar(original));
+  const e = normal(limpar(encontrado));
+  if (!o || !e) return false;
+  if (o === e || e.includes(o)) return true;
+  // senão, todos os nomes do crédito menor têm que estar no outro:
+  // "Lady Gaga & Bruno Mars" x "Bruno Mars" bate; "Jorge & Mateus" x "Jorge Veiga" não;
+  // "Henrique & Juliano" x "Henrique e Diego" não.
+  const po = partesDoArtista(original);
+  const pe = partesDoArtista(encontrado);
+  const comuns = po.filter((p) => p.length >= 4 && pe.includes(p)).length;
+  return comuns > 0 && comuns >= Math.min(po.length, pe.length);
+}
+
+/** "The Black Eyed Peas" = "Black Eyed Peas"; "P!nk" = "Pink". */
+function ajustarArtista(a: string): string {
+  return a.replace(/!/g, "i").replace(/(^|[,&]\s*)the\s+/gi, "$1");
+}
+
+/** Nomes de um crédito: "Zé Neto & Cristiano, Anitta" -> ["zeneto", "cristiano", "anitta"]. */
+function partesDoArtista(a: string): string[] {
+  return limpar(a)
+    .split(/\s*(?:&|,|\/|\+| e | x | com | and | y )\s*/i)
+    .map(normal)
+    .filter(Boolean);
+}
+
+/** Nome do artista para buscar: o crédito inteiro, sem participações ("Jorge & Mateus"). */
+export function artistaParaBusca(a: string): string {
+  return limpar(a).replace(/["\\]/g, " ").trim();
 }
 
 /**
@@ -144,7 +173,7 @@ export async function procurarNaApple(
   estrito: boolean,
   pais: "BR" | "US" = m.origem === "brasil" ? "BR" : "US",
 ): Promise<{ corpo: Corpo; nome: string | null }> {
-  const a = artistaPrincipal(m.artista);
+  const a = artistaParaBusca(m.artista);
   const t = limpar(m.titulo);
   const url =
     `https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${pais}` +
