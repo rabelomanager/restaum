@@ -451,6 +451,12 @@
           "fonte": "Wikipédia (discografia)"
         },
         {
+          "title": "Nuvem de Lágrimas",
+          "artist": "Chitãozinho & Xororó",
+          "released": "1990",
+          "fonte": "catálogo / conhecimento"
+        },
+        {
           "title": "Nem Dormindo Consigo Te Esquecer",
           "artist": "Gian & Giovani",
           "released": "1990",
@@ -543,7 +549,7 @@
     "1992": {
       "songs": [
         {
-          "title": "No Dia em Que Eu Saí de Casa",
+          "title": "Coração Está em Pedaços",
           "artist": "Zezé Di Camargo & Luciano",
           "released": "1992",
           "fonte": "catálogo"
@@ -658,12 +664,6 @@
     },
     "1994": {
       "songs": [
-        {
-          "title": "Coração Está em Pedaços",
-          "artist": "Zezé Di Camargo & Luciano",
-          "released": "1994",
-          "fonte": "catálogo"
-        },
         {
           "title": "Tudo de Novo",
           "artist": "Zezé Di Camargo & Luciano",
@@ -1065,12 +1065,6 @@
           "fonte": "catálogo"
         },
         {
-          "title": "Pra Não Pensar em Você",
-          "artist": "Zezé Di Camargo & Luciano",
-          "released": "2001",
-          "fonte": "catálogo"
-        },
-        {
           "title": "Deslizes",
           "artist": "Chitãozinho & Xororó",
           "released": "2001",
@@ -1243,10 +1237,10 @@
     "2005": {
       "songs": [
         {
-          "title": "Você Vai Ver",
+          "title": "No Dia em Que Eu Saí de Casa",
           "artist": "Zezé Di Camargo & Luciano",
           "released": "2005",
-          "fonte": "catálogo / conhecimento"
+          "fonte": "catálogo"
         },
         {
           "title": "Choram as Rosas",

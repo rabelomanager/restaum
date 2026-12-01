@@ -1337,8 +1337,8 @@
       },
       {
         "title": "Nuvem de Lágrimas",
-        "artist": "Fafá de Belém",
-        "genre": "pop-br",
+        "artist": "Chitãozinho & Xororó",
+        "genre": "sertanejo",
         "released": "1990"
       }
     ]
@@ -1434,10 +1434,10 @@
         "released": "1992"
       },
       {
-        "title": "No Dia em Que Eu Saí de Casa",
+        "title": "Coração Está em Pedaços",
         "artist": "Zezé Di Camargo & Luciano",
         "genre": "sertanejo",
-        "released": "1992"
+        "released": "1992-06"
       },
       {
         "title": "Se...",
@@ -1580,9 +1580,9 @@
         "released": "1994"
       },
       {
-        "title": "Coração Está em Pedaços",
-        "artist": "Zezé Di Camargo & Luciano",
-        "genre": "sertanejo",
+        "title": "Me Leva",
+        "artist": "Latino",
+        "genre": "pop-br",
         "released": "1994"
       },
       {
@@ -1620,6 +1620,12 @@
         "released": "1995-06"
       },
       {
+        "title": "Você Vai Ver",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1995"
+      },
+      {
         "title": "Melô do Tchan",
         "artist": "Gera Samba",
         "genre": "axe",
@@ -1653,12 +1659,6 @@
         "title": "Mulheres",
         "artist": "Martinho da Vila",
         "genre": "samba",
-        "released": "1995"
-      },
-      {
-        "title": "Rap do Silva",
-        "artist": "Bob Rum",
-        "genre": "funk",
         "released": "1995"
       }
     ]
@@ -1830,6 +1830,12 @@
         "released": "1998"
       },
       {
+        "title": "Pra Não Pensar em Você",
+        "artist": "Zezé Di Camargo & Luciano",
+        "genre": "sertanejo",
+        "released": "1998"
+      },
+      {
         "title": "Ralando o Tchan (Dança do Ventre)",
         "artist": "É o Tchan",
         "genre": "axe",
@@ -1845,12 +1851,6 @@
         "title": "Ela Disse Adeus",
         "artist": "Os Paralamas do Sucesso",
         "genre": "rock-nacional",
-        "released": "1998"
-      },
-      {
-        "title": "Dança da Manivela",
-        "artist": "Asa de Águia",
-        "genre": "axe",
         "released": "1998"
       }
     ]
@@ -1934,6 +1934,12 @@
         "released": "2000"
       },
       {
+        "title": "Natasha",
+        "artist": "Capital Inicial",
+        "genre": "rock-nacional",
+        "released": "2000"
+      },
+      {
         "title": "Se Eu Não Te Amasse Tanto Assim",
         "artist": "Ivete Sangalo",
         "genre": "axe",
@@ -1973,12 +1979,6 @@
         "title": "Empurra-Empurra",
         "artist": "Ivete Sangalo",
         "genre": "axe",
-        "released": "2000"
-      },
-      {
-        "title": "Adoro Amar Você",
-        "artist": "Daniel",
-        "genre": "sertanejo",
         "released": "2000"
       }
     ]
@@ -2040,9 +2040,9 @@
         "released": "2001"
       },
       {
-        "title": "Pra Não Pensar em Você",
-        "artist": "Zezé Di Camargo & Luciano",
-        "genre": "sertanejo",
+        "title": "Cerol na Mão",
+        "artist": "Bonde do Tigrão",
+        "genre": "funk",
         "released": "2001"
       }
     ]
@@ -2080,8 +2080,8 @@
         "released": "2002"
       },
       {
-        "title": "Dias Atrás",
-        "artist": "CPM 22",
+        "title": "Epitáfio",
+        "artist": "Titãs",
         "genre": "rock-nacional",
         "released": "2002"
       },
@@ -2092,8 +2092,8 @@
         "released": "2002"
       },
       {
-        "title": "Natasha",
-        "artist": "Capital Inicial",
+        "title": "Papo Reto (Prazer É Sexo, o Resto É Negócio)",
+        "artist": "Charlie Brown Jr.",
         "genre": "rock-nacional",
         "released": "2002"
       },
@@ -2138,6 +2138,12 @@
         "released": "2003"
       },
       {
+        "title": "Máscara",
+        "artist": "Pitty",
+        "genre": "rock-nacional",
+        "released": "2003-03"
+      },
+      {
         "title": "Vou Deixar",
         "artist": "Skank",
         "genre": "rock-nacional",
@@ -2146,6 +2152,12 @@
       {
         "title": "Admirável Chip Novo",
         "artist": "Pitty",
+        "genre": "rock-nacional",
+        "released": "2003"
+      },
+      {
+        "title": "Dias Atrás",
+        "artist": "CPM 22",
         "genre": "rock-nacional",
         "released": "2003"
       },
@@ -2159,18 +2171,6 @@
         "title": "Encostar na Tua",
         "artist": "Ana Carolina",
         "genre": "mpb",
-        "released": "2003"
-      },
-      {
-        "title": "Do Seu Lado",
-        "artist": "Jota Quest",
-        "genre": "pop-br",
-        "released": "2003"
-      },
-      {
-        "title": "Qual É?",
-        "artist": "Marcelo D2",
-        "genre": "rap-br",
         "released": "2003"
       }
     ]
@@ -2214,10 +2214,10 @@
         "released": "2004"
       },
       {
-        "title": "Máscara",
+        "title": "Equalize",
         "artist": "Pitty",
         "genre": "rock-nacional",
-        "released": "2004"
+        "released": "2004-04"
       },
       {
         "title": "Por um Minuto",
@@ -2278,7 +2278,7 @@
         "released": "2005"
       },
       {
-        "title": "Você Vai Ver",
+        "title": "No Dia em Que Eu Saí de Casa",
         "artist": "Zezé Di Camargo & Luciano",
         "genre": "sertanejo",
         "released": "2005"
@@ -2418,9 +2418,9 @@
         "released": "2007"
       },
       {
-        "title": "Não Sei Viver Sem Ter Você",
-        "artist": "CPM 22",
-        "genre": "rock-nacional",
+        "title": "Mulher Brasileira (Toda Boa)",
+        "artist": "Psirico",
+        "genre": "axe",
         "released": "2007"
       },
       {
@@ -2744,10 +2744,10 @@
         "released": "2012"
       },
       {
-        "title": "Sorte Que Cê Beija Bem",
-        "artist": "Maria Cecília & Rodolfo",
-        "genre": "sertanejo",
-        "released": "2012"
+        "title": "Meiga e Abusada",
+        "artist": "Anitta",
+        "genre": "funk",
+        "released": "2012-07"
       }
     ]
   },
@@ -3040,6 +3040,12 @@
         "released": "2017"
       },
       {
+        "title": "Sorte Que Cê Beija Bem",
+        "artist": "Maiara & Maraisa",
+        "genre": "sertanejo",
+        "released": "2017-03"
+      },
+      {
         "title": "Que Tiro Foi Esse",
         "artist": "Jojo Todynho",
         "genre": "funk",
@@ -3061,12 +3067,6 @@
         "title": "O Grave Bater",
         "artist": "MC Kevinho",
         "genre": "funk",
-        "released": "2017"
-      },
-      {
-        "title": "Acordando o Prédio",
-        "artist": "Luan Santana",
-        "genre": "sertanejo",
         "released": "2017"
       }
     ]

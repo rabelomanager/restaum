@@ -1153,6 +1153,12 @@
           "fonte": "catálogo principal / conhecimento"
         },
         {
+          "title": "Natasha",
+          "artist": "Capital Inicial",
+          "released": "2000",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
           "title": "Três Lados",
           "artist": "Skank",
           "released": "2000",
@@ -1239,22 +1245,10 @@
     "2002": {
       "songs": [
         {
-          "title": "Dias Atrás",
-          "artist": "CPM 22",
-          "released": "2002",
-          "fonte": "catálogo principal / conhecimento"
-        },
-        {
           "title": "Epitáfio",
           "artist": "Titãs",
           "released": "2002",
           "fonte": "Wikipedia (singles)"
-        },
-        {
-          "title": "Natasha",
-          "artist": "Capital Inicial",
-          "released": "2002",
-          "fonte": "catálogo principal / conhecimento"
         },
         {
           "title": "Outro Lugar",
@@ -1302,6 +1296,12 @@
     },
     "2003": {
       "songs": [
+        {
+          "title": "Máscara",
+          "artist": "Pitty",
+          "released": "2003",
+          "fonte": "catálogo principal / conhecimento"
+        },
         {
           "title": "Admirável Chip Novo",
           "artist": "Pitty",
@@ -1360,12 +1360,6 @@
     },
     "2004": {
       "songs": [
-        {
-          "title": "Máscara",
-          "artist": "Pitty",
-          "released": "2004",
-          "fonte": "catálogo principal / conhecimento"
-        },
         {
           "title": "Quando o Sol Se For",
           "artist": "Detonautas Roque Clube",
@@ -1543,12 +1537,6 @@
         {
           "title": "Pela Última Vez",
           "artist": "NX Zero",
-          "released": "2007",
-          "fonte": "catálogo principal / conhecimento"
-        },
-        {
-          "title": "Não Sei Viver Sem Ter Você",
-          "artist": "CPM 22",
           "released": "2007",
           "fonte": "catálogo principal / conhecimento"
         },
