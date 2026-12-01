@@ -1,0 +1,828 @@
+{
+  "genero": "axe",
+  "origem": "brasil",
+  "anos": {
+    "1987": {
+      "songs": [
+        {
+          "title": "Faraó (Divindade do Egito)",
+          "artist": "Banda Mel",
+          "released": "1987",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Madagascar Olodum",
+          "artist": "Banda Reflexu's",
+          "released": "1987",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Roda",
+          "artist": "Sarajane",
+          "released": "1987",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Uma História de Ifá (Ejigbô)",
+          "artist": "Margareth Menezes",
+          "released": "1987",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Alfabeto do Negão",
+          "artist": "Banda Reflexu's",
+          "released": "1987",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "O Canto da Cidade",
+          "artist": "Daniela Mercury",
+          "released": "1992",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "O Mais Belo dos Belos",
+          "artist": "Daniela Mercury",
+          "released": "1992",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Batuque",
+          "artist": "Daniela Mercury",
+          "released": "1992",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Barracos (Escombros)",
+          "artist": "Netinho",
+          "released": "1992",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "É o Bicho",
+          "artist": "Ricardo Chaves",
+          "released": "1992",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Você Não Entende Nada / Cotidiano",
+          "artist": "Daniela Mercury",
+          "released": "1992",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Alô Paixão",
+          "artist": "Banda Eva",
+          "released": "1993",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Requebra",
+          "artist": "Olodum",
+          "released": "1993",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Meu Cabelo Duro É Assim",
+          "artist": "Chiclete com Banana",
+          "released": "1993",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Beija-Flor",
+          "artist": "Timbalada",
+          "released": "1993",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "A Vida É Festa",
+          "artist": "Banda Beijo",
+          "released": "1993",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Música de Rua",
+          "artist": "Daniela Mercury",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Cartão Postal",
+          "artist": "Olodum",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Menina",
+          "artist": "Netinho",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Pra Abalar",
+          "artist": "Banda Eva",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Por Amor ao Ilê",
+          "artist": "Daniela Mercury",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Menino do Pelô",
+          "artist": "Daniela Mercury",
+          "released": "1994",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Melô do Tchan",
+          "artist": "Gera Samba",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Xô Satanás",
+          "artist": "Asa de Águia",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Beijo na Boca",
+          "artist": "Netinho",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Me Abraça",
+          "artist": "Banda Eva",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Preciso de Você",
+          "artist": "Netinho",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tara",
+          "artist": "Cheiro de Amor",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "O Bicho Vai Pegar",
+          "artist": "Terra Samba",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Toneladas de Desejo",
+          "artist": "Timbalada",
+          "released": "1995",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Sempre Será",
+          "artist": "Araketu",
+          "released": "1995",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Segura o Tchan",
+          "artist": "É o Tchan",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Na Boquinha da Garrafa",
+          "artist": "Companhia do Pagode",
+          "released": "1996",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Milla",
+          "artist": "Netinho",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Beleza Rara",
+          "artist": "Banda Eva",
+          "released": "1996-06",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Dança da Cordinha",
+          "artist": "É o Tchan",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Vai Sacudir, Vai Abalar",
+          "artist": "Cheiro de Amor",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Dança do Bumbum",
+          "artist": "É o Tchan",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Nobre Vagabundo",
+          "artist": "Daniela Mercury",
+          "released": "1996",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Água Mineral",
+          "artist": "Timbalada",
+          "released": "1996",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Liberar Geral",
+          "artist": "Terra Samba",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Rapunzel",
+          "artist": "Daniela Mercury",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Levada Louca",
+          "artist": "Banda Eva",
+          "released": "1997",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Nega Vá",
+          "artist": "É o Tchan",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Vem Meu Amor",
+          "artist": "Banda Eva",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Pipoca",
+          "artist": "Araketu",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Fim de Semana",
+          "artist": "Netinho",
+          "released": "1997",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Latinha",
+          "artist": "Timbalada",
+          "released": "1997",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Eva",
+          "artist": "Banda Eva",
+          "released": "1997",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Ralando o Tchan (Dança do Ventre)",
+          "artist": "É o Tchan",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Mal Acostumado",
+          "artist": "Araketu",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Arerê",
+          "artist": "Banda Eva",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Nova Loira do Tchan",
+          "artist": "É o Tchan",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Aviãozinho",
+          "artist": "Cheiro de Amor",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Dança da Manivela",
+          "artist": "Asa de Águia",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tá na Cara",
+          "artist": "Araketu",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Dança da Sensual",
+          "artist": "Cheiro de Amor",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Carrinho de Mão",
+          "artist": "Terra Samba",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "De Ladinho",
+          "artist": "Banda Eva",
+          "released": "1998",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Xibom Bombom",
+          "artist": "As Meninas",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Vem Neném",
+          "artist": "Harmonia do Samba",
+          "released": "1999-09",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tá Tudo Bem",
+          "artist": "Ivete Sangalo",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Canibal",
+          "artist": "Ivete Sangalo",
+          "released": "1999",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Minha Razão de Viver",
+          "artist": "Araketu",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "O Pinto",
+          "artist": "Raça Pura",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Indecisão",
+          "artist": "Netinho",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Lamba Tchan",
+          "artist": "É o Tchan",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Dança do Vampiro",
+          "artist": "Asa de Águia",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Juliana",
+          "artist": "Raça Pura",
+          "released": "1999",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Se Eu Não Te Amasse Tanto Assim",
+          "artist": "Ivete Sangalo",
+          "released": "2000-05",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Face Oculta",
+          "artist": "Araketu",
+          "released": "2000",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Empurra-Empurra",
+          "artist": "Ivete Sangalo",
+          "released": "2000",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Banho de Chuveiro",
+          "artist": "Terra Samba",
+          "released": "2000",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tô na Rua",
+          "artist": "Ivete Sangalo",
+          "released": "2000",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Santa Helena",
+          "artist": "Daniela Mercury",
+          "released": "2000",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Nossa Paradinha",
+          "artist": "Harmonia do Samba",
+          "released": "2000",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Bate Lata",
+          "artist": "Banda Beijo",
+          "released": "2000",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Tic Bom",
+          "artist": "Bom Balanço",
+          "released": "2000",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Festa",
+          "artist": "Ivete Sangalo",
+          "released": "2001-12",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Explosão",
+          "artist": "Tchakabum",
+          "released": "2001",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Onda Onda (Olha a Onda)",
+          "artist": "Tchakabum",
+          "released": "2001",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Dandalunda",
+          "artist": "Margareth Menezes",
+          "released": "2001",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Acabou",
+          "artist": "Jammil e Uma Noites",
+          "released": "2001",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Bug Bug Bye Bye",
+          "artist": "Ivete Sangalo",
+          "released": "2001",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Voa Voa",
+          "artist": "Chiclete com Banana",
+          "released": "2002",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Cai Fora",
+          "artist": "Babado Novo",
+          "released": "2002",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Mutante",
+          "artist": "Daniela Mercury",
+          "released": "2002",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Amor Perfeito",
+          "artist": "Babado Novo",
+          "released": "2002",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Penso",
+          "artist": "Ivete Sangalo",
+          "released": "2002",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Flor do Reggae",
+          "artist": "Ivete Sangalo",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Faz Tempo",
+          "artist": "Ivete Sangalo",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Céu da Boca",
+          "artist": "Ivete Sangalo & Gilberto Gil",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Me Chama de Amor",
+          "artist": "Babado Novo",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Doce Desejo",
+          "artist": "Babado Novo",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "100% Você",
+          "artist": "Chiclete com Banana",
+          "released": "2004",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Deixo",
+          "artist": "Ivete Sangalo",
+          "released": "2007",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Berimbau Metalizado",
+          "artist": "Ivete Sangalo",
+          "released": "2007-12",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Não Precisa Mudar",
+          "artist": "Ivete Sangalo & Saulo Fernandes",
+          "released": "2007",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Completo",
+          "artist": "Ivete Sangalo",
+          "released": "2007",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Colorir Papel",
+          "artist": "Jammil e Uma Noites",
+          "released": "2007",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Mulher Brasileira (Toda Boa)",
+          "artist": "Psirico",
+          "released": "2007",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Tchau, I Have to Go Now",
+          "artist": "Jammil e Uma Noites",
+          "released": "2007",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Contregum",
+          "artist": "Psirico",
+          "released": "2007",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Cadê Dalila",
+          "artist": "Ivete Sangalo",
+          "released": "2009",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Rebolation",
+          "artist": "Parangolé",
+          "released": "2009",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Agora Eu Já Sei",
+          "artist": "Ivete Sangalo",
+          "released": "2009",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Na Base do Beijo",
+          "artist": "Ivete Sangalo",
+          "released": "2009",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "As Máscaras",
+          "artist": "Claudia Leitte",
+          "released": "2009",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Desejo de Amar",
+          "artist": "Ivete Sangalo",
+          "released": "2011",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Ela É Total Flex",
+          "artist": "Alexandre Peixe",
+          "released": "2011",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Circulou",
+          "artist": "Banda Eva",
+          "released": "2011",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Eu Nunca Amei Alguém Como Eu Te Amei",
+          "artist": "Ivete Sangalo",
+          "released": "2011",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Qui Belê",
+          "artist": "Ivete Sangalo",
+          "released": "2011",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Dia da Farra e do Beijo",
+          "artist": "Claudia Leitte",
+          "released": "2011",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Lepo Lepo",
+          "artist": "Psirico",
+          "released": "2013",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tempo de Alegria",
+          "artist": "Ivete Sangalo",
+          "released": "2013",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Dançando",
+          "artist": "Ivete Sangalo",
+          "released": "2013",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Amor Que Não Sai",
+          "artist": "Ivete Sangalo",
+          "released": "2013",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Tarraxinha",
+          "artist": "Claudia Leitte",
+          "released": "2013",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "Raiz de Todo Bem",
+          "artist": "Saulo",
+          "released": "2013",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Cama Repetida",
+          "artist": "Léo Santana",
+          "released": "2023-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Posturado e Calmo",
+          "artist": "Léo Santana",
+          "released": "2023-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Perna Bamba",
+          "artist": "Parangolé",
+          "released": "2023-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Macetando",
+          "artist": "Ivete Sangalo & Ludmilla",
+          "released": "2023-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Cria da Ivete",
+          "artist": "Ivete Sangalo",
+          "released": "2023-01",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    }
+  }
+}

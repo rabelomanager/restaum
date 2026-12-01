@@ -1,0 +1,3174 @@
+{
+  "genero": "rock",
+  "origem": "internacional",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Let It Be",
+          "artist": "The Beatles",
+          "released": "1970-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lola",
+          "artist": "The Kinks",
+          "released": "1970-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All Right Now",
+          "artist": "Free",
+          "released": "1970-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "American Woman",
+          "artist": "The Guess Who",
+          "released": "1970-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Up Around the Bend",
+          "artist": "Creedence Clearwater Revival",
+          "released": "1970-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lookin' Out My Back Door",
+          "artist": "Creedence Clearwater Revival",
+          "released": "1970-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Sweet Lord",
+          "artist": "George Harrison",
+          "released": "1970-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Instant Karma!",
+          "artist": "John Lennon",
+          "released": "1970-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Black Magic Woman",
+          "artist": "Santana",
+          "released": "1970-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Long and Winding Road",
+          "artist": "The Beatles",
+          "released": "1970-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Imagine",
+          "artist": "John Lennon",
+          "released": "1971-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stairway to Heaven",
+          "artist": "Led Zeppelin",
+          "released": "1971-11",
+          "fonte": "album track (nunca single) / Spotify"
+        },
+        {
+          "title": "Have You Ever Seen the Rain",
+          "artist": "Creedence Clearwater Revival",
+          "released": "1971-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Riders on the Storm",
+          "artist": "The Doors",
+          "released": "1971-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Baba O'Riley",
+          "artist": "The Who",
+          "released": "1971-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Brown Sugar",
+          "artist": "The Rolling Stones",
+          "released": "1971-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Layla",
+          "artist": "Derek and the Dominos",
+          "released": "1971-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Maggie May",
+          "artist": "Rod Stewart",
+          "released": "1971-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Joy to the World",
+          "artist": "Three Dog Night",
+          "released": "1971-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Won't Get Fooled Again",
+          "artist": "The Who",
+          "released": "1971-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Rocket Man",
+          "artist": "Elton John",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tiny Dancer",
+          "artist": "Elton John",
+          "released": "1972-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crocodile Rock",
+          "artist": "Elton John",
+          "released": "1972-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Starman",
+          "artist": "David Bowie",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Changes",
+          "artist": "David Bowie",
+          "released": "1972-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tumbling Dice",
+          "artist": "The Rolling Stones",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "School's Out",
+          "artist": "Alice Cooper",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Listen to the Music",
+          "artist": "The Doobie Brothers",
+          "released": "1972-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Roundabout",
+          "artist": "Yes",
+          "released": "1972-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock and Roll",
+          "artist": "Led Zeppelin",
+          "released": "1972-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Money",
+          "artist": "Pink Floyd",
+          "released": "1973-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Live and Let Die",
+          "artist": "Paul McCartney & Wings",
+          "released": "1973-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dream On",
+          "artist": "Aerosmith",
+          "released": "1973-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Simple Man",
+          "artist": "Lynyrd Skynyrd",
+          "released": "1973-08",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Smoke on the Water",
+          "artist": "Deep Purple",
+          "released": "1973-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Goodbye Yellow Brick Road",
+          "artist": "Elton John",
+          "released": "1973-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Life on Mars?",
+          "artist": "David Bowie",
+          "released": "1973-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Joker",
+          "artist": "Steve Miller Band",
+          "released": "1973-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Angie",
+          "artist": "The Rolling Stones",
+          "released": "1973-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Love",
+          "artist": "Paul McCartney & Wings",
+          "released": "1973-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Sweet Home Alabama",
+          "artist": "Lynyrd Skynyrd",
+          "released": "1974-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Free Bird",
+          "artist": "Lynyrd Skynyrd",
+          "released": "1974-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Killer Queen",
+          "artist": "Queen",
+          "released": "1974-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bennie and the Jets",
+          "artist": "Elton John",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Come and Get Your Love",
+          "artist": "Redbone",
+          "released": "1974-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rebel Rebel",
+          "artist": "David Bowie",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Band on the Run",
+          "artist": "Paul McCartney & Wings",
+          "released": "1974-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Shot the Sheriff",
+          "artist": "Eric Clapton",
+          "released": "1974-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Takin' Care of Business",
+          "artist": "Bachman-Turner Overdrive",
+          "released": "1974-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Loco-Motion",
+          "artist": "Grand Funk",
+          "released": "1974-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "released": "1975-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wish You Were Here",
+          "artist": "Pink Floyd",
+          "released": "1975-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Landslide",
+          "artist": "Fleetwood Mac",
+          "released": "1975-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Born to Run",
+          "artist": "Bruce Springsteen",
+          "released": "1975-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sweet Emotion",
+          "artist": "Aerosmith",
+          "released": "1975-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kashmir",
+          "artist": "Led Zeppelin",
+          "released": "1975-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Fame",
+          "artist": "David Bowie",
+          "released": "1975-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Walk This Way",
+          "artist": "Aerosmith",
+          "released": "1975-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One of These Nights",
+          "artist": "Eagles",
+          "released": "1975-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Philadelphia Freedom",
+          "artist": "Elton John",
+          "released": "1975-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Somebody to Love",
+          "artist": "Queen",
+          "released": "1976-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "More Than a Feeling",
+          "artist": "Boston",
+          "released": "1976-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Go Your Own Way",
+          "artist": "Fleetwood Mac",
+          "released": "1976-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "(Don't Fear) The Reaper",
+          "artist": "Blue Öyster Cult",
+          "released": "1976-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rhiannon",
+          "artist": "Fleetwood Mac",
+          "released": "1976-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You're My Best Friend",
+          "artist": "Queen",
+          "released": "1976-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Carry On Wayward Son",
+          "artist": "Kansas",
+          "released": "1976-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Boys Are Back in Town",
+          "artist": "Thin Lizzy",
+          "released": "1976-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Silly Love Songs",
+          "artist": "Wings",
+          "released": "1976-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tonight's the Night (Gonna Be Alright)",
+          "artist": "Rod Stewart",
+          "released": "1976-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Hotel California",
+          "artist": "Eagles",
+          "released": "1977-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dreams",
+          "artist": "Fleetwood Mac",
+          "released": "1977-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "We Will Rock You",
+          "artist": "Queen",
+          "released": "1977-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "We Are the Champions",
+          "artist": "Queen",
+          "released": "1977-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Chain",
+          "artist": "Fleetwood Mac",
+          "released": "1977-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Heroes",
+          "artist": "David Bowie",
+          "released": "1977-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Barracuda",
+          "artist": "Heart",
+          "released": "1977-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Stop",
+          "artist": "Fleetwood Mac",
+          "released": "1977-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cold as Ice",
+          "artist": "Foreigner",
+          "released": "1977-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "God Save the Queen",
+          "artist": "Sex Pistols",
+          "released": "1977-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Mr. Blue Sky",
+          "artist": "Electric Light Orchestra",
+          "released": "1978-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sultans of Swing",
+          "artist": "Dire Straits",
+          "released": "1978-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Roxanne",
+          "artist": "The Police",
+          "released": "1978-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hold the Line",
+          "artist": "Toto",
+          "released": "1978-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fat Bottomed Girls",
+          "artist": "Queen",
+          "released": "1978-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Baker Street",
+          "artist": "Gerry Rafferty",
+          "released": "1978-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dust in the Wind",
+          "artist": "Kansas",
+          "released": "1978-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hot Blooded",
+          "artist": "Foreigner",
+          "released": "1978-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Just What I Needed",
+          "artist": "The Cars",
+          "released": "1978-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Werewolves of London",
+          "artist": "Warren Zevon",
+          "released": "1978-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Another Brick in the Wall, Part 2",
+          "artist": "Pink Floyd",
+          "released": "1979-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Stop Me Now",
+          "artist": "Queen",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crazy Little Thing Called Love",
+          "artist": "Queen",
+          "released": "1979-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Sharona",
+          "artist": "The Knack",
+          "released": "1979-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heart of Glass",
+          "artist": "Blondie",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "London Calling",
+          "artist": "The Clash",
+          "released": "1979-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Message in a Bottle",
+          "artist": "The Police",
+          "released": "1979-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One Way or Another",
+          "artist": "Blondie",
+          "released": "1979-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hey You",
+          "artist": "Pink Floyd",
+          "released": "1979-11",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "What a Fool Believes",
+          "artist": "The Doobie Brothers",
+          "released": "1979-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Another One Bites the Dust",
+          "artist": "Queen",
+          "released": "1980-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Call Me",
+          "artist": "Blondie",
+          "released": "1980-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Comfortably Numb",
+          "artist": "Pink Floyd",
+          "released": "1980-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hit Me with Your Best Shot",
+          "artist": "Pat Benatar",
+          "released": "1980-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Will Tear Us Apart",
+          "artist": "Joy Division",
+          "released": "1980-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "(Just Like) Starting Over",
+          "artist": "John Lennon",
+          "released": "1980-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Whip It",
+          "artist": "Devo",
+          "released": "1980-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Refugee",
+          "artist": "Tom Petty and the Heartbreakers",
+          "released": "1980-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ashes to Ashes",
+          "artist": "David Bowie",
+          "released": "1980-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Keep On Loving You",
+          "artist": "REO Speedwagon",
+          "released": "1980-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Don't Stop Believin'",
+          "artist": "Journey",
+          "released": "1981-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Under Pressure",
+          "artist": "Queen & David Bowie",
+          "released": "1981-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jessie's Girl",
+          "artist": "Rick Springfield",
+          "released": "1981-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Down Under",
+          "artist": "Men at Work",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Centerfold",
+          "artist": "The J. Geils Band",
+          "released": "1981-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Start Me Up",
+          "artist": "The Rolling Stones",
+          "released": "1981-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tom Sawyer",
+          "artist": "Rush",
+          "released": "1981-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Once in a Lifetime",
+          "artist": "Talking Heads",
+          "released": "1981-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Waiting for a Girl Like You",
+          "artist": "Foreigner",
+          "released": "1981-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Our Lips Are Sealed",
+          "artist": "The Go-Go's",
+          "released": "1981-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Africa",
+          "artist": "Toto",
+          "released": "1982-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Eye of the Tiger",
+          "artist": "Survivor",
+          "released": "1982-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Should I Stay or Should I Go",
+          "artist": "The Clash",
+          "released": "1982-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Love Rock 'n' Roll",
+          "artist": "Joan Jett & the Blackhearts",
+          "released": "1982-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jack & Diane",
+          "artist": "John Mellencamp",
+          "released": "1982-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rosanna",
+          "artist": "Toto",
+          "released": "1982-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Abracadabra",
+          "artist": "Steve Miller Band",
+          "released": "1982-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock the Casbah",
+          "artist": "The Clash",
+          "released": "1982-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Come On Eileen",
+          "artist": "Dexys Midnight Runners",
+          "released": "1982-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Open Arms",
+          "artist": "Journey",
+          "released": "1982-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Every Breath You Take",
+          "artist": "The Police",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Total Eclipse of the Heart",
+          "artist": "Bonnie Tyler",
+          "released": "1983-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jump",
+          "artist": "Van Halen",
+          "released": "1983-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Separate Ways (Worlds Apart)",
+          "artist": "Journey",
+          "released": "1983-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Owner of a Lonely Heart",
+          "artist": "Yes",
+          "released": "1983-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sharp Dressed Man",
+          "artist": "ZZ Top",
+          "released": "1983-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Faithfully",
+          "artist": "Journey",
+          "released": "1983-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Burning Down the House",
+          "artist": "Talking Heads",
+          "released": "1983-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "This Charming Man",
+          "artist": "The Smiths",
+          "released": "1983-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Uptown Girl",
+          "artist": "Billy Joel",
+          "released": "1983-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Dancing in the Dark",
+          "artist": "Bruce Springsteen",
+          "released": "1984-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Want to Break Free",
+          "artist": "Queen",
+          "released": "1984-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Radio Ga Ga",
+          "artist": "Queen",
+          "released": "1984-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pride (In the Name of Love)",
+          "artist": "U2",
+          "released": "1984-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Born in the U.S.A.",
+          "artist": "Bruce Springsteen",
+          "released": "1984-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Boys of Summer",
+          "artist": "Don Henley",
+          "released": "1984-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Panama",
+          "artist": "Van Halen",
+          "released": "1984-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Want to Know What Love Is",
+          "artist": "Foreigner",
+          "released": "1984-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Footloose",
+          "artist": "Kenny Loggins",
+          "released": "1984-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Missing You",
+          "artist": "John Waite",
+          "released": "1984-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Summer of '69",
+          "artist": "Bryan Adams",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Money for Nothing",
+          "artist": "Dire Straits",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't You (Forget About Me)",
+          "artist": "Simple Minds",
+          "released": "1985-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Power of Love",
+          "artist": "Huey Lewis and the News",
+          "released": "1985-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heaven",
+          "artist": "Bryan Adams",
+          "released": "1985-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Walk of Life",
+          "artist": "Dire Straits",
+          "released": "1985-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Glory Days",
+          "artist": "Bruce Springsteen",
+          "released": "1985-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "We Built This City",
+          "artist": "Starship",
+          "released": "1985-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Broken Wings",
+          "artist": "Mr. Mister",
+          "released": "1985-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "In Between Days",
+          "artist": "The Cure",
+          "released": "1985-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Livin' on a Prayer",
+          "artist": "Bon Jovi",
+          "released": "1986-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Give Love a Bad Name",
+          "artist": "Bon Jovi",
+          "released": "1986-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Final Countdown",
+          "artist": "Europe",
+          "released": "1986-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Your Love",
+          "artist": "The Outfield",
+          "released": "1986-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Dream It's Over",
+          "artist": "Crowded House",
+          "released": "1986-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Addicted to Love",
+          "artist": "Robert Palmer",
+          "released": "1986-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sledgehammer",
+          "artist": "Peter Gabriel",
+          "released": "1986-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Danger Zone",
+          "artist": "Kenny Loggins",
+          "released": "1986-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Way It Is",
+          "artist": "Bruce Hornsby & the Range",
+          "released": "1986-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hip to Be Square",
+          "artist": "Huey Lewis and the News",
+          "released": "1986-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Sweet Child o' Mine",
+          "artist": "Guns N' Roses",
+          "released": "1987-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "With or Without You",
+          "artist": "U2",
+          "released": "1987-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Welcome to the Jungle",
+          "artist": "Guns N' Roses",
+          "released": "1987-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Here I Go Again",
+          "artist": "Whitesnake",
+          "released": "1987-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Just Like Heaven",
+          "artist": "The Cure",
+          "released": "1987-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Still Haven't Found What I'm Looking For",
+          "artist": "U2",
+          "released": "1987-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Everywhere",
+          "artist": "Fleetwood Mac",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Alone",
+          "artist": "Heart",
+          "released": "1987-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Need You Tonight",
+          "artist": "INXS",
+          "released": "1987-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Where the Streets Have No Name",
+          "artist": "U2",
+          "released": "1987-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Paradise City",
+          "artist": "Guns N' Roses",
+          "released": "1988-11",
+          "fonte": "Wikipedia (verificado) / Spotify"
+        },
+        {
+          "title": "Every Rose Has Its Thorn",
+          "artist": "Poison",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Where Is My Mind?",
+          "artist": "Pixies",
+          "released": "1988-03",
+          "fonte": "album track (nunca single) / Spotify"
+        },
+        {
+          "title": "Bad Medicine",
+          "artist": "Bon Jovi",
+          "released": "1988-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Desire",
+          "artist": "U2",
+          "released": "1988-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "There She Goes",
+          "artist": "The La's",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nothin' But a Good Time",
+          "artist": "Poison",
+          "released": "1988-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Handle with Care",
+          "artist": "Traveling Wilburys",
+          "released": "1988-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Devil Inside",
+          "artist": "INXS",
+          "released": "1988-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Angel",
+          "artist": "Aerosmith",
+          "released": "1988-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Free Fallin'",
+          "artist": "Tom Petty",
+          "released": "1989-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Patience",
+          "artist": "Guns N' Roses",
+          "released": "1989-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Shack",
+          "artist": "The B-52's",
+          "released": "1989-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wicked Game",
+          "artist": "Chris Isaak",
+          "released": "1989-07",
+          "fonte": "Wikipedia (verificado) / Spotify"
+        },
+        {
+          "title": "I Won't Back Down",
+          "artist": "Tom Petty",
+          "released": "1989-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Here Comes Your Man",
+          "artist": "Pixies",
+          "released": "1989-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lovesong",
+          "artist": "The Cure",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "We Didn't Start the Fire",
+          "artist": "Billy Joel",
+          "released": "1989-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Love in an Elevator",
+          "artist": "Aerosmith",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Janie's Got a Gun",
+          "artist": "Aerosmith",
+          "released": "1989-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Pictures of You",
+          "artist": "The Cure",
+          "released": "1990-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Epic",
+          "artist": "Faith No More",
+          "released": "1990-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Blaze of Glory",
+          "artist": "Jon Bon Jovi",
+          "released": "1990-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cradle of Love",
+          "artist": "Billy Idol",
+          "released": "1990-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Unskinny Bop",
+          "artist": "Poison",
+          "released": "1990-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Right Here, Right Now",
+          "artist": "Jesus Jones",
+          "released": "1990-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Joey",
+          "artist": "Concrete Blonde",
+          "released": "1990-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Only One I Know",
+          "artist": "The Charlatans",
+          "released": "1990-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Smells Like Teen Spirit",
+          "artist": "Nirvana",
+          "released": "1991-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Losing My Religion",
+          "artist": "R.E.M.",
+          "released": "1991-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "More Than Words",
+          "artist": "Extreme",
+          "released": "1991-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "(Everything I Do) I Do It for You",
+          "artist": "Bryan Adams",
+          "released": "1991-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wind of Change",
+          "artist": "Scorpions",
+          "released": "1991-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Show Must Go On",
+          "artist": "Queen",
+          "released": "1991-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Alive",
+          "artist": "Pearl Jam",
+          "released": "1991-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Cry",
+          "artist": "Guns N' Roses",
+          "released": "1991-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Give It Away",
+          "artist": "Red Hot Chili Peppers",
+          "released": "1991-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Could Be Mine",
+          "artist": "Guns N' Roses",
+          "released": "1991-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Under the Bridge",
+          "artist": "Red Hot Chili Peppers",
+          "released": "1992-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "November Rain",
+          "artist": "Guns N' Roses",
+          "released": "1992-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Creep",
+          "artist": "Radiohead",
+          "released": "1992-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Come as You Are",
+          "artist": "Nirvana",
+          "released": "1992-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tears in Heaven",
+          "artist": "Eric Clapton",
+          "released": "1992-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One",
+          "artist": "U2",
+          "released": "1992-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lithium",
+          "artist": "Nirvana",
+          "released": "1992-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Jeremy",
+          "artist": "Pearl Jam",
+          "released": "1992-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Even Flow",
+          "artist": "Pearl Jam",
+          "released": "1992-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Friday I'm in Love",
+          "artist": "The Cure",
+          "released": "1992-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "What's Up?",
+          "artist": "4 Non Blondes",
+          "released": "1993-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Linger",
+          "artist": "The Cranberries",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Everybody Hurts",
+          "artist": "R.E.M.",
+          "released": "1993-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heart-Shaped Box",
+          "artist": "Nirvana",
+          "released": "1993-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cryin'",
+          "artist": "Aerosmith",
+          "released": "1993-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Loser",
+          "artist": "Beck",
+          "released": "1993-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Today",
+          "artist": "The Smashing Pumpkins",
+          "released": "1993-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Plush",
+          "artist": "Stone Temple Pilots",
+          "released": "1993-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Runaway Train",
+          "artist": "Soul Asylum",
+          "released": "1993-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rooster",
+          "artist": "Alice in Chains",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Zombie",
+          "artist": "The Cranberries",
+          "released": "1994-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Black Hole Sun",
+          "artist": "Soundgarden",
+          "released": "1994-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Basket Case",
+          "artist": "Green Day",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Longview",
+          "artist": "Green Day",
+          "released": "1994-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Buddy Holly",
+          "artist": "Weezer",
+          "released": "1994-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Self Esteem",
+          "artist": "The Offspring",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Live Forever",
+          "artist": "Oasis",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Interstate Love Song",
+          "artist": "Stone Temple Pilots",
+          "released": "1994-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crazy",
+          "artist": "Aerosmith",
+          "released": "1994-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Girls & Boys",
+          "artist": "Blur",
+          "released": "1994-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Wonderwall",
+          "artist": "Oasis",
+          "released": "1995-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Oughta Know",
+          "artist": "Alanis Morissette",
+          "released": "1995-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bullet with Butterfly Wings",
+          "artist": "The Smashing Pumpkins",
+          "released": "1995-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Say It Ain't So",
+          "artist": "Weezer",
+          "released": "1995-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "When I Come Around",
+          "artist": "Green Day",
+          "released": "1995-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fake Plastic Trees",
+          "artist": "Radiohead",
+          "released": "1995-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "High and Dry",
+          "artist": "Radiohead",
+          "released": "1995-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Just a Girl",
+          "artist": "No Doubt",
+          "released": "1995-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Glycerine",
+          "artist": "Bush",
+          "released": "1995-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Name",
+          "artist": "Goo Goo Dolls",
+          "released": "1995-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Don't Look Back in Anger",
+          "artist": "Oasis",
+          "released": "1996-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Speak",
+          "artist": "No Doubt",
+          "released": "1996-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ironic",
+          "artist": "Alanis Morissette",
+          "released": "1996-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "1979",
+          "artist": "The Smashing Pumpkins",
+          "released": "1996-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Champagne Supernova",
+          "artist": "Oasis",
+          "released": "1996-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tonight, Tonight",
+          "artist": "The Smashing Pumpkins",
+          "released": "1996-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "What I Got",
+          "artist": "Sublime",
+          "released": "1996-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Spiderwebs",
+          "artist": "No Doubt",
+          "released": "1996-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Where It's At",
+          "artist": "Beck",
+          "released": "1996-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Freshmen",
+          "artist": "The Verve Pipe",
+          "released": "1996-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Everlong",
+          "artist": "Foo Fighters",
+          "released": "1997-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bitter Sweet Symphony",
+          "artist": "The Verve",
+          "released": "1997-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Song 2",
+          "artist": "Blur",
+          "released": "1997-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Karma Police",
+          "artist": "Radiohead",
+          "released": "1997-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Paranoid Android",
+          "artist": "Radiohead",
+          "released": "1997-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Semi-Charmed Life",
+          "artist": "Third Eye Blind",
+          "released": "1997-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Good Riddance (Time of Your Life)",
+          "artist": "Green Day",
+          "released": "1997-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Santeria",
+          "artist": "Sublime",
+          "released": "1997-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tubthumping",
+          "artist": "Chumbawamba",
+          "released": "1997-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Push",
+          "artist": "Matchbox Twenty",
+          "released": "1997-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "I Don't Want to Miss a Thing",
+          "artist": "Aerosmith",
+          "released": "1998-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Iris",
+          "artist": "Goo Goo Dolls",
+          "released": "1998-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No Surprises",
+          "artist": "Radiohead",
+          "released": "1998-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Hero",
+          "artist": "Foo Fighters",
+          "released": "1998-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Pretty Fly (for a White Guy)",
+          "artist": "The Offspring",
+          "released": "1998-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Slide",
+          "artist": "Goo Goo Dolls",
+          "released": "1998-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Closing Time",
+          "artist": "Semisonic",
+          "released": "1998-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One Week",
+          "artist": "Barenaked Ladies",
+          "released": "1998-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fly Away",
+          "artist": "Lenny Kravitz",
+          "released": "1998-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Way",
+          "artist": "Fastball",
+          "released": "1998-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Smooth",
+          "artist": "Santana feat. Rob Thomas",
+          "released": "1999-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All Star",
+          "artist": "Smash Mouth",
+          "released": "1999-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Scar Tissue",
+          "artist": "Red Hot Chili Peppers",
+          "released": "1999-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Learn to Fly",
+          "artist": "Foo Fighters",
+          "released": "1999-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Higher",
+          "artist": "Creed",
+          "released": "1999-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Every Morning",
+          "artist": "Sugar Ray",
+          "released": "1999-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "What's My Age Again?",
+          "artist": "Blink-182",
+          "released": "1999-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Kids Aren't Alright",
+          "artist": "The Offspring",
+          "released": "1999-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Everything You Want",
+          "artist": "Vertical Horizon",
+          "released": "1999-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Own Worst Enemy",
+          "artist": "Lit",
+          "released": "1999-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Yellow",
+          "artist": "Coldplay",
+          "released": "2000-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "It's My Life",
+          "artist": "Bon Jovi",
+          "released": "2000-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kryptonite",
+          "artist": "3 Doors Down",
+          "released": "2000-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Californication",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2000-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Otherside",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2000-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All the Small Things",
+          "artist": "Blink-182",
+          "released": "2000-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Beautiful Day",
+          "artist": "U2",
+          "released": "2000-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hanging by a Moment",
+          "artist": "Lifehouse",
+          "released": "2000-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Drive",
+          "artist": "Incubus",
+          "released": "2000-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "With Arms Wide Open",
+          "artist": "Creed",
+          "released": "2000-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "How You Remind Me",
+          "artist": "Nickelback",
+          "released": "2001-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Drops of Jupiter (Tell Me)",
+          "artist": "Train",
+          "released": "2001-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wherever You Will Go",
+          "artist": "The Calling",
+          "released": "2001-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Last Nite",
+          "artist": "The Strokes",
+          "released": "2001-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "It's Been Awhile",
+          "artist": "Staind",
+          "released": "2001-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Middle",
+          "artist": "Jimmy Eat World",
+          "released": "2001-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fat Lip",
+          "artist": "Sum 41",
+          "released": "2001-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Smooth Criminal",
+          "artist": "Alien Ant Farm",
+          "released": "2001-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Plug In Baby",
+          "artist": "Muse",
+          "released": "2001-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Superman (It's Not Easy)",
+          "artist": "Five for Fighting",
+          "released": "2001-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "The Scientist",
+          "artist": "Coldplay",
+          "released": "2002-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "In My Place",
+          "artist": "Coldplay",
+          "released": "2002-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "By the Way",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2002-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "When I'm Gone",
+          "artist": "3 Doors Down",
+          "released": "2002-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hero",
+          "artist": "Chad Kroeger feat. Josey Scott",
+          "released": "2002-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "All My Life",
+          "artist": "Foo Fighters",
+          "released": "2002-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fell in Love with a Girl",
+          "artist": "The White Stripes",
+          "released": "2002-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cochise",
+          "artist": "Audioslave",
+          "released": "2002-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Too Bad",
+          "artist": "Nickelback",
+          "released": "2002-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Running Away",
+          "artist": "Hoobastank",
+          "released": "2002-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Mr. Brightside",
+          "artist": "The Killers",
+          "released": "2003-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Seven Nation Army",
+          "artist": "The White Stripes",
+          "released": "2003-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Clocks",
+          "artist": "Coldplay",
+          "released": "2003-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Can't Stop",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2003-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Times Like These",
+          "artist": "Foo Fighters",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Like a Stone",
+          "artist": "Audioslave",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Here Without You",
+          "artist": "3 Doors Down",
+          "released": "2003-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Someday",
+          "artist": "Nickelback",
+          "released": "2003-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Time Is Running Out",
+          "artist": "Muse",
+          "released": "2003-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hysteria",
+          "artist": "Muse",
+          "released": "2003-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Boulevard of Broken Dreams",
+          "artist": "Green Day",
+          "released": "2004-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "American Idiot",
+          "artist": "Green Day",
+          "released": "2004-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Somebody Told Me",
+          "artist": "The Killers",
+          "released": "2004-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Somewhere Only We Know",
+          "artist": "Keane",
+          "released": "2004-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Take Me Out",
+          "artist": "Franz Ferdinand",
+          "released": "2004-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Reason",
+          "artist": "Hoobastank",
+          "released": "2004-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Miss You",
+          "artist": "Blink-182",
+          "released": "2004-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Float On",
+          "artist": "Modest Mouse",
+          "released": "2004-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Vertigo",
+          "artist": "U2",
+          "released": "2004-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I'm Not Okay (I Promise)",
+          "artist": "My Chemical Romance",
+          "released": "2004-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Feel Good Inc.",
+          "artist": "Gorillaz",
+          "released": "2005-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Fix You",
+          "artist": "Coldplay",
+          "released": "2005-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Wake Me Up When September Ends",
+          "artist": "Green Day",
+          "released": "2005-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sugar, We're Goin Down",
+          "artist": "Fall Out Boy",
+          "released": "2005-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Holiday",
+          "artist": "Green Day",
+          "released": "2005-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Photograph",
+          "artist": "Nickelback",
+          "released": "2005-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Best of You",
+          "artist": "Foo Fighters",
+          "released": "2005-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dirty Little Secret",
+          "artist": "The All-American Rejects",
+          "released": "2005-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Helena",
+          "artist": "My Chemical Romance",
+          "released": "2005-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Bet You Look Good on the Dancefloor",
+          "artist": "Arctic Monkeys",
+          "released": "2005-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Hey There Delilah",
+          "artist": "Plain White T's",
+          "released": "2006-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Chasing Cars",
+          "artist": "Snow Patrol",
+          "released": "2006-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "When You Were Young",
+          "artist": "The Killers",
+          "released": "2006-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Snow (Hey Oh)",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2006-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Welcome to the Black Parade",
+          "artist": "My Chemical Romance",
+          "released": "2006-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Supermassive Black Hole",
+          "artist": "Muse",
+          "released": "2006-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dani California",
+          "artist": "Red Hot Chili Peppers",
+          "released": "2006-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Write Sins Not Tragedies",
+          "artist": "Panic! at the Disco",
+          "released": "2006-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "How to Save a Life",
+          "artist": "The Fray",
+          "released": "2006-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Starlight",
+          "artist": "Muse",
+          "released": "2006-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "505",
+          "artist": "Arctic Monkeys",
+          "released": "2007-04",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Fluorescent Adolescent",
+          "artist": "Arctic Monkeys",
+          "released": "2007-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Pretender",
+          "artist": "Foo Fighters",
+          "released": "2007-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Misery Business",
+          "artist": "Paramore",
+          "released": "2007-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ruby",
+          "artist": "Kaiser Chiefs",
+          "released": "2007-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Thnks fr th Mmrs",
+          "artist": "Fall Out Boy",
+          "released": "2007-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Paralyzer",
+          "artist": "Finger Eleven",
+          "released": "2007-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Read My Mind",
+          "artist": "The Killers",
+          "released": "2007-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Brianstorm",
+          "artist": "Arctic Monkeys",
+          "released": "2007-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dashboard",
+          "artist": "Modest Mouse",
+          "released": "2007-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Viva la Vida",
+          "artist": "Coldplay",
+          "released": "2008-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Use Somebody",
+          "artist": "Kings of Leon",
+          "released": "2008-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sex on Fire",
+          "artist": "Kings of Leon",
+          "released": "2008-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Kids",
+          "artist": "MGMT",
+          "released": "2008-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Time to Pretend",
+          "artist": "MGMT",
+          "released": "2008-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Human",
+          "artist": "The Killers",
+          "released": "2008-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Decode",
+          "artist": "Paramore",
+          "released": "2008-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Gives You Hell",
+          "artist": "The All-American Rejects",
+          "released": "2008-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Violet Hill",
+          "artist": "Coldplay",
+          "released": "2008-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dog Days Are Over",
+          "artist": "Florence + the Machine",
+          "released": "2008-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Hey, Soul Sister",
+          "artist": "Train",
+          "released": "2009-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Uprising",
+          "artist": "Muse",
+          "released": "2009-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "21 Guns",
+          "artist": "Green Day",
+          "released": "2009-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sweet Disposition",
+          "artist": "The Temper Trap",
+          "released": "2009-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Lisztomania",
+          "artist": "Phoenix",
+          "released": "2009-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "1901",
+          "artist": "Phoenix",
+          "released": "2009-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Heads Will Roll",
+          "artist": "Yeah Yeah Yeahs",
+          "released": "2009-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Crying Lightning",
+          "artist": "Arctic Monkeys",
+          "released": "2009-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ignorance",
+          "artist": "Paramore",
+          "released": "2009-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Zero",
+          "artist": "Yeah Yeah Yeahs",
+          "released": "2009-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Pumped Up Kicks",
+          "artist": "Foster the People",
+          "released": "2010-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sail",
+          "artist": "AWOLNATION",
+          "released": "2010-11",
+          "fonte": "Wikipedia (verificado) / Spotify"
+        },
+        {
+          "title": "Tighten Up",
+          "artist": "The Black Keys",
+          "released": "2010-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Animal",
+          "artist": "Neon Trees",
+          "released": "2010-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Only Exception",
+          "artist": "Paramore",
+          "released": "2010-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Closer to the Edge",
+          "artist": "Thirty Seconds to Mars",
+          "released": "2010-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Resistance",
+          "artist": "Muse",
+          "released": "2010-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ready to Start",
+          "artist": "Arcade Fire",
+          "released": "2010-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Howlin' for You",
+          "artist": "The Black Keys",
+          "released": "2010-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "We Are Young",
+          "artist": "fun. feat. Janelle Monáe",
+          "released": "2011-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Paradise",
+          "artist": "Coldplay",
+          "released": "2011-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Lonely Boy",
+          "artist": "The Black Keys",
+          "released": "2011-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shake It Out",
+          "artist": "Florence + the Machine",
+          "released": "2011-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Every Teardrop Is a Waterfall",
+          "artist": "Coldplay",
+          "released": "2011-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Walk",
+          "artist": "Foo Fighters",
+          "released": "2011-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Cough Syrup",
+          "artist": "Young the Giant",
+          "released": "2011-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "My Body",
+          "artist": "Young the Giant",
+          "released": "2011-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Charlie Brown",
+          "artist": "Coldplay",
+          "released": "2011-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Radioactive",
+          "artist": "Imagine Dragons",
+          "released": "2012-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sweater Weather",
+          "artist": "The Neighbourhood",
+          "released": "2012-12",
+          "fonte": "Wikipedia (verificado) / Spotify"
+        },
+        {
+          "title": "It's Time",
+          "artist": "Imagine Dragons",
+          "released": "2012-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Some Nights",
+          "artist": "fun.",
+          "released": "2012-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "R U Mine?",
+          "artist": "Arctic Monkeys",
+          "released": "2012-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Breezeblocks",
+          "artist": "alt-J",
+          "released": "2012-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Madness",
+          "artist": "Muse",
+          "released": "2012-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Elephant",
+          "artist": "Tame Impala",
+          "released": "2012-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Gold on the Ceiling",
+          "artist": "The Black Keys",
+          "released": "2012-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Carry On",
+          "artist": "fun.",
+          "released": "2012-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Do I Wanna Know?",
+          "artist": "Arctic Monkeys",
+          "released": "2013-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Take Me to Church",
+          "artist": "Hozier",
+          "released": "2013-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Demons",
+          "artist": "Imagine Dragons",
+          "released": "2013-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Why'd You Only Call Me When You're High?",
+          "artist": "Arctic Monkeys",
+          "released": "2013-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Pompeii",
+          "artist": "Bastille",
+          "released": "2013-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Still Into You",
+          "artist": "Paramore",
+          "released": "2013-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "My Songs Know What You Did in the Dark (Light Em Up)",
+          "artist": "Fall Out Boy",
+          "released": "2013-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Atlas",
+          "artist": "Coldplay",
+          "released": "2013-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Afraid",
+          "artist": "The Neighbourhood",
+          "released": "2013-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "On Top of the World",
+          "artist": "Imagine Dragons",
+          "released": "2013-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Centuries",
+          "artist": "Fall Out Boy",
+          "released": "2014-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shut Up and Dance",
+          "artist": "Walk the Moon",
+          "released": "2014-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "A Sky Full of Stars",
+          "artist": "Coldplay",
+          "released": "2014-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ain't It Fun",
+          "artist": "Paramore",
+          "released": "2014-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Bet My Life",
+          "artist": "Imagine Dragons",
+          "released": "2014-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Electric Love",
+          "artist": "Børns",
+          "released": "2014-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Arabella",
+          "artist": "Arctic Monkeys",
+          "released": "2014-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Magic",
+          "artist": "Coldplay",
+          "released": "2014-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Cigarette Daydreams",
+          "artist": "Cage the Elephant",
+          "released": "2014-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Immortals",
+          "artist": "Fall Out Boy",
+          "released": "2014-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Stressed Out",
+          "artist": "Twenty One Pilots",
+          "released": "2015-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Less I Know the Better",
+          "artist": "Tame Impala",
+          "released": "2015-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Tear in My Heart",
+          "artist": "Twenty One Pilots",
+          "released": "2015-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Let It Happen",
+          "artist": "Tame Impala",
+          "released": "2015-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Adventure of a Lifetime",
+          "artist": "Coldplay",
+          "released": "2015-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Uma Thurman",
+          "artist": "Fall Out Boy",
+          "released": "2015-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Renegades",
+          "artist": "X Ambassadors",
+          "released": "2015-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Victorious",
+          "artist": "Panic! at the Disco",
+          "released": "2015-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shots",
+          "artist": "Imagine Dragons",
+          "released": "2015-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Emperor's New Clothes",
+          "artist": "Panic! at the Disco",
+          "released": "2015-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Heathens",
+          "artist": "Twenty One Pilots",
+          "released": "2016-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ride",
+          "artist": "Twenty One Pilots",
+          "released": "2016-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Hymn for the Weekend",
+          "artist": "Coldplay",
+          "released": "2016-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Somebody Else",
+          "artist": "The 1975",
+          "released": "2016-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Sound",
+          "artist": "The 1975",
+          "released": "2016-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Death of a Bachelor",
+          "artist": "Panic! at the Disco",
+          "released": "2016-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Bored to Death",
+          "artist": "Blink-182",
+          "released": "2016-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "No Roots",
+          "artist": "Alice Merton",
+          "released": "2016-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Believer",
+          "artist": "Imagine Dragons",
+          "released": "2017-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Thunder",
+          "artist": "Imagine Dragons",
+          "released": "2017-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Whatever It Takes",
+          "artist": "Imagine Dragons",
+          "released": "2017-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Feel It Still",
+          "artist": "Portugal. The Man",
+          "released": "2017-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sit Next to Me",
+          "artist": "Foster the People",
+          "released": "2017-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Run",
+          "artist": "Foo Fighters",
+          "released": "2017-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Little Dark Age",
+          "artist": "MGMT",
+          "released": "2017-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Legendary",
+          "artist": "Welshly Arms",
+          "released": "2017-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Champion",
+          "artist": "Fall Out Boy",
+          "released": "2017-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Natural",
+          "artist": "Imagine Dragons",
+          "released": "2018-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "High Hopes",
+          "artist": "Panic! at the Disco",
+          "released": "2018-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Bad Liar",
+          "artist": "Imagine Dragons",
+          "released": "2018-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Jumpsuit",
+          "artist": "Twenty One Pilots",
+          "released": "2018-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "My Blood",
+          "artist": "Twenty One Pilots",
+          "released": "2018-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Four Out of Five",
+          "artist": "Arctic Monkeys",
+          "released": "2018-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "When the Curtain Falls",
+          "artist": "Greta Van Fleet",
+          "released": "2018-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Good 4 U",
+          "artist": "Olivia Rodrigo",
+          "released": "2021-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Wanna Be Your Slave",
+          "artist": "Måneskin",
+          "released": "2021-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Zitti e buoni",
+          "artist": "Måneskin",
+          "released": "2021-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Enemy",
+          "artist": "Imagine Dragons & JID",
+          "released": "2021-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shy Away",
+          "artist": "Twenty One Pilots",
+          "released": "2021-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Mammamia",
+          "artist": "Måneskin",
+          "released": "2021-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Follow You",
+          "artist": "Imagine Dragons",
+          "released": "2021-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Chaise Longue",
+          "artist": "Wet Leg",
+          "released": "2021-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Bones",
+          "artist": "Imagine Dragons",
+          "released": "2022-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Loneliest",
+          "artist": "Måneskin",
+          "released": "2022-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Supermodel",
+          "artist": "Måneskin",
+          "released": "2022-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "There'd Better Be a Mirrorball",
+          "artist": "Arctic Monkeys",
+          "released": "2022-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sharks",
+          "artist": "Imagine Dragons",
+          "released": "2022-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Body Paint",
+          "artist": "Arctic Monkeys",
+          "released": "2022-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "genero": "gospel",
+  "origem": "brasil",
+  "anos": {
+    "2009": {
+      "songs": [
+        {
+          "title": "Advogado Fiel",
+          "artist": "Bruna Karla",
+          "released": "2009",
+          "fonte": "Letras / conhecimento"
+        },
+        {
+          "title": "Deus da Minha Vida",
+          "artist": "Thalles Roberto",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Sou Humano",
+          "artist": "Bruna Karla",
+          "released": "2009",
+          "fonte": "Billboard BR / Troféu Promessas 2011"
+        },
+        {
+          "title": "Uma Nova História",
+          "artist": "Fernandinho",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Arde Outra Vez",
+          "artist": "Thalles Roberto",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Ressuscita-me",
+          "artist": "Aline Barros",
+          "released": "2011",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Acalma o Meu Coração",
+          "artist": "Anderson Freire",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Nada Além de Ti",
+          "artist": "Gabriela Rocha & Thalles Roberto",
+          "released": "2011",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Me Ama",
+          "artist": "Diante do Trono",
+          "released": "2011",
+          "fonte": "Troféu Promessas 2012"
+        },
+        {
+          "title": "Escrita pelo Dedo de Deus",
+          "artist": "Thalles Roberto",
+          "released": "2011",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Bondade de Deus",
+          "artist": "Isaias Saad",
+          "released": "2022-02",
+          "fonte": "Billboard BR / YouTube"
+        },
+        {
+          "title": "Deserto",
+          "artist": "Maria Marçal",
+          "released": "2022-08",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Jeová Jireh",
+          "artist": "Aline Barros",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Imensurável",
+          "artist": "Aline Barros",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Essência da Adoração",
+          "artist": "Gabriela Rocha & David Quinlan",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Ele Se Move",
+          "artist": "Aline Barros, Fernanda Brum & Eyshila",
+          "released": "2022",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Me Atraiu",
+          "artist": "Gabriela Rocha",
+          "released": "2023",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Eu Sou Teu Pai",
+          "artist": "Valesca Mayssa & Todah Music",
+          "released": "2023-06",
+          "fonte": "Soundcharts / Billboard BR"
+        },
+        {
+          "title": "Único",
+          "artist": "Fernandinho",
+          "released": "2023-04",
+          "fonte": "Pleno News / Billboard BR"
+        },
+        {
+          "title": "Deixa",
+          "artist": "Maria Marçal",
+          "released": "2023",
+          "fonte": "Spotify 2024 / conhecimento"
+        },
+        {
+          "title": "Sou Eu",
+          "artist": "Damares",
+          "released": "2023",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Bênçãos Que Não Têm Fim",
+          "artist": "Isadora Pompeo",
+          "released": "2024",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Passa Lá em Casa Jesus",
+          "artist": "Kailane Frauches & Todah Music",
+          "released": "2024",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Toda Terra",
+          "artist": "Gabriela Rocha",
+          "released": "2024-06",
+          "fonte": "Billboard BR"
+        },
+        {
+          "title": "Ovelhinha",
+          "artist": "Isadora Pompeo",
+          "released": "2024",
+          "fonte": "Billboard BR / Prêmio Multishow"
+        },
+        {
+          "title": "O Rei Está Voltando",
+          "artist": "Aline Barros",
+          "released": "2024",
+          "fonte": "Wikipedia"
+        }
+      ]
+    }
+  }
+}

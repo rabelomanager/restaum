@@ -1,0 +1,2210 @@
+{
+  "genero": "eletronica",
+  "origem": "internacional",
+  "anos": {
+    "1981": {
+      "songs": [
+        {
+          "title": "Tainted Love",
+          "artist": "Soft Cell",
+          "released": "1981-07",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Don't You Want Me",
+          "artist": "The Human League",
+          "released": "1981-11",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Just Can't Get Enough",
+          "artist": "Depeche Mode",
+          "released": "1981-09",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Vienna",
+          "artist": "Ultravox",
+          "released": "1981-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Souvenir",
+          "artist": "Orchestral Manoeuvres in the Dark",
+          "released": "1981-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Joan of Arc",
+          "artist": "Orchestral Manoeuvres in the Dark",
+          "released": "1981-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Love Action (I Believe in Love)",
+          "artist": "The Human League",
+          "released": "1981-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "Bedsitter",
+          "artist": "Soft Cell",
+          "released": "1981-10",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "I Ran (So Far Away)",
+          "artist": "A Flock of Seagulls",
+          "released": "1982-04",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Only You",
+          "artist": "Yazoo",
+          "released": "1982-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Don't Go",
+          "artist": "Yazoo",
+          "released": "1982-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Planet Rock",
+          "artist": "Afrika Bambaataa & the Soulsonic Force",
+          "released": "1982-04",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Da Da Da",
+          "artist": "Trio",
+          "released": "1982-07",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Maid of Orleans (The Waltz Joan of Arc)",
+          "artist": "Orchestral Manoeuvres in the Dark",
+          "released": "1982-01",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Mirror Man",
+          "artist": "The Human League",
+          "released": "1982-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Torch",
+          "artist": "Soft Cell",
+          "released": "1982-05",
+          "fonte": "UK"
+        },
+        {
+          "title": "See You",
+          "artist": "Depeche Mode",
+          "released": "1982-01",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Sweet Dreams (Are Made of This)",
+          "artist": "Eurythmics",
+          "released": "1983-01",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Blue Monday",
+          "artist": "New Order",
+          "released": "1983-03",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Relax",
+          "artist": "Frankie Goes to Hollywood",
+          "released": "1983-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Rockit",
+          "artist": "Herbie Hancock",
+          "released": "1983-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Everything Counts",
+          "artist": "Depeche Mode",
+          "released": "1983-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "(Keep Feeling) Fascination",
+          "artist": "The Human League",
+          "released": "1983-04",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Major Tom (Coming Home)",
+          "artist": "Peter Schilling",
+          "released": "1983-01",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Tour de France",
+          "artist": "Kraftwerk",
+          "released": "1983-07",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Forever Young",
+          "artist": "Alphaville",
+          "released": "1984-09",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Smalltown Boy",
+          "artist": "Bronski Beat",
+          "released": "1984-05",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Big in Japan",
+          "artist": "Alphaville",
+          "released": "1984-01",
+          "fonte": "Europa"
+        },
+        {
+          "title": "You Spin Me Round (Like a Record)",
+          "artist": "Dead or Alive",
+          "released": "1984-11",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Two Tribes",
+          "artist": "Frankie Goes to Hollywood",
+          "released": "1984-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "People Are People",
+          "artist": "Depeche Mode",
+          "released": "1984-03",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Here Comes the Rain Again",
+          "artist": "Eurythmics",
+          "released": "1984-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "You're My Heart, You're My Soul",
+          "artist": "Modern Talking",
+          "released": "1984-10",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Master and Servant",
+          "artist": "Depeche Mode",
+          "released": "1984-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Self Control",
+          "artist": "Laura Branigan",
+          "released": "1984-04",
+          "fonte": "Billboard / Europa"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "West End Girls",
+          "artist": "Pet Shop Boys",
+          "released": "1985-10",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Axel F",
+          "artist": "Harold Faltermeyer",
+          "released": "1985-03",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Tarzan Boy",
+          "artist": "Baltimora",
+          "released": "1985-06",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Cheri Cheri Lady",
+          "artist": "Modern Talking",
+          "released": "1985-09",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Shake the Disease",
+          "artist": "Depeche Mode",
+          "released": "1985-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Election Day",
+          "artist": "Arcadia",
+          "released": "1985-10",
+          "fonte": "UK / Billboard"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Brother Louie",
+          "artist": "Modern Talking",
+          "released": "1986-01",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Bizarre Love Triangle",
+          "artist": "New Order",
+          "released": "1986-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Suburbia",
+          "artist": "Pet Shop Boys",
+          "released": "1986-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Stripped",
+          "artist": "Depeche Mode",
+          "released": "1986-02",
+          "fonte": "UK"
+        },
+        {
+          "title": "Jack Your Body",
+          "artist": "Steve \"Silk\" Hurley",
+          "released": "1986-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Love Can't Turn Around",
+          "artist": "Farley \"Jackmaster\" Funk",
+          "released": "1986-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "Move Your Body",
+          "artist": "Marshall Jefferson",
+          "released": "1986-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Atlantis Is Calling (S.O.S. for Love)",
+          "artist": "Modern Talking",
+          "released": "1986-04",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "It's a Sin",
+          "artist": "Pet Shop Boys",
+          "released": "1987-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Always on My Mind",
+          "artist": "Pet Shop Boys",
+          "released": "1987-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Pump Up the Volume",
+          "artist": "M/A/R/R/S",
+          "released": "1987-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "True Faith",
+          "artist": "New Order",
+          "released": "1987-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Never Let Me Down Again",
+          "artist": "Depeche Mode",
+          "released": "1987-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Strangelove",
+          "artist": "Depeche Mode",
+          "released": "1987-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "What Have I Done to Deserve This?",
+          "artist": "Pet Shop Boys & Dusty Springfield",
+          "released": "1987-08",
+          "fonte": "UK / Billboard"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "The Only Way Is Up",
+          "artist": "Yazz and the Plastic Population",
+          "released": "1988-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "Theme from S-Express",
+          "artist": "S'Express",
+          "released": "1988-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Big Fun",
+          "artist": "Inner City",
+          "released": "1988-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Good Life",
+          "artist": "Inner City",
+          "released": "1988-12",
+          "fonte": "UK"
+        },
+        {
+          "title": "Domino Dancing",
+          "artist": "Pet Shop Boys",
+          "released": "1988-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Heart",
+          "artist": "Pet Shop Boys",
+          "released": "1988-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Beat Dis",
+          "artist": "Bomb the Bass",
+          "released": "1988-02",
+          "fonte": "UK"
+        },
+        {
+          "title": "Doctorin' the House",
+          "artist": "Coldcut feat. Yazz and the Plastic Population",
+          "released": "1988-02",
+          "fonte": "UK"
+        },
+        {
+          "title": "Fine Time",
+          "artist": "New Order",
+          "released": "1988-11",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Pump Up the Jam",
+          "artist": "Technotronic feat. Felly",
+          "released": "1989-08",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "Personal Jesus",
+          "artist": "Depeche Mode",
+          "released": "1989-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Ride on Time",
+          "artist": "Black Box",
+          "released": "1989-07",
+          "fonte": "UK YE #1"
+        },
+        {
+          "title": "French Kiss",
+          "artist": "Lil Louis",
+          "released": "1989-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "People Hold On",
+          "artist": "Coldcut feat. Lisa Stansfield",
+          "released": "1989-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Pacific State",
+          "artist": "808 State",
+          "released": "1989-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Sueño Latino",
+          "artist": "Sueño Latino",
+          "released": "1989-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Gonna Make You Sweat (Everybody Dance Now)",
+          "artist": "C+C Music Factory",
+          "released": "1990-11",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Enjoy the Silence",
+          "artist": "Depeche Mode",
+          "released": "1990-02",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "The Power",
+          "artist": "Snap!",
+          "released": "1990-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Groove Is in the Heart",
+          "artist": "Deee-Lite",
+          "released": "1990-08",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Tom's Diner",
+          "artist": "DNA feat. Suzanne Vega",
+          "released": "1990-07",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Get Up! (Before the Night Is Over)",
+          "artist": "Technotronic",
+          "released": "1990-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Everybody Everybody",
+          "artist": "Black Box",
+          "released": "1990-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Ooops Up",
+          "artist": "Snap!",
+          "released": "1990-05",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Policy of Truth",
+          "artist": "Depeche Mode",
+          "released": "1990-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Dub Be Good to Me",
+          "artist": "Beats International",
+          "released": "1990-01",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Gypsy Woman (She's Homeless)",
+          "artist": "Crystal Waters",
+          "released": "1991-03",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Finally",
+          "artist": "CeCe Peniston",
+          "released": "1991-09",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "3 a.m. Eternal",
+          "artist": "The KLF",
+          "released": "1991-01",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Get Ready for This",
+          "artist": "2 Unlimited",
+          "released": "1991-09",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Unfinished Sympathy",
+          "artist": "Massive Attack",
+          "released": "1991-02",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Things That Make You Go Hmmm...",
+          "artist": "C+C Music Factory",
+          "released": "1991-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Last Train to Trancentral",
+          "artist": "The KLF",
+          "released": "1991-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Justified & Ancient",
+          "artist": "The KLF feat. Tammy Wynette",
+          "released": "1991-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Charly",
+          "artist": "The Prodigy",
+          "released": "1991-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Move Any Mountain",
+          "artist": "The Shamen",
+          "released": "1991-07",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Rhythm Is a Dancer",
+          "artist": "Snap!",
+          "released": "1992-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "It's My Life",
+          "artist": "Dr. Alban",
+          "released": "1992-04",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Twilight Zone",
+          "artist": "2 Unlimited",
+          "released": "1992-04",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Please Don't Go",
+          "artist": "Double You",
+          "released": "1992-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Out of Space",
+          "artist": "The Prodigy",
+          "released": "1992-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Ebeneezer Goode",
+          "artist": "The Shamen",
+          "released": "1992-08",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "What Is Love",
+          "artist": "Haddaway",
+          "released": "1993-03",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Mr. Vain",
+          "artist": "Culture Beat",
+          "released": "1993-04",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "No Limit",
+          "artist": "2 Unlimited",
+          "released": "1993-01",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "The Rhythm of the Night",
+          "artist": "Corona",
+          "released": "1993-09",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Another Night",
+          "artist": "Real McCoy",
+          "released": "1993-08",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "I Like to Move It",
+          "artist": "Reel 2 Real feat. The Mad Stuntman",
+          "released": "1993-09",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Go West",
+          "artist": "Pet Shop Boys",
+          "released": "1993-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Moving On Up",
+          "artist": "M People",
+          "released": "1993-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "U Got 2 Let the Music",
+          "artist": "Cappella",
+          "released": "1993-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Life",
+          "artist": "Haddaway",
+          "released": "1993-08",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Saturday Night",
+          "artist": "Whigfield",
+          "released": "1994-05",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Cotton Eye Joe",
+          "artist": "Rednex",
+          "released": "1994-08",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+          "artist": "Scatman John",
+          "released": "1994-11",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Sweet Dreams",
+          "artist": "La Bouche",
+          "released": "1994-09",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "Doop",
+          "artist": "Doop",
+          "released": "1994-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Move On Baby",
+          "artist": "Cappella",
+          "released": "1994-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Hyper Hyper",
+          "artist": "Scooter",
+          "released": "1994-11",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Children",
+          "artist": "Robert Miles",
+          "released": "1995-01",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Missing (Todd Terry Remix)",
+          "artist": "Everything but the Girl",
+          "released": "1995-08",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Insomnia",
+          "artist": "Faithless",
+          "released": "1995-10",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Be My Lover",
+          "artist": "La Bouche",
+          "released": "1995-03",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "Scatman's World",
+          "artist": "Scatman John",
+          "released": "1995-05",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Born Slippy .NUXX",
+          "artist": "Underworld",
+          "released": "1995-05",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Baby Baby",
+          "artist": "Corona",
+          "released": "1995-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Not Over Yet",
+          "artist": "Grace",
+          "released": "1995-04",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Freed from Desire",
+          "artist": "Gala",
+          "released": "1996-06",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Firestarter",
+          "artist": "The Prodigy",
+          "released": "1996-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Coco Jamboo",
+          "artist": "Mr. President",
+          "released": "1996-05",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Breathe",
+          "artist": "The Prodigy",
+          "released": "1996-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Fable",
+          "artist": "Robert Miles",
+          "released": "1996-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Setting Sun",
+          "artist": "The Chemical Brothers",
+          "released": "1996-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Seven Days and One Week",
+          "artist": "BBE",
+          "released": "1996-07",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Bailando",
+          "artist": "Paradisio",
+          "released": "1996-04",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Barbie Girl",
+          "artist": "Aqua",
+          "released": "1997-05",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Around the World",
+          "artist": "Daft Punk",
+          "released": "1997-03",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Block Rockin' Beats",
+          "artist": "The Chemical Brothers",
+          "released": "1997-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Smack My Bitch Up",
+          "artist": "The Prodigy",
+          "released": "1997-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Free",
+          "artist": "Ultra Naté",
+          "released": "1997-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Encore une fois",
+          "artist": "Sash!",
+          "released": "1997-01",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Bellissima",
+          "artist": "DJ Quicksilver",
+          "released": "1997-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Sunchyme",
+          "artist": "Dario G",
+          "released": "1997-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Dr. Jones",
+          "artist": "Aqua",
+          "released": "1997-10",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Ecuador",
+          "artist": "Sash! feat. Rodriguez",
+          "released": "1997-05",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Believe",
+          "artist": "Cher",
+          "released": "1998-10",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Blue (Da Ba Dee)",
+          "artist": "Eiffel 65",
+          "released": "1998-10",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Music Sounds Better with You",
+          "artist": "Stardust",
+          "released": "1998-07",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "The Rockafeller Skank",
+          "artist": "Fatboy Slim",
+          "released": "1998-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Teardrop",
+          "artist": "Massive Attack",
+          "released": "1998-04",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Better Off Alone",
+          "artist": "Alice Deejay",
+          "released": "1998-07",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "9 PM (Till I Come)",
+          "artist": "ATB",
+          "released": "1998-10",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Brimful of Asha (Norman Cook Remix)",
+          "artist": "Cornershop",
+          "released": "1998-02",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Sandstorm",
+          "artist": "Darude",
+          "released": "1999-10",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Freestyler",
+          "artist": "Bomfunk MC's",
+          "released": "1999-10",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Praise You",
+          "artist": "Fatboy Slim",
+          "released": "1999-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Kernkraft 400",
+          "artist": "Zombie Nation",
+          "released": "1999-07",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Flat Beat",
+          "artist": "Mr. Oizo",
+          "released": "1999-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Right Here, Right Now",
+          "artist": "Fatboy Slim",
+          "released": "1999-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Why Does My Heart Feel So Bad?",
+          "artist": "Moby",
+          "released": "1999-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Red Alert",
+          "artist": "Basement Jaxx",
+          "released": "1999-04",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "One More Time",
+          "artist": "Daft Punk",
+          "released": "2000-11",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Lady (Hear Me Tonight)",
+          "artist": "Modjo",
+          "released": "2000-07",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Porcelain",
+          "artist": "Moby",
+          "released": "2000-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Natural Blues",
+          "artist": "Moby",
+          "released": "2000-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Groovejet (If This Ain't Love)",
+          "artist": "Spiller feat. Sophie Ellis-Bextor",
+          "released": "2000-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Toca's Miracle",
+          "artist": "Fragma",
+          "released": "2000-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Played-A-Live (The Bongo Song)",
+          "artist": "Safri Duo",
+          "released": "2000-11",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Daddy DJ",
+          "artist": "Daddy DJ",
+          "released": "2000-11",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Feel the Beat",
+          "artist": "Darude",
+          "released": "2000-05",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Harder, Better, Faster, Stronger",
+          "artist": "Daft Punk",
+          "released": "2001-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Digital Love",
+          "artist": "Daft Punk",
+          "released": "2001-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Weapon of Choice",
+          "artist": "Fatboy Slim feat. Bootsy Collins",
+          "released": "2001-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Romeo",
+          "artist": "Basement Jaxx",
+          "released": "2001-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Where's Your Head At",
+          "artist": "Basement Jaxx",
+          "released": "2001-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Starlight",
+          "artist": "The Supermen Lovers feat. Mani Hoffman",
+          "released": "2001-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Rapture",
+          "artist": "iiO",
+          "released": "2001-09",
+          "fonte": "UK / Billboard Dance"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Satisfaction",
+          "artist": "Benny Benassi",
+          "released": "2002-07",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "A Little Less Conversation (JXL Radio Edit Remix)",
+          "artist": "Elvis vs. JXL",
+          "released": "2002-06",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Heaven",
+          "artist": "DJ Sammy & Yanou feat. Do",
+          "released": "2002-04",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "The Logical Song",
+          "artist": "Scooter",
+          "released": "2002-02",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Star Guitar",
+          "artist": "The Chemical Brothers",
+          "released": "2002-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Lazy",
+          "artist": "X-Press 2 feat. David Byrne",
+          "released": "2002-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Like a Prayer",
+          "artist": "Mad'House",
+          "released": "2002-05",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Axel F",
+          "artist": "Crazy Frog",
+          "released": "2005-05",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Love Generation",
+          "artist": "Bob Sinclar feat. Gary Pine",
+          "released": "2005-08",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Galvanize",
+          "artist": "The Chemical Brothers feat. Q-Tip",
+          "released": "2005-01",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Technologic",
+          "artist": "Daft Punk",
+          "released": "2005-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Robot Rock",
+          "artist": "Daft Punk",
+          "released": "2005-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Ooh La La",
+          "artist": "Goldfrapp",
+          "released": "2005-06",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "World, Hold On (Children of the Sky)",
+          "artist": "Bob Sinclar feat. Steve Edwards",
+          "released": "2006-05",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Put Your Hands Up 4 Detroit",
+          "artist": "Fedde le Grand",
+          "released": "2006-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Rock This Party (Everybody Dance Now)",
+          "artist": "Bob Sinclar & Cutee B feat. Dollarman, Big Ali & Makedah",
+          "released": "2006-08",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Love Don't Let Me Go (Walking Away)",
+          "artist": "David Guetta vs. The Egg",
+          "released": "2006-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "We Are Your Friends",
+          "artist": "Justice vs. Simian",
+          "released": "2006-08",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "D.A.N.C.E.",
+          "artist": "Justice",
+          "released": "2007-04",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Destination Calabria",
+          "artist": "Alex Gaudino feat. Crystal Waters",
+          "released": "2007-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Proper Education",
+          "artist": "Eric Prydz vs. Floyd",
+          "released": "2007-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Cry for You",
+          "artist": "September",
+          "released": "2007-06",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Baby When the Light",
+          "artist": "David Guetta feat. Cozi",
+          "released": "2007-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "The Creeps",
+          "artist": "Camille Jones vs. Fedde le Grand",
+          "released": "2007-02",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Pjanoo",
+          "artist": "Eric Prydz",
+          "released": "2008-02",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Infinity 2008",
+          "artist": "Guru Josh Project",
+          "released": "2008-11",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Dance wiv Me",
+          "artist": "Dizzee Rascal feat. Calvin Harris & Chrome",
+          "released": "2008-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Black and Gold",
+          "artist": "Sam Sparro",
+          "released": "2008-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "I Remember",
+          "artist": "deadmau5 & Kaskade",
+          "released": "2008-06",
+          "fonte": "Billboard Dance"
+        },
+        {
+          "title": "Release Me",
+          "artist": "Agnes",
+          "released": "2008-08",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "I Gotta Feeling",
+          "artist": "The Black Eyed Peas",
+          "released": "2009-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Boom Boom Pow",
+          "artist": "The Black Eyed Peas",
+          "released": "2009-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Alors on danse",
+          "artist": "Stromae",
+          "released": "2009-09",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Stereo Love",
+          "artist": "Edward Maya & Vika Jigulina",
+          "released": "2009-07",
+          "fonte": "YouTube / Europa"
+        },
+        {
+          "title": "Sexy Bitch",
+          "artist": "David Guetta feat. Akon",
+          "released": "2009-06",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "When Love Takes Over",
+          "artist": "David Guetta feat. Kelly Rowland",
+          "released": "2009-04",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Meet Me Halfway",
+          "artist": "The Black Eyed Peas",
+          "released": "2009-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Evacuate the Dancefloor",
+          "artist": "Cascada",
+          "released": "2009-06",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Ghosts 'n' Stuff",
+          "artist": "deadmau5 feat. Rob Swire",
+          "released": "2009-01",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Like a G6",
+          "artist": "Far East Movement feat. The Cataracs & Dev",
+          "released": "2010-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "We No Speak Americano",
+          "artist": "Yolanda Be Cool & DCUP",
+          "released": "2010-02",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Mr. Saxobeat",
+          "artist": "Alexandra Stan",
+          "released": "2010-08",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "The Time (Dirty Bit)",
+          "artist": "The Black Eyed Peas",
+          "released": "2010-11",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "Memories",
+          "artist": "David Guetta feat. Kid Cudi",
+          "released": "2010-02",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Barbra Streisand",
+          "artist": "Duck Sauce",
+          "released": "2010-08",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Club Can't Handle Me",
+          "artist": "Flo Rida feat. David Guetta",
+          "released": "2010-06",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Who's That Chick?",
+          "artist": "David Guetta feat. Rihanna",
+          "released": "2010-11",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Gettin' Over You",
+          "artist": "David Guetta & Chris Willis feat. Fergie & LMFAO",
+          "released": "2010-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Miami 2 Ibiza",
+          "artist": "Swedish House Mafia vs. Tinie Tempah",
+          "released": "2010-09",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Party Rock Anthem",
+          "artist": "LMFAO feat. Lauren Bennett & GoonRock",
+          "released": "2011-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "We Found Love",
+          "artist": "Rihanna feat. Calvin Harris",
+          "released": "2011-09",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Levels",
+          "artist": "Avicii",
+          "released": "2011-10",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Titanium",
+          "artist": "David Guetta feat. Sia",
+          "released": "2011-12",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Sexy and I Know It",
+          "artist": "LMFAO",
+          "released": "2011-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Without You",
+          "artist": "David Guetta feat. Usher",
+          "released": "2011-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Feel So Close",
+          "artist": "Calvin Harris",
+          "released": "2011-08",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Good Feeling",
+          "artist": "Flo Rida",
+          "released": "2011-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Wild Ones",
+          "artist": "Flo Rida feat. Sia",
+          "released": "2011-12",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Turn Me On",
+          "artist": "David Guetta feat. Nicki Minaj",
+          "released": "2011-12",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Harlem Shake",
+          "artist": "Baauer",
+          "released": "2012-05",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Don't You Worry Child",
+          "artist": "Swedish House Mafia feat. John Martin",
+          "released": "2012-09",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "I Love It",
+          "artist": "Icona Pop feat. Charli XCX",
+          "released": "2012-05",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Scream & Shout",
+          "artist": "will.i.am feat. Britney Spears",
+          "released": "2012-11",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Sweet Nothing",
+          "artist": "Calvin Harris feat. Florence Welch",
+          "released": "2012-10",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Clarity",
+          "artist": "Zedd feat. Foxes",
+          "released": "2012-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Latch",
+          "artist": "Disclosure feat. Sam Smith",
+          "released": "2012-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Let's Go",
+          "artist": "Calvin Harris feat. Ne-Yo",
+          "released": "2012-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "I Could Be the One",
+          "artist": "Avicii & Nicky Romero",
+          "released": "2012-12",
+          "fonte": "UK"
+        },
+        {
+          "title": "Silhouettes",
+          "artist": "Avicii",
+          "released": "2012-04",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Wake Me Up",
+          "artist": "Avicii",
+          "released": "2013-06",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Get Lucky",
+          "artist": "Daft Punk feat. Pharrell Williams",
+          "released": "2013-04",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Animals",
+          "artist": "Martin Garrix",
+          "released": "2013-06",
+          "fonte": "YouTube / Europa"
+        },
+        {
+          "title": "Hey Brother",
+          "artist": "Avicii",
+          "released": "2013-10",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "I Need Your Love",
+          "artist": "Calvin Harris feat. Ellie Goulding",
+          "released": "2013-04",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Turn Down for What",
+          "artist": "DJ Snake & Lil Jon",
+          "released": "2013-12",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "The Fox (What Does the Fox Say?)",
+          "artist": "Ylvis",
+          "released": "2013-09",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Stay the Night",
+          "artist": "Zedd feat. Hayley Williams",
+          "released": "2013-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Under Control",
+          "artist": "Calvin Harris & Alesso feat. Hurts",
+          "released": "2013-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Waiting All Night",
+          "artist": "Rudimental feat. Ella Eyre",
+          "released": "2013-04",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Prayer in C (Robin Schulz Remix)",
+          "artist": "Lilly Wood and the Prick & Robin Schulz",
+          "released": "2014-06",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Waves (Robin Schulz Remix)",
+          "artist": "Mr. Probz",
+          "released": "2014-02",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Rather Be",
+          "artist": "Clean Bandit feat. Jess Glynne",
+          "released": "2014-01",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Summer",
+          "artist": "Calvin Harris",
+          "released": "2014-03",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Cheerleader (Felix Jaehn Remix)",
+          "artist": "OMI",
+          "released": "2014-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Blame",
+          "artist": "Calvin Harris feat. John Newman",
+          "released": "2014-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Outside",
+          "artist": "Calvin Harris feat. Ellie Goulding",
+          "released": "2014-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Lovers on the Sun",
+          "artist": "David Guetta feat. Sam Martin",
+          "released": "2014-06",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Wasted",
+          "artist": "Tiësto feat. Matthew Koma",
+          "released": "2014-04",
+          "fonte": "Billboard Dance"
+        },
+        {
+          "title": "Dangerous",
+          "artist": "David Guetta feat. Sam Martin",
+          "released": "2014-10",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Lean On",
+          "artist": "Major Lazer & DJ Snake feat. MØ",
+          "released": "2015-03",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Faded",
+          "artist": "Alan Walker",
+          "released": "2015-12",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Where Are Ü Now",
+          "artist": "Jack Ü with Justin Bieber",
+          "released": "2015-02",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "How Deep Is Your Love",
+          "artist": "Calvin Harris & Disciples",
+          "released": "2015-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Hey Mama",
+          "artist": "David Guetta feat. Nicki Minaj, Bebe Rexha & Afrojack",
+          "released": "2015-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Roses",
+          "artist": "The Chainsmokers feat. Rozes",
+          "released": "2015-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Stole the Show",
+          "artist": "Kygo feat. Parson James",
+          "released": "2015-03",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Sugar",
+          "artist": "Robin Schulz feat. Francesco Yates",
+          "released": "2015-07",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Ain't Nobody (Loves Me Better)",
+          "artist": "Felix Jaehn feat. Jasmine Thompson",
+          "released": "2015-04",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Light It Up (Remix)",
+          "artist": "Major Lazer feat. Nyla & Fuse ODG",
+          "released": "2015-11",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Closer",
+          "artist": "The Chainsmokers feat. Halsey",
+          "released": "2016-07",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Don't Let Me Down",
+          "artist": "The Chainsmokers feat. Daya",
+          "released": "2016-02",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Cold Water",
+          "artist": "Major Lazer feat. Justin Bieber & MØ",
+          "released": "2016-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "This Is What You Came For",
+          "artist": "Calvin Harris feat. Rihanna",
+          "released": "2016-04",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Let Me Love You",
+          "artist": "DJ Snake feat. Justin Bieber",
+          "released": "2016-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Rockabye",
+          "artist": "Clean Bandit feat. Sean Paul & Anne-Marie",
+          "released": "2016-10",
+          "fonte": "UK / YouTube"
+        },
+        {
+          "title": "In the Name of Love",
+          "artist": "Martin Garrix & Bebe Rexha",
+          "released": "2016-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "This Girl",
+          "artist": "Kungs vs. Cookin' on 3 Burners",
+          "released": "2016-02",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Alone",
+          "artist": "Alan Walker",
+          "released": "2016-12",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Never Be Like You",
+          "artist": "Flume feat. Kai",
+          "released": "2016-01",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Something Just Like This",
+          "artist": "The Chainsmokers & Coldplay",
+          "released": "2017-02",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "It Ain't Me",
+          "artist": "Kygo & Selena Gomez",
+          "released": "2017-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Silence",
+          "artist": "Marshmello feat. Khalid",
+          "released": "2017-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Feels",
+          "artist": "Calvin Harris feat. Pharrell Williams, Katy Perry & Big Sean",
+          "released": "2017-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Stay",
+          "artist": "Zedd & Alessia Cara",
+          "released": "2017-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Wolves",
+          "artist": "Selena Gomez & Marshmello",
+          "released": "2017-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Paris",
+          "artist": "The Chainsmokers",
+          "released": "2017-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Slide",
+          "artist": "Calvin Harris feat. Frank Ocean & Migos",
+          "released": "2017-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "There for You",
+          "artist": "Martin Garrix & Troye Sivan",
+          "released": "2017-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Lonely Together",
+          "artist": "Avicii feat. Rita Ora",
+          "released": "2017-08",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Happier",
+          "artist": "Marshmello & Bastille",
+          "released": "2018-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "One Kiss",
+          "artist": "Calvin Harris & Dua Lipa",
+          "released": "2018-04",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "The Middle",
+          "artist": "Zedd, Maren Morris & Grey",
+          "released": "2018-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Friends",
+          "artist": "Marshmello & Anne-Marie",
+          "released": "2018-02",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Solo",
+          "artist": "Clean Bandit feat. Demi Lovato",
+          "released": "2018-05",
+          "fonte": "UK / YouTube"
+        },
+        {
+          "title": "Promises",
+          "artist": "Calvin Harris & Sam Smith",
+          "released": "2018-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Flames",
+          "artist": "David Guetta & Sia",
+          "released": "2018-03",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Electricity",
+          "artist": "Silk City & Dua Lipa",
+          "released": "2018-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "Close to Me",
+          "artist": "Ellie Goulding, Diplo & Swae Lee",
+          "released": "2018-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Happy Now",
+          "artist": "Zedd & Elley Duhé",
+          "released": "2018-07",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Roses (Imanbek Remix)",
+          "artist": "SAINt JHN",
+          "released": "2019-06",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Higher Love",
+          "artist": "Kygo & Whitney Houston",
+          "released": "2019-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Giant",
+          "artist": "Calvin Harris & Rag'n'Bone Man",
+          "released": "2019-01",
+          "fonte": "UK"
+        },
+        {
+          "title": "Piece of Your Heart",
+          "artist": "Meduza feat. Goodboys",
+          "released": "2019-01",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Breaking Me",
+          "artist": "Topic feat. A7S",
+          "released": "2019-12",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Ride It",
+          "artist": "Regard",
+          "released": "2019-07",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Lose Control",
+          "artist": "Meduza, Becky Hill & Goodboys",
+          "released": "2019-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Summer Days",
+          "artist": "Martin Garrix feat. Macklemore & Patrick Stump",
+          "released": "2019-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Takeaway",
+          "artist": "The Chainsmokers & Illenium feat. Lennon Stella",
+          "released": "2019-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Call You Mine",
+          "artist": "The Chainsmokers & Bebe Rexha",
+          "released": "2019-05",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Head & Heart",
+          "artist": "Joel Corry feat. MNEK",
+          "released": "2020-07",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Hypnotized",
+          "artist": "Purple Disco Machine & Sophie and the Giants",
+          "released": "2020-08",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Let's Love",
+          "artist": "David Guetta & Sia",
+          "released": "2020-09",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Paradise",
+          "artist": "Meduza feat. Dermot Kennedy",
+          "released": "2020-10",
+          "fonte": "UK"
+        },
+        {
+          "title": "Tick Tock",
+          "artist": "Clean Bandit & Mabel feat. 24kGoldn",
+          "released": "2020-09",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Cold Heart (Pnau Remix)",
+          "artist": "Elton John & Dua Lipa",
+          "released": "2021-08",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Where Are You Now",
+          "artist": "Lost Frequencies & Calum Scott",
+          "released": "2021-07",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Friday",
+          "artist": "Riton & Nightcrawlers feat. Mufasa & Hypeman",
+          "released": "2021-01",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Your Love (9PM)",
+          "artist": "ATB, Topic & A7S",
+          "released": "2021-01",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Heartbreak Anthem",
+          "artist": "Galantis, David Guetta & Little Mix",
+          "released": "2021-05",
+          "fonte": "UK"
+        },
+        {
+          "title": "Remember",
+          "artist": "Becky Hill & David Guetta",
+          "released": "2021-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Bed",
+          "artist": "Joel Corry, Raye & David Guetta",
+          "released": "2021-02",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "I'm Good (Blue)",
+          "artist": "David Guetta & Bebe Rexha",
+          "released": "2022-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Miss You",
+          "artist": "Oliver Tree & Robin Schulz",
+          "released": "2022-08",
+          "fonte": "Spotify / Europa"
+        },
+        {
+          "title": "Hold Me Closer",
+          "artist": "Elton John & Britney Spears",
+          "released": "2022-08",
+          "fonte": "Billboard Dance"
+        },
+        {
+          "title": "B.O.T.A. (Baddest of Them All)",
+          "artist": "Eliza Rose & Interplanetary Criminal",
+          "released": "2022-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Afraid to Feel",
+          "artist": "LF System",
+          "released": "2022-05",
+          "fonte": "UK"
+        },
+        {
+          "title": "10:35",
+          "artist": "Tiësto feat. Tate McRae",
+          "released": "2022-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Bad Memories",
+          "artist": "Meduza & James Carter feat. Elley Duhé & Fast Boy",
+          "released": "2022-04",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Crazy What Love Can Do",
+          "artist": "David Guetta, Becky Hill & Ella Henderson",
+          "released": "2022-03",
+          "fonte": "UK"
+        },
+        {
+          "title": "Hot in It",
+          "artist": "Tiësto & Charli XCX",
+          "released": "2022-06",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Strangers",
+          "artist": "Kenya Grace",
+          "released": "2023-09",
+          "fonte": "Billboard Dance YE / UK"
+        },
+        {
+          "title": "Miracle",
+          "artist": "Calvin Harris & Ellie Goulding",
+          "released": "2023-03",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Baby Don't Hurt Me",
+          "artist": "David Guetta, Anne-Marie & Coi Leray",
+          "released": "2023-04",
+          "fonte": "Spotify / Billboard Dance"
+        },
+        {
+          "title": "Prada",
+          "artist": "cassö, Raye & D-Block Europe",
+          "released": "2023-08",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Padam Padam",
+          "artist": "Kylie Minogue",
+          "released": "2023-05",
+          "fonte": "UK"
+        },
+        {
+          "title": "Desire",
+          "artist": "Calvin Harris & Sam Smith",
+          "released": "2023-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "Lay Low",
+          "artist": "Tiësto",
+          "released": "2023-01",
+          "fonte": "Spotify"
+        }
+      ]
+    }
+  }
+}

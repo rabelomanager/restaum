@@ -1,0 +1,2500 @@
+{
+  "genero": "hip-hop",
+  "origem": "internacional",
+  "anos": {
+    "1986": {
+      "songs": [
+        {
+          "title": "Walk This Way",
+          "artist": "Run-D.M.C.",
+          "released": "1986-07",
+          "fonte": "Billboard / conhecimento"
+        },
+        {
+          "title": "(You Gotta) Fight for Your Right (To Party!)",
+          "artist": "Beastie Boys",
+          "released": "1986-12",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "My Adidas",
+          "artist": "Run-D.M.C.",
+          "released": "1986-05",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eric B. Is President",
+          "artist": "Eric B. & Rakim",
+          "released": "1986-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Peter Piper",
+          "artist": "Run-D.M.C.",
+          "released": "1986-05",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Girls Ain't Nothing but Trouble",
+          "artist": "DJ Jazzy Jeff & The Fresh Prince",
+          "released": "1986-09",
+          "fonte": "UK"
+        },
+        {
+          "title": "The Bridge",
+          "artist": "MC Shan",
+          "released": "1986-06",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Push It",
+          "artist": "Salt-N-Pepa",
+          "released": "1987-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "I Need Love",
+          "artist": "LL Cool J",
+          "released": "1987-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Paid in Full",
+          "artist": "Eric B. & Rakim",
+          "released": "1987-10",
+          "fonte": "UK / conhecimento"
+        },
+        {
+          "title": "It's Tricky",
+          "artist": "Run-D.M.C.",
+          "released": "1987-02",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Brass Monkey",
+          "artist": "Beastie Boys",
+          "released": "1987-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "No Sleep till Brooklyn",
+          "artist": "Beastie Boys",
+          "released": "1987-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "Rebel Without a Pause",
+          "artist": "Public Enemy",
+          "released": "1987-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "I Know You Got Soul",
+          "artist": "Eric B. & Rakim",
+          "released": "1987-04",
+          "fonte": "UK"
+        },
+        {
+          "title": "The Bridge Is Over",
+          "artist": "Boogie Down Productions",
+          "released": "1987-03",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Top Billin'",
+          "artist": "Audio Two",
+          "released": "1987-08",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Straight Outta Compton",
+          "artist": "N.W.A",
+          "released": "1988-08",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Wild Thing",
+          "artist": "Tone Lōc",
+          "released": "1988-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "It Takes Two",
+          "artist": "Rob Base and DJ E-Z Rock",
+          "released": "1988-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Parents Just Don't Understand",
+          "artist": "DJ Jazzy Jeff & The Fresh Prince",
+          "released": "1988-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Fuck tha Police",
+          "artist": "N.W.A",
+          "released": "1988-08",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "Don't Believe the Hype",
+          "artist": "Public Enemy",
+          "released": "1988-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Nightmare on My Street",
+          "artist": "DJ Jazzy Jeff & The Fresh Prince",
+          "released": "1988-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Gangsta Gangsta",
+          "artist": "N.W.A",
+          "released": "1988-11",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Microphone Fiend",
+          "artist": "Eric B. & Rakim",
+          "released": "1988-07",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Follow the Leader",
+          "artist": "Eric B. & Rakim",
+          "released": "1988-06",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Fight the Power",
+          "artist": "Public Enemy",
+          "released": "1989-06",
+          "fonte": "conhecimento / Spotify"
+        },
+        {
+          "title": "Funky Cold Medina",
+          "artist": "Tone Lōc",
+          "released": "1989-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Bust a Move",
+          "artist": "Young MC",
+          "released": "1989-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Just a Friend",
+          "artist": "Biz Markie",
+          "released": "1989-09",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Me Myself and I",
+          "artist": "De La Soul",
+          "released": "1989-03",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Express Yourself",
+          "artist": "N.W.A",
+          "released": "1989-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Hey Ladies",
+          "artist": "Beastie Boys",
+          "released": "1989-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Ladies First",
+          "artist": "Queen Latifah feat. Monie Love",
+          "released": "1989-11",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Ice Ice Baby",
+          "artist": "Vanilla Ice",
+          "released": "1990-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "U Can't Touch This",
+          "artist": "MC Hammer",
+          "released": "1990-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "The Humpty Dance",
+          "artist": "Digital Underground",
+          "released": "1990-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Can I Kick It?",
+          "artist": "A Tribe Called Quest",
+          "released": "1990-11",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Pray",
+          "artist": "MC Hammer",
+          "released": "1990-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Around the Way Girl",
+          "artist": "LL Cool J",
+          "released": "1990-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "911 Is a Joke",
+          "artist": "Public Enemy",
+          "released": "1990-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bonita Applebum",
+          "artist": "A Tribe Called Quest",
+          "released": "1990-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Welcome to the Terrordome",
+          "artist": "Public Enemy",
+          "released": "1990-01",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Summertime",
+          "artist": "DJ Jazzy Jeff & The Fresh Prince",
+          "released": "1991-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "O.P.P.",
+          "artist": "Naughty by Nature",
+          "released": "1991-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Let's Talk About Sex",
+          "artist": "Salt-N-Pepa",
+          "released": "1991-08",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Mama Said Knock You Out",
+          "artist": "LL Cool J",
+          "released": "1991-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Set Adrift on Memory Bliss",
+          "artist": "P.M. Dawn",
+          "released": "1991-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Now That We Found Love",
+          "artist": "Heavy D & the Boyz",
+          "released": "1991-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Check the Rhime",
+          "artist": "A Tribe Called Quest",
+          "released": "1991-08",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "How I Could Just Kill a Man",
+          "artist": "Cypress Hill",
+          "released": "1991-07",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Can't Truss It",
+          "artist": "Public Enemy",
+          "released": "1991-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Baby Got Back",
+          "artist": "Sir Mix-a-Lot",
+          "released": "1992-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Jump",
+          "artist": "Kris Kross",
+          "released": "1992-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Nuthin' but a 'G' Thang",
+          "artist": "Dr. Dre feat. Snoop Dogg",
+          "released": "1992-11",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Jump Around",
+          "artist": "House of Pain",
+          "released": "1992-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Rump Shaker",
+          "artist": "Wreckx-n-Effect",
+          "released": "1992-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Tennessee",
+          "artist": "Arrested Development",
+          "released": "1992-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Scenario",
+          "artist": "A Tribe Called Quest",
+          "released": "1992-03",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "People Everyday",
+          "artist": "Arrested Development",
+          "released": "1992-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "They Reminisce Over You (T.R.O.Y.)",
+          "artist": "Pete Rock & CL Smooth",
+          "released": "1992-04",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Hip Hop Hooray",
+          "artist": "Naughty by Nature",
+          "released": "1992-12",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Whoomp! (There It Is)",
+          "artist": "Tag Team",
+          "released": "1993-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "It Was a Good Day",
+          "artist": "Ice Cube",
+          "released": "1993-02",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Insane in the Brain",
+          "artist": "Cypress Hill",
+          "released": "1993-06",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Shoop",
+          "artist": "Salt-N-Pepa",
+          "released": "1993-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Who Am I? (What's My Name?)",
+          "artist": "Snoop Doggy Dogg",
+          "released": "1993-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Fuck wit Dre Day (And Everybody's Celebratin')",
+          "artist": "Dr. Dre feat. Snoop Doggy Dogg",
+          "released": "1993-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Let Me Ride",
+          "artist": "Dr. Dre",
+          "released": "1993-09",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Slam",
+          "artist": "Onyx",
+          "released": "1993-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Passin' Me By",
+          "artist": "The Pharcyde",
+          "released": "1993-03",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Award Tour",
+          "artist": "A Tribe Called Quest",
+          "released": "1993-10",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Gin and Juice",
+          "artist": "Snoop Doggy Dogg",
+          "released": "1994-01",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Regulate",
+          "artist": "Warren G & Nate Dogg",
+          "released": "1994-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Juicy",
+          "artist": "The Notorious B.I.G.",
+          "released": "1994-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Big Poppa",
+          "artist": "The Notorious B.I.G.",
+          "released": "1994-12",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "C.R.E.A.M.",
+          "artist": "Wu-Tang Clan",
+          "released": "1994-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Fantastic Voyage",
+          "artist": "Coolio",
+          "released": "1994-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Flava in Ya Ear",
+          "artist": "Craig Mack",
+          "released": "1994-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Tootsee Roll",
+          "artist": "69 Boyz",
+          "released": "1994-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Funkdafied",
+          "artist": "Da Brat",
+          "released": "1994-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "N.Y. State of Mind",
+          "artist": "Nas",
+          "released": "1994-04",
+          "fonte": "Spotify (faixa de álbum)"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Gangsta's Paradise",
+          "artist": "Coolio feat. L.V.",
+          "released": "1995-08",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "California Love",
+          "artist": "2Pac feat. Dr. Dre & Roger Troutman",
+          "released": "1995-12",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Dear Mama",
+          "artist": "2Pac",
+          "released": "1995-02",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "One More Chance (Remix)",
+          "artist": "The Notorious B.I.G.",
+          "released": "1995-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "I'll Be There for You/You're All I Need to Get By",
+          "artist": "Method Man feat. Mary J. Blige",
+          "released": "1995-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hey Lover",
+          "artist": "LL Cool J feat. Boyz II Men",
+          "released": "1995-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shook Ones (Part II)",
+          "artist": "Mobb Deep",
+          "released": "1995-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Keep Their Heads Ringin'",
+          "artist": "Dr. Dre",
+          "released": "1995-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "1st of tha Month",
+          "artist": "Bone Thugs-n-Harmony",
+          "released": "1995-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shimmy Shimmy Ya",
+          "artist": "Ol' Dirty Bastard",
+          "released": "1995-03",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Killing Me Softly with His Song",
+          "artist": "Fugees",
+          "released": "1996-05",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Tha Crossroads",
+          "artist": "Bone Thugs-n-Harmony",
+          "released": "1996-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hit 'Em Up",
+          "artist": "2Pac feat. Outlawz",
+          "released": "1996-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "How Do U Want It",
+          "artist": "2Pac feat. K-Ci & JoJo",
+          "released": "1996-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ready or Not",
+          "artist": "Fugees",
+          "released": "1996-09",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "I Ain't Mad at Cha",
+          "artist": "2Pac feat. Danny Boy",
+          "released": "1996-09",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Hail Mary",
+          "artist": "Makaveli",
+          "released": "1996-11",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "If I Ruled the World (Imagine That)",
+          "artist": "Nas feat. Lauryn Hill",
+          "released": "1996-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Woo Hah!! Got You All in Check",
+          "artist": "Busta Rhymes",
+          "released": "1996-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Elevators (Me & You)",
+          "artist": "OutKast",
+          "released": "1996-07",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "I'll Be Missing You",
+          "artist": "Puff Daddy & Faith Evans feat. 112",
+          "released": "1997-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hypnotize",
+          "artist": "The Notorious B.I.G.",
+          "released": "1997-03",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Mo Money Mo Problems",
+          "artist": "The Notorious B.I.G. feat. Puff Daddy & Mase",
+          "released": "1997-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Can't Nobody Hold Me Down",
+          "artist": "Puff Daddy feat. Mase",
+          "released": "1997-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Men in Black",
+          "artist": "Will Smith",
+          "released": "1997-06",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Feel So Good",
+          "artist": "Mase",
+          "released": "1997-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "The Rain (Supa Dupa Fly)",
+          "artist": "Missy Elliott",
+          "released": "1997-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Put Your Hands Where My Eyes Could See",
+          "artist": "Busta Rhymes",
+          "released": "1997-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "It's All About the Benjamins",
+          "artist": "Puff Daddy & the Family",
+          "released": "1997-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Been Around the World",
+          "artist": "Puff Daddy feat. The Notorious B.I.G. & Mase",
+          "released": "1997-10",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Gettin' Jiggy wit It",
+          "artist": "Will Smith",
+          "released": "1998-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Changes",
+          "artist": "2Pac feat. Talent",
+          "released": "1998-10",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Doo Wop (That Thing)",
+          "artist": "Lauryn Hill",
+          "released": "1998-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Ghetto Supastar (That Is What You Are)",
+          "artist": "Pras feat. Ol' Dirty Bastard & Mýa",
+          "released": "1998-06",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Hard Knock Life (Ghetto Anthem)",
+          "artist": "Jay-Z",
+          "released": "1998-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Intergalactic",
+          "artist": "Beastie Boys",
+          "released": "1998-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Ruff Ryders' Anthem",
+          "artist": "DMX",
+          "released": "1998-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Rosa Parks",
+          "artist": "OutKast",
+          "released": "1998-09",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Can I Get A...",
+          "artist": "Jay-Z feat. Amil & Ja Rule",
+          "released": "1998-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Make 'Em Say Uhh!",
+          "artist": "Master P feat. Fiend, Silkk the Shocker, Mia X & Mystikal",
+          "released": "1998-02",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Still D.R.E.",
+          "artist": "Dr. Dre feat. Snoop Dogg",
+          "released": "1999-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "My Name Is",
+          "artist": "Eminem",
+          "released": "1999-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Wild Wild West",
+          "artist": "Will Smith feat. Dru Hill & Kool Moe Dee",
+          "released": "1999-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Back That Azz Up",
+          "artist": "Juvenile feat. Mannie Fresh & Lil Wayne",
+          "released": "1999-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Guilty Conscience",
+          "artist": "Eminem feat. Dr. Dre",
+          "released": "1999-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Hot Boyz",
+          "artist": "Missy Elliott feat. Nas, Eve & Q-Tip",
+          "released": "1999-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Satisfy You",
+          "artist": "Puff Daddy feat. R. Kelly",
+          "released": "1999-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "You Got Me",
+          "artist": "The Roots feat. Erykah Badu",
+          "released": "1999-02",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bling Bling",
+          "artist": "B.G. feat. Cash Money Millionaires",
+          "released": "1999-06",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Vivrant Thing",
+          "artist": "Q-Tip",
+          "released": "1999-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "The Real Slim Shady",
+          "artist": "Eminem",
+          "released": "2000-04",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Stan",
+          "artist": "Eminem feat. Dido",
+          "released": "2000-11",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Ms. Jackson",
+          "artist": "OutKast",
+          "released": "2000-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "The Next Episode",
+          "artist": "Dr. Dre feat. Snoop Dogg",
+          "released": "2000-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Forgot About Dre",
+          "artist": "Dr. Dre feat. Eminem",
+          "released": "2000-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Big Pimpin'",
+          "artist": "Jay-Z feat. UGK",
+          "released": "2000-04",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Country Grammar (Hot Shit)",
+          "artist": "Nelly",
+          "released": "2000-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Party Up (Up in Here)",
+          "artist": "DMX",
+          "released": "2000-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shake Ya Ass",
+          "artist": "Mystikal",
+          "released": "2000-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "B.O.B. (Bombs Over Baghdad)",
+          "artist": "OutKast",
+          "released": "2000-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Get Ur Freak On",
+          "artist": "Missy Elliott",
+          "released": "2001-03",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Always on Time",
+          "artist": "Ja Rule feat. Ashanti",
+          "released": "2001-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ride wit Me",
+          "artist": "Nelly feat. City Spud",
+          "released": "2001-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Izzo (H.O.V.A.)",
+          "artist": "Jay-Z",
+          "released": "2001-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Area Codes",
+          "artist": "Ludacris feat. Nate Dogg",
+          "released": "2001-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Livin' It Up",
+          "artist": "Ja Rule feat. Case",
+          "released": "2001-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "One Minute Man",
+          "artist": "Missy Elliott feat. Ludacris",
+          "released": "2001-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Purple Pills",
+          "artist": "D12",
+          "released": "2001-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Rollout (My Business)",
+          "artist": "Ludacris",
+          "released": "2001-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bad Boy for Life",
+          "artist": "P. Diddy, Black Rob & Mark Curry",
+          "released": "2001-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Lose Yourself",
+          "artist": "Eminem",
+          "released": "2002-10",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Without Me",
+          "artist": "Eminem",
+          "released": "2002-05",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Hot in Herre",
+          "artist": "Nelly",
+          "released": "2002-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Dilemma",
+          "artist": "Nelly feat. Kelly Rowland",
+          "released": "2002-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Work It",
+          "artist": "Missy Elliott",
+          "released": "2002-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Cleanin' Out My Closet",
+          "artist": "Eminem",
+          "released": "2002-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "'03 Bonnie & Clyde",
+          "artist": "Jay-Z feat. Beyoncé",
+          "released": "2002-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Gangsta Lovin'",
+          "artist": "Eve feat. Alicia Keys",
+          "released": "2002-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Hey Ma",
+          "artist": "Cam'ron feat. Juelz Santana",
+          "released": "2002-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Oh Boy",
+          "artist": "Cam'ron feat. Juelz Santana",
+          "released": "2002-04",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "In da Club",
+          "artist": "50 Cent",
+          "released": "2003-01",
+          "fonte": "Billboard YE #1"
+        },
+        {
+          "title": "Hey Ya!",
+          "artist": "Outkast",
+          "released": "2003-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Where Is the Love?",
+          "artist": "The Black Eyed Peas",
+          "released": "2003-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "The Way You Move",
+          "artist": "Outkast feat. Sleepy Brown",
+          "released": "2003-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "21 Questions",
+          "artist": "50 Cent feat. Nate Dogg",
+          "released": "2003-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "P.I.M.P.",
+          "artist": "50 Cent",
+          "released": "2003-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Get Low",
+          "artist": "Lil Jon & the East Side Boyz feat. Ying Yang Twins",
+          "released": "2003-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shake Ya Tailfeather",
+          "artist": "Nelly, P. Diddy & Murphy Lee",
+          "released": "2003-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Stand Up",
+          "artist": "Ludacris feat. Shawnna",
+          "released": "2003-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Right Thurr",
+          "artist": "Chingy",
+          "released": "2003-04",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Drop It Like It's Hot",
+          "artist": "Snoop Dogg feat. Pharrell",
+          "released": "2004-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Lean Back",
+          "artist": "Terror Squad",
+          "released": "2004-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Let's Get It Started",
+          "artist": "The Black Eyed Peas",
+          "released": "2004-06",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Jesus Walks",
+          "artist": "Kanye West",
+          "released": "2004-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Just Lose It",
+          "artist": "Eminem",
+          "released": "2004-09",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "99 Problems",
+          "artist": "Jay-Z",
+          "released": "2004-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Tipsy",
+          "artist": "J-Kwon",
+          "released": "2004-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Numb/Encore",
+          "artist": "Jay-Z & Linkin Park",
+          "released": "2004-11",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Dirt Off Your Shoulder",
+          "artist": "Jay-Z",
+          "released": "2004-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Hey Mama",
+          "artist": "The Black Eyed Peas",
+          "released": "2004-01",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Gold Digger",
+          "artist": "Kanye West feat. Jamie Foxx",
+          "released": "2005-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Candy Shop",
+          "artist": "50 Cent feat. Olivia",
+          "released": "2005-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hate It or Love It",
+          "artist": "The Game feat. 50 Cent",
+          "released": "2005-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Mockingbird",
+          "artist": "Eminem",
+          "released": "2005-04",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "My Humps",
+          "artist": "The Black Eyed Peas",
+          "released": "2005-09",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Don't Phunk with My Heart",
+          "artist": "The Black Eyed Peas",
+          "released": "2005-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Lose Control",
+          "artist": "Missy Elliott feat. Ciara & Fatman Scoop",
+          "released": "2005-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Like Toy Soldiers",
+          "artist": "Eminem",
+          "released": "2005-01",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Just a Lil Bit",
+          "artist": "50 Cent",
+          "released": "2005-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Grillz",
+          "artist": "Nelly feat. Paul Wall, Ali & Gipp",
+          "released": "2005-11",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Smack That",
+          "artist": "Akon feat. Eminem",
+          "released": "2006-08",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Ridin'",
+          "artist": "Chamillionaire feat. Krayzie Bone",
+          "released": "2006-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Shake That",
+          "artist": "Eminem feat. Nate Dogg",
+          "released": "2006-01",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "What You Know",
+          "artist": "T.I.",
+          "released": "2006-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "It's Goin' Down",
+          "artist": "Yung Joc",
+          "released": "2006-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Pump It",
+          "artist": "The Black Eyed Peas",
+          "released": "2006-02",
+          "fonte": "UK / YouTube"
+        },
+        {
+          "title": "Hustlin'",
+          "artist": "Rick Ross",
+          "released": "2006-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Money Maker",
+          "artist": "Ludacris feat. Pharrell",
+          "released": "2006-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Snap Yo Fingers",
+          "artist": "Lil Jon feat. E-40 & Sean Paul of YoungBloodZ",
+          "released": "2006-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Chain Hang Low",
+          "artist": "Jibbs",
+          "released": "2006-07",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Low",
+          "artist": "Flo Rida feat. T-Pain",
+          "released": "2007-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Stronger",
+          "artist": "Kanye West",
+          "released": "2007-07",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Crank That (Soulja Boy)",
+          "artist": "Soulja Boy",
+          "released": "2007-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Flashing Lights",
+          "artist": "Kanye West feat. Dwele",
+          "released": "2007-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Good Life",
+          "artist": "Kanye West feat. T-Pain",
+          "released": "2007-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Ayo Technology",
+          "artist": "50 Cent feat. Justin Timberlake & Timbaland",
+          "released": "2007-08",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "This Is Why I'm Hot",
+          "artist": "Mims",
+          "released": "2007-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Party Like a Rockstar",
+          "artist": "Shop Boyz",
+          "released": "2007-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Can't Tell Me Nothing",
+          "artist": "Kanye West",
+          "released": "2007-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "I Get Money",
+          "artist": "50 Cent",
+          "released": "2007-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Lollipop",
+          "artist": "Lil Wayne feat. Static Major",
+          "released": "2008-03",
+          "fonte": "Billboard YE #1"
+        },
+        {
+          "title": "Live Your Life",
+          "artist": "T.I. feat. Rihanna",
+          "released": "2008-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Whatever You Like",
+          "artist": "T.I.",
+          "released": "2008-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Heartless",
+          "artist": "Kanye West",
+          "released": "2008-11",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Love Lockdown",
+          "artist": "Kanye West",
+          "released": "2008-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Paper Planes",
+          "artist": "M.I.A.",
+          "released": "2008-02",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "A Milli",
+          "artist": "Lil Wayne",
+          "released": "2008-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Day 'n' Nite",
+          "artist": "Kid Cudi",
+          "released": "2008-02",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Swagga Like Us",
+          "artist": "Jay-Z & T.I. feat. Kanye West & Lil Wayne",
+          "released": "2008-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Got Money",
+          "artist": "Lil Wayne feat. T-Pain",
+          "released": "2008-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Empire State of Mind",
+          "artist": "Jay-Z feat. Alicia Keys",
+          "released": "2009-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Right Round",
+          "artist": "Flo Rida",
+          "released": "2009-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Run This Town",
+          "artist": "Jay-Z feat. Rihanna & Kanye West",
+          "released": "2009-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Nothin' on You",
+          "artist": "B.o.B feat. Bruno Mars",
+          "released": "2009-12",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Forever",
+          "artist": "Drake, Kanye West, Lil Wayne & Eminem",
+          "released": "2009-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Best I Ever Had",
+          "artist": "Drake",
+          "released": "2009-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "BedRock",
+          "artist": "Young Money feat. Lloyd",
+          "released": "2009-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Crack a Bottle",
+          "artist": "Eminem, Dr. Dre & 50 Cent",
+          "released": "2009-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Sugar",
+          "artist": "Flo Rida feat. Wynter",
+          "released": "2009-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Every Girl",
+          "artist": "Young Money",
+          "released": "2009-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Love the Way You Lie",
+          "artist": "Eminem feat. Rihanna",
+          "released": "2010-08",
+          "fonte": "Billboard YE / YouTube"
+        },
+        {
+          "title": "Not Afraid",
+          "artist": "Eminem",
+          "released": "2010-04",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Airplanes",
+          "artist": "B.o.B feat. Hayley Williams",
+          "released": "2010-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Black and Yellow",
+          "artist": "Wiz Khalifa",
+          "released": "2010-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Runaway",
+          "artist": "Kanye West feat. Pusha T",
+          "released": "2010-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Power",
+          "artist": "Kanye West",
+          "released": "2010-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Monster",
+          "artist": "Kanye West feat. Jay-Z, Rick Ross, Nicki Minaj & Bon Iver",
+          "released": "2010-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Over",
+          "artist": "Drake",
+          "released": "2010-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "No Hands",
+          "artist": "Waka Flocka Flame feat. Roscoe Dash & Wale",
+          "released": "2010-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Moment 4 Life",
+          "artist": "Nicki Minaj feat. Drake",
+          "released": "2010-12",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Can't Hold Us",
+          "artist": "Macklemore & Ryan Lewis feat. Ray Dalton",
+          "released": "2011-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Super Bass",
+          "artist": "Nicki Minaj",
+          "released": "2011-04",
+          "fonte": "Billboard YE / YouTube"
+        },
+        {
+          "title": "Niggas in Paris",
+          "artist": "Jay-Z & Kanye West",
+          "released": "2011-09",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Young, Wild & Free",
+          "artist": "Snoop Dogg & Wiz Khalifa feat. Bruno Mars",
+          "released": "2011-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "All of the Lights",
+          "artist": "Kanye West",
+          "released": "2011-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "The Motto",
+          "artist": "Drake feat. Lil Wayne",
+          "released": "2011-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Headlines",
+          "artist": "Drake",
+          "released": "2011-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Look at Me Now",
+          "artist": "Chris Brown feat. Lil Wayne & Busta Rhymes",
+          "released": "2011-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Lighters",
+          "artist": "Bad Meets Evil feat. Bruno Mars",
+          "released": "2011-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Rack City",
+          "artist": "Tyga",
+          "released": "2011-11",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Thrift Shop",
+          "artist": "Macklemore & Ryan Lewis feat. Wanz",
+          "released": "2012-08",
+          "fonte": "Billboard YE / YouTube"
+        },
+        {
+          "title": "Swimming Pools (Drank)",
+          "artist": "Kendrick Lamar",
+          "released": "2012-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Same Love",
+          "artist": "Macklemore & Ryan Lewis feat. Mary Lambert",
+          "released": "2012-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Mercy",
+          "artist": "Kanye West, Big Sean, Pusha T & 2 Chainz",
+          "released": "2012-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Whistle",
+          "artist": "Flo Rida",
+          "released": "2012-04",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Money Trees",
+          "artist": "Kendrick Lamar feat. Jay Rock",
+          "released": "2012-10",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "Fuckin' Problems",
+          "artist": "A$AP Rocky feat. Drake, 2 Chainz & Kendrick Lamar",
+          "released": "2012-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Clique",
+          "artist": "Kanye West, Jay-Z & Big Sean",
+          "released": "2012-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Pop That",
+          "artist": "French Montana feat. Rick Ross, Drake & Lil Wayne",
+          "released": "2012-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bandz a Make Her Dance",
+          "artist": "Juicy J feat. Lil Wayne & 2 Chainz",
+          "released": "2012-09",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "The Monster",
+          "artist": "Eminem feat. Rihanna",
+          "released": "2013-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Rap God",
+          "artist": "Eminem",
+          "released": "2013-10",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Started from the Bottom",
+          "artist": "Drake",
+          "released": "2013-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Holy Grail",
+          "artist": "Jay-Z feat. Justin Timberlake",
+          "released": "2013-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bitch, Don't Kill My Vibe",
+          "artist": "Kendrick Lamar",
+          "released": "2013-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Power Trip",
+          "artist": "J. Cole feat. Miguel",
+          "released": "2013-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Love Me",
+          "artist": "Lil Wayne feat. Drake & Future",
+          "released": "2013-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Berzerk",
+          "artist": "Eminem",
+          "released": "2013-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Black Skinhead",
+          "artist": "Kanye West",
+          "released": "2013-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Versace",
+          "artist": "Migos",
+          "released": "2013-06",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Fancy",
+          "artist": "Iggy Azalea feat. Charli XCX",
+          "released": "2014-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Trap Queen",
+          "artist": "Fetty Wap",
+          "released": "2014-04",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Anaconda",
+          "artist": "Nicki Minaj",
+          "released": "2014-08",
+          "fonte": "YouTube / Billboard"
+        },
+        {
+          "title": "0 to 100 / The Catch Up",
+          "artist": "Drake",
+          "released": "2014-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Lifestyle",
+          "artist": "Rich Gang feat. Young Thug & Rich Homie Quan",
+          "released": "2014-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Hot Nigga",
+          "artist": "Bobby Shmurda",
+          "released": "2014-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Tuesday",
+          "artist": "ILoveMakonnen feat. Drake",
+          "released": "2014-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Only",
+          "artist": "Nicki Minaj feat. Drake, Lil Wayne & Chris Brown",
+          "released": "2014-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "CoCo",
+          "artist": "O.T. Genasis",
+          "released": "2014-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Studio",
+          "artist": "ScHoolboy Q feat. BJ the Chicago Kid",
+          "released": "2014-05",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "See You Again",
+          "artist": "Wiz Khalifa feat. Charlie Puth",
+          "released": "2015-03",
+          "fonte": "Billboard YE / YouTube"
+        },
+        {
+          "title": "Hotline Bling",
+          "artist": "Drake",
+          "released": "2015-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "White Iverson",
+          "artist": "Post Malone",
+          "released": "2015-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Panda",
+          "artist": "Desiigner",
+          "released": "2015-12",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Jumpman",
+          "artist": "Drake & Future",
+          "released": "2015-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "679",
+          "artist": "Fetty Wap feat. Remy Boyz",
+          "released": "2015-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Antidote",
+          "artist": "Travis Scott",
+          "released": "2015-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Watch Me (Whip/Nae Nae)",
+          "artist": "Silentó",
+          "released": "2015-05",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Back to Back",
+          "artist": "Drake",
+          "released": "2015-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Alright",
+          "artist": "Kendrick Lamar",
+          "released": "2015-06",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "One Dance",
+          "artist": "Drake feat. Wizkid & Kyla",
+          "released": "2016-04",
+          "fonte": "Spotify / Billboard YE"
+        },
+        {
+          "title": "Congratulations",
+          "artist": "Post Malone feat. Quavo",
+          "released": "2016-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Bad and Boujee",
+          "artist": "Migos feat. Lil Uzi Vert",
+          "released": "2016-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Black Beatles",
+          "artist": "Rae Sremmurd feat. Gucci Mane",
+          "released": "2016-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Goosebumps",
+          "artist": "Travis Scott feat. Kendrick Lamar",
+          "released": "2016-09",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Fake Love",
+          "artist": "Drake",
+          "released": "2016-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Caroline",
+          "artist": "Aminé",
+          "released": "2016-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Broccoli",
+          "artist": "DRAM feat. Lil Yachty",
+          "released": "2016-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bounce Back",
+          "artist": "Big Sean",
+          "released": "2016-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Low Life",
+          "artist": "Future feat. The Weeknd",
+          "released": "2016-01",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Rockstar",
+          "artist": "Post Malone feat. 21 Savage",
+          "released": "2017-09",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "HUMBLE.",
+          "artist": "Kendrick Lamar",
+          "released": "2017-03",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "XO Tour Llif3",
+          "artist": "Lil Uzi Vert",
+          "released": "2017-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Mask Off",
+          "artist": "Future",
+          "released": "2017-04",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Bodak Yellow",
+          "artist": "Cardi B",
+          "released": "2017-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Unforgettable",
+          "artist": "French Montana feat. Swae Lee",
+          "released": "2017-04",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Gucci Gang",
+          "artist": "Lil Pump",
+          "released": "2017-08",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "1-800-273-8255",
+          "artist": "Logic feat. Alessia Cara & Khalid",
+          "released": "2017-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "DNA.",
+          "artist": "Kendrick Lamar",
+          "released": "2017-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Jocelyn Flores",
+          "artist": "XXXTentacion",
+          "released": "2017-08",
+          "fonte": "Spotify (faixa de álbum)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "God's Plan",
+          "artist": "Drake",
+          "released": "2018-01",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Sunflower",
+          "artist": "Post Malone & Swae Lee",
+          "released": "2018-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Sicko Mode",
+          "artist": "Travis Scott",
+          "released": "2018-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Lucid Dreams",
+          "artist": "Juice WRLD",
+          "released": "2018-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "SAD!",
+          "artist": "XXXTentacion",
+          "released": "2018-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "In My Feelings",
+          "artist": "Drake",
+          "released": "2018-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Psycho",
+          "artist": "Post Malone feat. Ty Dolla $ign",
+          "released": "2018-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Better Now",
+          "artist": "Post Malone",
+          "released": "2018-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Nice for What",
+          "artist": "Drake",
+          "released": "2018-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Wow.",
+          "artist": "Post Malone",
+          "released": "2018-12",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Highest in the Room",
+          "artist": "Travis Scott",
+          "released": "2019-10",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Ransom",
+          "artist": "Lil Tecca",
+          "released": "2019-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Goodbyes",
+          "artist": "Post Malone feat. Young Thug",
+          "released": "2019-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Panini",
+          "artist": "Lil Nas X",
+          "released": "2019-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Middle Child",
+          "artist": "J. Cole",
+          "released": "2019-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Suge",
+          "artist": "DaBaby",
+          "released": "2019-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bop",
+          "artist": "DaBaby",
+          "released": "2019-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Money in the Grave",
+          "artist": "Drake feat. Rick Ross",
+          "released": "2019-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Bandit",
+          "artist": "Juice WRLD & YoungBoy Never Broke Again",
+          "released": "2019-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Ballin'",
+          "artist": "Mustard feat. Roddy Ricch",
+          "released": "2019-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "The Box",
+          "artist": "Roddy Ricch",
+          "released": "2020-01",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Mood",
+          "artist": "24kGoldn feat. Iann Dior",
+          "released": "2020-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Rockstar",
+          "artist": "DaBaby feat. Roddy Ricch",
+          "released": "2020-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "WAP",
+          "artist": "Cardi B feat. Megan Thee Stallion",
+          "released": "2020-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Life Is Good",
+          "artist": "Future feat. Drake",
+          "released": "2020-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Laugh Now Cry Later",
+          "artist": "Drake feat. Lil Durk",
+          "released": "2020-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Savage (Remix)",
+          "artist": "Megan Thee Stallion feat. Beyoncé",
+          "released": "2020-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "What's Poppin",
+          "artist": "Jack Harlow",
+          "released": "2020-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Toosie Slide",
+          "artist": "Drake",
+          "released": "2020-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Lemonade",
+          "artist": "Internet Money & Gunna feat. Don Toliver & Nav",
+          "released": "2020-08",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Industry Baby",
+          "artist": "Lil Nas X & Jack Harlow",
+          "released": "2021-07",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Way 2 Sexy",
+          "artist": "Drake feat. Future & Young Thug",
+          "released": "2021-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Rapstar",
+          "artist": "Polo G",
+          "released": "2021-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Family Ties",
+          "artist": "Baby Keem & Kendrick Lamar",
+          "released": "2021-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Up",
+          "artist": "Cardi B",
+          "released": "2021-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Big Energy",
+          "artist": "Latto",
+          "released": "2021-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Super Gremlin",
+          "artist": "Kodak Black",
+          "released": "2021-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Knife Talk",
+          "artist": "Drake feat. 21 Savage & Project Pat",
+          "released": "2021-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Girls Want Girls",
+          "artist": "Drake feat. Lil Baby",
+          "released": "2021-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Wants and Needs",
+          "artist": "Drake feat. Lil Baby",
+          "released": "2021-03",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Rich Flex",
+          "artist": "Drake & 21 Savage",
+          "released": "2022-11",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Wait for U",
+          "artist": "Future feat. Drake & Tems",
+          "released": "2022-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "First Class",
+          "artist": "Jack Harlow",
+          "released": "2022-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Super Freaky Girl",
+          "artist": "Nicki Minaj",
+          "released": "2022-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Jimmy Cooks",
+          "artist": "Drake feat. 21 Savage",
+          "released": "2022-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Players",
+          "artist": "Coi Leray",
+          "released": "2022-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Doja",
+          "artist": "Central Cee",
+          "released": "2022-07",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Just Wanna Rock",
+          "artist": "Lil Uzi Vert",
+          "released": "2022-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Pushin P",
+          "artist": "Gunna & Future feat. Young Thug",
+          "released": "2022-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Superhero (Heroes & Villains)",
+          "artist": "Metro Boomin, Future & Chris Brown",
+          "released": "2022-12",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Creepin'",
+          "artist": "Metro Boomin, The Weeknd & 21 Savage",
+          "released": "2023-01",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Paint the Town Red",
+          "artist": "Doja Cat",
+          "released": "2023-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Lovin on Me",
+          "artist": "Jack Harlow",
+          "released": "2023-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Sprinter",
+          "artist": "Dave & Central Cee",
+          "released": "2023-06",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Fukumean",
+          "artist": "Gunna",
+          "released": "2023-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "First Person Shooter",
+          "artist": "Drake feat. J. Cole",
+          "released": "2023-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "FE!N",
+          "artist": "Travis Scott feat. Playboi Carti",
+          "released": "2023-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "IDGAF",
+          "artist": "Drake feat. Yeat",
+          "released": "2023-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "All My Life",
+          "artist": "Lil Durk feat. J. Cole",
+          "released": "2023-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Barbie World",
+          "artist": "Nicki Minaj & Ice Spice with Aqua",
+          "released": "2023-06",
+          "fonte": "Billboard / Spotify"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Not Like Us",
+          "artist": "Kendrick Lamar",
+          "released": "2024-05",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Luther",
+          "artist": "Kendrick Lamar & SZA",
+          "released": "2024-11",
+          "fonte": "Billboard Rap YE 2025"
+        },
+        {
+          "title": "Like That",
+          "artist": "Future, Metro Boomin & Kendrick Lamar",
+          "released": "2024-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "tv off",
+          "artist": "Kendrick Lamar",
+          "released": "2024-11",
+          "fonte": "Billboard Rap YE 2025"
+        },
+        {
+          "title": "Carnival",
+          "artist": "¥$, Kanye West & Ty Dolla $ign",
+          "released": "2024-03",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Squabble Up",
+          "artist": "Kendrick Lamar",
+          "released": "2024-11",
+          "fonte": "Billboard Rap YE 2025"
+        },
+        {
+          "title": "Big Dawgs",
+          "artist": "Hanumankind & Kalmi",
+          "released": "2024-07",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Houdini",
+          "artist": "Eminem",
+          "released": "2024-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Euphoria",
+          "artist": "Kendrick Lamar",
+          "released": "2024-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Sticky",
+          "artist": "Tyler, the Creator feat. GloRilla, Sexyy Red & Lil Wayne",
+          "released": "2024-10",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Nokia",
+          "artist": "Drake",
+          "released": "2025-02",
+          "fonte": "Apple Music / Billboard"
+        },
+        {
+          "title": "Anxiety",
+          "artist": "Doechii",
+          "released": "2025-03",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Evil J0rdan",
+          "artist": "Playboi Carti",
+          "released": "2025-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "What Did I Miss?",
+          "artist": "Drake",
+          "released": "2025-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Chains & Whips",
+          "artist": "Clipse feat. Kendrick Lamar",
+          "released": "2025-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Tweaker",
+          "artist": "Gelo",
+          "released": "2025-01",
+          "fonte": "Rolling Stone / viral"
+        }
+      ]
+    }
+  }
+}

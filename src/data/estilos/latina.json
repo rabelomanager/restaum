@@ -1,0 +1,1402 @@
+{
+  "genero": "latina",
+  "origem": "internacional",
+  "anos": {
+    "1995": {
+      "songs": [
+        {
+          "title": "Macarena (Bayside Boys Mix)",
+          "artist": "Los del Río",
+          "released": "1995-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Dreaming of You",
+          "artist": "Selena",
+          "released": "1995-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Estoy Aquí",
+          "artist": "Shakira",
+          "released": "1995-08",
+          "fonte": "Billboard Latin / YouTube"
+        },
+        {
+          "title": "I Could Fall in Love",
+          "artist": "Selena",
+          "released": "1995-06",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Dónde Estás Corazón",
+          "artist": "Shakira",
+          "released": "1995-11",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Si Tú Te Vas",
+          "artist": "Enrique Iglesias",
+          "released": "1995-09",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Abriendo Puertas",
+          "artist": "Gloria Estefan",
+          "released": "1995-09",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "La Copa de la Vida",
+          "artist": "Ricky Martin",
+          "released": "1998-03",
+          "fonte": "Europa / Billboard Latin"
+        },
+        {
+          "title": "Suavemente",
+          "artist": "Elvis Crespo",
+          "released": "1998-04",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Ciega, Sordomuda",
+          "artist": "Shakira",
+          "released": "1998-08",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Vuelve",
+          "artist": "Ricky Martin",
+          "released": "1998-01",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Inevitable",
+          "artist": "Shakira",
+          "released": "1998-11",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Tú",
+          "artist": "Shakira",
+          "released": "1998-10",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Livin' la Vida Loca",
+          "artist": "Ricky Martin",
+          "released": "1999-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Maria Maria",
+          "artist": "Santana feat. The Product G&B",
+          "released": "1999-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Mambo No. 5 (A Little Bit of...)",
+          "artist": "Lou Bega",
+          "released": "1999-04",
+          "fonte": "Europa / Billboard"
+        },
+        {
+          "title": "Bailamos",
+          "artist": "Enrique Iglesias",
+          "released": "1999-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ojos Así",
+          "artist": "Shakira",
+          "released": "1999-07",
+          "fonte": "Billboard Latin / YouTube"
+        },
+        {
+          "title": "I Need to Know",
+          "artist": "Marc Anthony",
+          "released": "1999-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "She's All I Ever Had",
+          "artist": "Ricky Martin",
+          "released": "1999-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Rhythm Divine",
+          "artist": "Enrique Iglesias",
+          "released": "1999-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shake Your Bon-Bon",
+          "artist": "Ricky Martin",
+          "released": "1999-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "No Me Ames",
+          "artist": "Jennifer Lopez & Marc Anthony",
+          "released": "1999-01",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "She Bangs",
+          "artist": "Ricky Martin",
+          "released": "2000-09",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Be with You",
+          "artist": "Enrique Iglesias",
+          "released": "2000-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Corazón Espinado",
+          "artist": "Santana feat. Maná",
+          "released": "2000-03",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Let's Get Loud",
+          "artist": "Jennifer Lopez",
+          "released": "2000-03",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "You Sang to Me",
+          "artist": "Marc Anthony",
+          "released": "2000-03",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Whenever, Wherever",
+          "artist": "Shakira",
+          "released": "2001-08",
+          "fonte": "Billboard / Europa"
+        },
+        {
+          "title": "Hero",
+          "artist": "Enrique Iglesias",
+          "released": "2001-09",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Nobody Wants to Be Lonely",
+          "artist": "Ricky Martin with Christina Aguilera",
+          "released": "2001-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Azul",
+          "artist": "Cristian Castro",
+          "released": "2001-04",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Loaded",
+          "artist": "Ricky Martin",
+          "released": "2001-04",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Underneath Your Clothes",
+          "artist": "Shakira",
+          "released": "2002-02",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Escape",
+          "artist": "Enrique Iglesias",
+          "released": "2002-01",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Obsesión",
+          "artist": "Aventura",
+          "released": "2002-03",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Objection (Tango)",
+          "artist": "Shakira",
+          "released": "2002-09",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "A Dios le Pido",
+          "artist": "Juanes",
+          "released": "2002-09",
+          "fonte": "Billboard Latin / Spotify"
+        },
+        {
+          "title": "Te Dejo Madrid",
+          "artist": "Shakira",
+          "released": "2002-06",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Fotografía",
+          "artist": "Juanes feat. Nelly Furtado",
+          "released": "2002-04",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Es Por Ti",
+          "artist": "Juanes",
+          "released": "2002-11",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Ave María",
+          "artist": "David Bisbal",
+          "released": "2002-04",
+          "fonte": "Espanha / Billboard Latin"
+        },
+        {
+          "title": "Quizás",
+          "artist": "Enrique Iglesias",
+          "released": "2002-09",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Tal Vez",
+          "artist": "Ricky Martin",
+          "released": "2003-02",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Dale Don Dale",
+          "artist": "Don Omar",
+          "released": "2003-07",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dile",
+          "artist": "Don Omar",
+          "released": "2003-09",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Pobre Diabla",
+          "artist": "Don Omar",
+          "released": "2003-11",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Mientes Tan Bien",
+          "artist": "Sin Bandera",
+          "released": "2003-03",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Gasolina",
+          "artist": "Daddy Yankee",
+          "released": "2004-07",
+          "fonte": "Billboard / YouTube"
+        },
+        {
+          "title": "Oye Mi Canto",
+          "artist": "N.O.R.E. feat. Daddy Yankee, Nina Sky, Gem Star & Big Mato",
+          "released": "2004-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Volverte a Ver",
+          "artist": "Juanes",
+          "released": "2004-08",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Nada Valgo Sin Tu Amor",
+          "artist": "Juanes",
+          "released": "2004-11",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Te Quise Tanto",
+          "artist": "Paulina Rubio",
+          "released": "2004-07",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Valió la Pena",
+          "artist": "Marc Anthony",
+          "released": "2004-06",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Saoco",
+          "artist": "Wisin & Daddy Yankee",
+          "released": "2004-04",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "La Tortura",
+          "artist": "Shakira feat. Alejandro Sanz",
+          "released": "2005-04",
+          "fonte": "Billboard Latin YE / YouTube"
+        },
+        {
+          "title": "La Camisa Negra",
+          "artist": "Juanes",
+          "released": "2005-05",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Rakata",
+          "artist": "Wisin & Yandel",
+          "released": "2005-05",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Rompe",
+          "artist": "Daddy Yankee",
+          "released": "2005-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Atrévete-te-te",
+          "artist": "Calle 13",
+          "released": "2005-11",
+          "fonte": "Billboard Latin / Spotify"
+        },
+        {
+          "title": "Ella y Yo",
+          "artist": "Aventura feat. Don Omar",
+          "released": "2005-05",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Mayor Que Yo",
+          "artist": "Baby Ranks, Daddy Yankee, Tonny Tun Tun, Wisin & Yandel & Héctor el Father",
+          "released": "2005-06",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Hips Don't Lie",
+          "artist": "Shakira feat. Wyclef Jean",
+          "released": "2006-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Bendita Tu Luz",
+          "artist": "Maná feat. Juan Luis Guerra",
+          "released": "2006-07",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Labios Compartidos",
+          "artist": "Maná",
+          "released": "2006-06",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Down",
+          "artist": "Rakim & Ken-Y",
+          "released": "2006-03",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Llamé Pa' Verte (Bailando Sexy)",
+          "artist": "Wisin & Yandel",
+          "released": "2006-06",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Ahora Quién",
+          "artist": "Marc Anthony",
+          "released": "2006-06",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Me Enamora",
+          "artist": "Juanes",
+          "released": "2007-09",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Te Quiero",
+          "artist": "Flex",
+          "released": "2007-09",
+          "fonte": "Billboard Latin / YouTube"
+        },
+        {
+          "title": "Do You Know? (The Ping Pong Song)",
+          "artist": "Enrique Iglesias",
+          "released": "2007-03",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Impacto",
+          "artist": "Daddy Yankee",
+          "released": "2007-03",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Ella Me Levantó",
+          "artist": "Daddy Yankee",
+          "released": "2007-09",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Sexy Movimiento",
+          "artist": "Wisin & Yandel",
+          "released": "2007-07",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Qué Hiciste",
+          "artist": "Jennifer Lopez",
+          "released": "2007-01",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "She Wolf",
+          "artist": "Shakira",
+          "released": "2009-07",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "I Know You Want Me (Calle Ocho)",
+          "artist": "Pitbull",
+          "released": "2009-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hotel Room Service",
+          "artist": "Pitbull",
+          "released": "2009-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Por Un Segundo",
+          "artist": "Aventura",
+          "released": "2009-05",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Dile al Amor",
+          "artist": "Aventura",
+          "released": "2009-10",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Waka Waka (This Time for Africa)",
+          "artist": "Shakira feat. Freshlyground",
+          "released": "2010-05",
+          "fonte": "YouTube / Europa"
+        },
+        {
+          "title": "Danza Kuduro",
+          "artist": "Don Omar & Lucenzo",
+          "released": "2010-08",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Loca",
+          "artist": "Shakira feat. El Cata",
+          "released": "2010-09",
+          "fonte": "Billboard Latin / Europa"
+        },
+        {
+          "title": "I Like It",
+          "artist": "Enrique Iglesias feat. Pitbull",
+          "released": "2010-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Bon, Bon",
+          "artist": "Pitbull",
+          "released": "2010-08",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Cuando Me Enamoro",
+          "artist": "Enrique Iglesias feat. Juan Luis Guerra",
+          "released": "2010-04",
+          "fonte": "Billboard Latin YE"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Give Me Everything",
+          "artist": "Pitbull feat. Ne-Yo, Afrojack & Nayer",
+          "released": "2011-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "On the Floor",
+          "artist": "Jennifer Lopez feat. Pitbull",
+          "released": "2011-02",
+          "fonte": "Billboard YE / YouTube"
+        },
+        {
+          "title": "Rain Over Me",
+          "artist": "Pitbull feat. Marc Anthony",
+          "released": "2011-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Rabiosa",
+          "artist": "Shakira feat. Pitbull",
+          "released": "2011-04",
+          "fonte": "Europa / YouTube"
+        },
+        {
+          "title": "Taboo",
+          "artist": "Don Omar",
+          "released": "2011-01",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Promise",
+          "artist": "Romeo Santos feat. Usher",
+          "released": "2011-05",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Dutty Love",
+          "artist": "Don Omar feat. Natti Natasha",
+          "released": "2011-06",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "International Love",
+          "artist": "Pitbull feat. Chris Brown",
+          "released": "2011-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "You",
+          "artist": "Romeo Santos",
+          "released": "2011-10",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Limbo",
+          "artist": "Daddy Yankee",
+          "released": "2012-10",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Algo Me Gusta de Ti",
+          "artist": "Wisin & Yandel feat. Chris Brown & T-Pain",
+          "released": "2012-03",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Don't Stop the Party",
+          "artist": "Pitbull feat. TJR",
+          "released": "2012-09",
+          "fonte": "Europa"
+        },
+        {
+          "title": "Hasta Que Salga el Sol",
+          "artist": "Don Omar",
+          "released": "2012-07",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Zumba",
+          "artist": "Don Omar",
+          "released": "2012-07",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Back in Time",
+          "artist": "Pitbull",
+          "released": "2012-03",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Addicted to You",
+          "artist": "Shakira",
+          "released": "2012-04",
+          "fonte": "Europa"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Timber",
+          "artist": "Pitbull feat. Kesha",
+          "released": "2013-10",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Propuesta Indecente",
+          "artist": "Romeo Santos",
+          "released": "2013-08",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Vivir Mi Vida",
+          "artist": "Marc Anthony",
+          "released": "2013-04",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Feel This Moment",
+          "artist": "Pitbull feat. Christina Aguilera",
+          "released": "2013-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Loco",
+          "artist": "Enrique Iglesias feat. Romeo Santos",
+          "released": "2013-08",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Darte un Beso",
+          "artist": "Prince Royce",
+          "released": "2013-04",
+          "fonte": "Billboard Latin"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Bailando",
+          "artist": "Enrique Iglesias feat. Descemer Bueno & Gente de Zona",
+          "released": "2014-04",
+          "fonte": "YouTube / Billboard Latin YE"
+        },
+        {
+          "title": "6 AM",
+          "artist": "J Balvin feat. Farruko",
+          "released": "2014-02",
+          "fonte": "Billboard Latin / YouTube"
+        },
+        {
+          "title": "Ay Vamos",
+          "artist": "J Balvin",
+          "released": "2014-03",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Travesuras",
+          "artist": "Nicky Jam",
+          "released": "2014-07",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Odio",
+          "artist": "Romeo Santos feat. Drake",
+          "released": "2014-02",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Eres Mía",
+          "artist": "Romeo Santos",
+          "released": "2014-05",
+          "fonte": "Billboard Latin / YouTube"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "El Perdón",
+          "artist": "Nicky Jam & Enrique Iglesias",
+          "released": "2015-04",
+          "fonte": "Billboard Latin YE / YouTube"
+        },
+        {
+          "title": "Ginza",
+          "artist": "J Balvin",
+          "released": "2015-07",
+          "fonte": "Billboard Latin / Spotify"
+        },
+        {
+          "title": "La Gozadera",
+          "artist": "Gente de Zona feat. Marc Anthony",
+          "released": "2015-04",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Borro Cassette",
+          "artist": "Maluma",
+          "released": "2015-05",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Sígueme y Te Sigo",
+          "artist": "Daddy Yankee",
+          "released": "2015-01",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "La Mordidita",
+          "artist": "Ricky Martin feat. Yotuel",
+          "released": "2015-03",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Chantaje",
+          "artist": "Shakira feat. Maluma",
+          "released": "2016-10",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Me Rehúso",
+          "artist": "Danny Ocean",
+          "released": "2016-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "La Bicicleta",
+          "artist": "Carlos Vives & Shakira",
+          "released": "2016-05",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Duele el Corazón",
+          "artist": "Enrique Iglesias feat. Wisin",
+          "released": "2016-04",
+          "fonte": "Billboard Latin"
+        },
+        {
+          "title": "Hasta el Amanecer",
+          "artist": "Nicky Jam",
+          "released": "2016-01",
+          "fonte": "YouTube / Billboard Latin"
+        },
+        {
+          "title": "Reggaetón Lento (Bailemos)",
+          "artist": "CNCO",
+          "released": "2016-08",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Safari",
+          "artist": "J Balvin feat. Pharrell Williams, BIA & Sky",
+          "released": "2016-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Vente Pa' Ca",
+          "artist": "Ricky Martin feat. Maluma",
+          "released": "2016-09",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Otra Vez",
+          "artist": "Zion & Lennox feat. J Balvin",
+          "released": "2016-03",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Shaky Shaky",
+          "artist": "Daddy Yankee",
+          "released": "2016-04",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Despacito (Remix)",
+          "artist": "Luis Fonsi & Daddy Yankee feat. Justin Bieber",
+          "released": "2017-04",
+          "fonte": "Billboard YE / Spotify / YouTube"
+        },
+        {
+          "title": "Havana",
+          "artist": "Camila Cabello feat. Young Thug",
+          "released": "2017-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Mi Gente",
+          "artist": "J Balvin & Willy William",
+          "released": "2017-06",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Échame la Culpa",
+          "artist": "Luis Fonsi & Demi Lovato",
+          "released": "2017-11",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Felices los 4",
+          "artist": "Maluma",
+          "released": "2017-04",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Súbeme la Radio",
+          "artist": "Enrique Iglesias feat. Descemer Bueno & Zion & Lennox",
+          "released": "2017-02",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Criminal",
+          "artist": "Natti Natasha & Ozuna",
+          "released": "2017-09",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Escápate Conmigo",
+          "artist": "Wisin feat. Ozuna",
+          "released": "2017-04",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Mayores",
+          "artist": "Becky G feat. Bad Bunny",
+          "released": "2017-07",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Robarte un Beso",
+          "artist": "Carlos Vives & Sebastián Yatra",
+          "released": "2017-06",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "I Like It",
+          "artist": "Cardi B, Bad Bunny & J Balvin",
+          "released": "2018-05",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Taki Taki",
+          "artist": "DJ Snake feat. Selena Gomez, Ozuna & Cardi B",
+          "released": "2018-09",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Mía",
+          "artist": "Bad Bunny feat. Drake",
+          "released": "2018-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "X",
+          "artist": "Nicky Jam & J Balvin",
+          "released": "2018-03",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Te Boté (Remix)",
+          "artist": "Casper Mágico, Nio García, Darell, Nicky Jam, Ozuna & Bad Bunny",
+          "released": "2018-04",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Dura",
+          "artist": "Daddy Yankee",
+          "released": "2018-01",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Sin Pijama",
+          "artist": "Becky G & Natti Natasha",
+          "released": "2018-04",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Calma (Remix)",
+          "artist": "Pedro Capó & Farruko",
+          "released": "2018-10",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Adán y Eva",
+          "artist": "Paulo Londra",
+          "released": "2018-11",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Clandestino",
+          "artist": "Shakira & Maluma",
+          "released": "2018-06",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Tusa",
+          "artist": "Karol G & Nicki Minaj",
+          "released": "2019-11",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Con Calma",
+          "artist": "Daddy Yankee & Snow",
+          "released": "2019-01",
+          "fonte": "YouTube / Billboard Latin YE"
+        },
+        {
+          "title": "China",
+          "artist": "Anuel AA, Daddy Yankee, Karol G, Ozuna & J Balvin",
+          "released": "2019-07",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Callaíta",
+          "artist": "Bad Bunny & Tainy",
+          "released": "2019-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Otro Trago",
+          "artist": "Sech feat. Darell",
+          "released": "2019-04",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Ritmo (Bad Boys for Life)",
+          "artist": "The Black Eyed Peas & J Balvin",
+          "released": "2019-10",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "La Canción",
+          "artist": "J Balvin & Bad Bunny",
+          "released": "2019-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Secreto",
+          "artist": "Anuel AA & Karol G",
+          "released": "2019-01",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Vete",
+          "artist": "Bad Bunny",
+          "released": "2019-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Soltera (Remix)",
+          "artist": "Lunay, Daddy Yankee & Bad Bunny",
+          "released": "2019-06",
+          "fonte": "YouTube"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Dákiti",
+          "artist": "Bad Bunny & Jhay Cortez",
+          "released": "2020-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Hawái",
+          "artist": "Maluma",
+          "released": "2020-07",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Bichota",
+          "artist": "Karol G",
+          "released": "2020-10",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "La Noche de Anoche",
+          "artist": "Bad Bunny & Rosalía",
+          "released": "2020-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Safaera",
+          "artist": "Bad Bunny, Jowell & Randy & Ñengo Flow",
+          "released": "2020-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Yo Perreo Sola",
+          "artist": "Bad Bunny",
+          "released": "2020-03",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Relación",
+          "artist": "Sech",
+          "released": "2020-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Tattoo",
+          "artist": "Rauw Alejandro",
+          "released": "2020-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Vida de Rico",
+          "artist": "Camilo",
+          "released": "2020-09",
+          "fonte": "YouTube"
+        },
+        {
+          "title": "Si Veo a Tu Mamá",
+          "artist": "Bad Bunny",
+          "released": "2020-02",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Pepas",
+          "artist": "Farruko",
+          "released": "2021-06",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Todo de Ti",
+          "artist": "Rauw Alejandro",
+          "released": "2021-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Yonaguni",
+          "artist": "Bad Bunny",
+          "released": "2021-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Pareja del Año",
+          "artist": "Sebastián Yatra & Myke Towers",
+          "released": "2021-03",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Volví",
+          "artist": "Aventura & Bad Bunny",
+          "released": "2021-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Desesperados",
+          "artist": "Rauw Alejandro & Chencho Corleone",
+          "released": "2021-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "AM (Remix)",
+          "artist": "Nio García, J Balvin & Bad Bunny",
+          "released": "2021-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Fiel",
+          "artist": "Wisin, Jhay Cortez & Anuel AA",
+          "released": "2021-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Mon Amour (Remix)",
+          "artist": "Zzoilo & Aitana",
+          "released": "2021-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Lo Siento BB:/",
+          "artist": "Tainy, Bad Bunny & Julieta Venegas",
+          "released": "2021-10",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Me Porto Bonito",
+          "artist": "Bad Bunny & Chencho Corleone",
+          "released": "2022-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Tití Me Preguntó",
+          "artist": "Bad Bunny",
+          "released": "2022-05",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Quevedo: Bzrp Music Sessions, Vol. 52",
+          "artist": "Bizarrap & Quevedo",
+          "released": "2022-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Ojitos Lindos",
+          "artist": "Bad Bunny & Bomba Estéreo",
+          "released": "2022-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "La Bachata",
+          "artist": "Manuel Turizo",
+          "released": "2022-05",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Provenza",
+          "artist": "Karol G",
+          "released": "2022-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Efecto",
+          "artist": "Bad Bunny",
+          "released": "2022-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Moscow Mule",
+          "artist": "Bad Bunny",
+          "released": "2022-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Despechá",
+          "artist": "Rosalía",
+          "released": "2022-07",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Mamiii",
+          "artist": "Becky G & Karol G",
+          "released": "2022-02",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Shakira: Bzrp Music Sessions, Vol. 53",
+          "artist": "Bizarrap & Shakira",
+          "released": "2023-01",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Ella Baila Sola",
+          "artist": "Eslabon Armado & Peso Pluma",
+          "released": "2023-03",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "TQG",
+          "artist": "Karol G & Shakira",
+          "released": "2023-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "La Bebé (Remix)",
+          "artist": "Yng Lvcas & Peso Pluma",
+          "released": "2023-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Un x100to",
+          "artist": "Grupo Frontera & Bad Bunny",
+          "released": "2023-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Where She Goes",
+          "artist": "Bad Bunny",
+          "released": "2023-05",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Monaco",
+          "artist": "Bad Bunny",
+          "released": "2023-10",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Perro Negro",
+          "artist": "Bad Bunny & Feid",
+          "released": "2023-10",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Qlona",
+          "artist": "Karol G & Peso Pluma",
+          "released": "2023-08",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "Columbia",
+          "artist": "Quevedo",
+          "released": "2023-07",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Gata Only",
+          "artist": "FloyyMenor & Cris MJ",
+          "released": "2024-02",
+          "fonte": "Billboard Latin YE #1 / Spotify"
+        },
+        {
+          "title": "Si Antes Te Hubiera Conocido",
+          "artist": "Karol G",
+          "released": "2024-06",
+          "fonte": "Billboard Latin YE / Spotify"
+        },
+        {
+          "title": "Si No Quieres No",
+          "artist": "Luis R Conriquez & Neton Vega",
+          "released": "2024-01",
+          "fonte": "Billboard Latin YE"
+        },
+        {
+          "title": "+57",
+          "artist": "Karol G, Feid, DFZM, Ovy on the Drums, J Balvin, Maluma, Ryan Castro & Blessd",
+          "released": "2024-11",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Santa",
+          "artist": "Rvssian, Rauw Alejandro & Ayra Starr",
+          "released": "2024-02",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Soltera",
+          "artist": "Shakira",
+          "released": "2024-10",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Mírame",
+          "artist": "Blessd & Ovy on the Drums",
+          "released": "2024-02",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "DtMF",
+          "artist": "Bad Bunny",
+          "released": "2025-01",
+          "fonte": "Billboard Latin YE #1 / Spotify"
+        },
+        {
+          "title": "Baile Inolvidable",
+          "artist": "Bad Bunny",
+          "released": "2025-01",
+          "fonte": "Spotify Wrapped"
+        },
+        {
+          "title": "NuevaYoL",
+          "artist": "Bad Bunny",
+          "released": "2025-01",
+          "fonte": "Spotify Wrapped"
+        },
+        {
+          "title": "Voy a Llevarte pa PR",
+          "artist": "Bad Bunny",
+          "released": "2025-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Eoo",
+          "artist": "Bad Bunny",
+          "released": "2025-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Veldá",
+          "artist": "Bad Bunny, Omar Courtz & Dei V",
+          "released": "2025-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Capaz (Merengueton)",
+          "artist": "Alleh & Yorghaki",
+          "released": "2025-03",
+          "fonte": "Spotify"
+        }
+      ]
+    }
+  }
+}

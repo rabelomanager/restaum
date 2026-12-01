@@ -1,0 +1,614 @@
+{
+  "genero": "funk",
+  "origem": "brasil",
+  "anos": {
+    "2012": {
+      "songs": [
+        {
+          "title": "Ela É Top",
+          "artist": "MC Bola",
+          "released": "2012",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Plaque de 100",
+          "artist": "MC Guimê",
+          "released": "2012",
+          "fonte": "YouTube 2012 (Rolling Stone)"
+        },
+        {
+          "title": "Meiga e Abusada",
+          "artist": "Anitta",
+          "released": "2012",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Onde Eu Chego Paro Tudo",
+          "artist": "MC Boy do Charmes",
+          "released": "2012",
+          "fonte": "YouTube 2012 (Rolling Stone)"
+        },
+        {
+          "title": "Fala Mal de Mim",
+          "artist": "MC Beyoncé",
+          "released": "2012",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Tá Patrão",
+          "artist": "MC Guimê",
+          "released": "2012",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Beijinho no Ombro",
+          "artist": "Valesca Popozuda",
+          "released": "2013-12",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Ah Lelek Lek Lek",
+          "artist": "MC Federado e os Leleks",
+          "released": "2013",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Quadradinho de Oito",
+          "artist": "Bonde das Maravilhas",
+          "released": "2013",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "O Bonde Passou",
+          "artist": "MC Gui",
+          "released": "2013",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Bigode Grosso",
+          "artist": "MC Marcelly",
+          "released": "2013",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "País do Futebol",
+          "artist": "MC Guimê & Emicida",
+          "released": "2014",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Hoje",
+          "artist": "Ludmilla",
+          "released": "2014",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Te Ensinei Certin",
+          "artist": "Ludmilla",
+          "released": "2014",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Sonhar",
+          "artist": "MC Duduzinho",
+          "released": "2014",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Roça Roça",
+          "artist": "MC Brinquedo",
+          "released": "2014",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Baile de Favela",
+          "artist": "MC João",
+          "released": "2015",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Tá Tranquilo, Tá Favorável",
+          "artist": "MC Bin Laden",
+          "released": "2015",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Esqueci Como Namora",
+          "artist": "Nego do Borel",
+          "released": "2015",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Sem Querer",
+          "artist": "Ludmilla",
+          "released": "2015",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Dom Dom Dom",
+          "artist": "MC Pedrinho",
+          "released": "2015",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Bumbum Granada",
+          "artist": "MCs Zaac & Jerry",
+          "released": "2016",
+          "fonte": "YouTube (KondZilla)"
+        },
+        {
+          "title": "Deu Onda",
+          "artist": "MC G15",
+          "released": "2016",
+          "fonte": "Spotify (kworb) / conhecimento"
+        },
+        {
+          "title": "Malandramente",
+          "artist": "Dennis & MCs Nandinho & Nego Bam",
+          "released": "2016",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Olha a Explosão",
+          "artist": "MC Kevinho",
+          "released": "2016",
+          "fonte": "Spotify (kworb) / YouTube"
+        },
+        {
+          "title": "Cheia de Marra",
+          "artist": "MC Livinho",
+          "released": "2016",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Cheguei",
+          "artist": "Ludmilla",
+          "released": "2016",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Fazer Falta",
+          "artist": "MC Livinho",
+          "released": "2016",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Namorar pra Quê?",
+          "artist": "MC Kekel",
+          "released": "2016",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Bum Bum Tam Tam",
+          "artist": "MC Fioti",
+          "released": "2017-03",
+          "fonte": "YouTube (KondZilla)"
+        },
+        {
+          "title": "Vai Malandra",
+          "artist": "Anitta, MC Zaac, Maejor, Tropkillaz & DJ Yuri Martins",
+          "released": "2017-12",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Que Tiro Foi Esse",
+          "artist": "Jojo Todynho",
+          "released": "2017-12",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Jogo do Amor",
+          "artist": "MC Bruninho",
+          "released": "2017",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Encaixa",
+          "artist": "MC Kevinho & Léo Santana",
+          "released": "2017",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "O Grave Bater",
+          "artist": "MC Kevinho",
+          "released": "2017",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Agora Vai Sentar",
+          "artist": "MC Jhowzinho & MC Kadinho",
+          "released": "2017",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Envolvimento",
+          "artist": "MC Loma e as Gêmeas Lacração",
+          "released": "2018",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Ela É do Tipo",
+          "artist": "Kevin O Chris",
+          "released": "2018",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Amor de Verdade",
+          "artist": "MC Kekel & MC Rita",
+          "released": "2018",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Fuleragem",
+          "artist": "MC WM",
+          "released": "2018",
+          "fonte": "YouTube (KondZilla)"
+        },
+        {
+          "title": "Só Quer Vrau",
+          "artist": "MC MM & DJ RD",
+          "released": "2018",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Tá Tum Tum",
+          "artist": "Kevinho & Simone & Simaria",
+          "released": "2018",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Só Surubinha de Leve",
+          "artist": "MC Diguinho",
+          "released": "2018-01",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Lei do Retorno",
+          "artist": "MC Don Juan & MC Hariel",
+          "released": "2018",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Vamos pra Gaiola",
+          "artist": "MC Kevin o Chris",
+          "released": "2018",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Me Solta",
+          "artist": "Nego do Borel",
+          "released": "2018",
+          "fonte": "YouTube / conhecimento"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Terremoto",
+          "artist": "Anitta & Kevinho",
+          "released": "2019",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Hoje Eu Vou Parar na Gaiola",
+          "artist": "MC Livinho & Rennan da Penha",
+          "released": "2019",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Tudo OK",
+          "artist": "Thiaguinho MT, Mila & JS o Mão de Ouro",
+          "released": "2019",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Quem Tem o Dom",
+          "artist": "Jerry Smith & Wesley Safadão",
+          "released": "2019",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bola Rebola",
+          "artist": "Tropkillaz, J Balvin, Anitta & MC Zaac",
+          "released": "2019",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Surtada (Remix Brega Funk)",
+          "artist": "Dadá Boladão, Tati Zaqui & OIK",
+          "released": "2019",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Tipo Gin",
+          "artist": "MC Kevin o Chris",
+          "released": "2019",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Cavalo de Troia",
+          "artist": "MC Kevin",
+          "released": "2019",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Lovezinho",
+          "artist": "Treyce",
+          "released": "2019",
+          "fonte": "Spotify (kworb)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Oh Juliana",
+          "artist": "MC Niack",
+          "released": "2020",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Desce pro Play (PA PA PA)",
+          "artist": "MC Zaac, Anitta & Tyga",
+          "released": "2020",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Galopa",
+          "artist": "Pedro Sampaio",
+          "released": "2020",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Deus É por Nós",
+          "artist": "MC Marks",
+          "released": "2020",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Te Prometo",
+          "artist": "Dennis & MC Don Juan",
+          "released": "2020",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Combatchy",
+          "artist": "Anitta, Lexa, Luísa Sonza & MC Rebecca",
+          "released": "2020",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Rainha da Favela",
+          "artist": "Ludmilla",
+          "released": "2020",
+          "fonte": "Spotify (kworb)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Bipolar",
+          "artist": "MC Don Juan, MC Davi & MC Pedrinho",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Vida Louca",
+          "artist": "MC Poze do Rodo",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Ai Preto",
+          "artist": "L7NNON, Os Hawaianos & Biel do Furduncinho",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Sentadão",
+          "artist": "Pedro Sampaio, Felipe Original & JS o Mão de Ouro",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Coração Gelado 2",
+          "artist": "DJ Boy, MC V7, MC Letto, MC Leozinho ZS, MC IG, MC Joãozinho VT, MC Davi & MC Kako",
+          "released": "2021",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Se Joga no Passinho",
+          "artist": "Brisa Star & Thiago Jhonathan",
+          "released": "2021",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "sentaDONA (Remix) s2",
+          "artist": "Luísa Sonza, Davi Kneip, MC Frog & DJ Gabriel do Borel",
+          "released": "2022",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Tubarão Te Amo",
+          "artist": "DJ LK da Escócia, Tchakabum, MC Ryan SP & MC Jhenny",
+          "released": "2022",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Chama Ela",
+          "artist": "Lexa & Pedro Sampaio",
+          "released": "2022",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Desenrola Bate Joga de Ladin",
+          "artist": "L7NNON & Os Hawaianos",
+          "released": "2022",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Botadinha Saliente",
+          "artist": "Rogerinho",
+          "released": "2022",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Toma Toma Vapo Vapo",
+          "artist": "MC Zaac",
+          "released": "2022",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Tá OK",
+          "artist": "Dennis & MC Kevin o Chris",
+          "released": "2023",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Let's Go 4",
+          "artist": "DJ GBR, MC IG, MC Ryan SP, MC PH, MC Davi, MC Don Juan, MC Luki, MC GP, MC Kadu & MC Hariel",
+          "released": "2023",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Dançarina",
+          "artist": "Pedro Sampaio & MC Pedrinho",
+          "released": "2023",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Automotivo Bibi Fogosa",
+          "artist": "Bibi Babydoll, DJ Brunin XM & KZA Produções",
+          "released": "2023",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "MONTAGEM - PR FUNK",
+          "artist": "S3BZS, MC GW & MC Menor do Alvorada",
+          "released": "2023",
+          "fonte": "Billboard Brasil"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "The Box Medley Funk 2",
+          "artist": "The Box, MC Brinquedo, MC Cebezinho, MC Tuto & MC Laranjinha",
+          "released": "2024",
+          "fonte": "Spotify Wrapped 2024 (#1 Brasil)"
+        },
+        {
+          "title": "Barbie",
+          "artist": "MC Tuto & DJ Glenner",
+          "released": "2024",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "MTG Quem Não Quer Sou Eu",
+          "artist": "DJ Topo & Seu Jorge",
+          "released": "2024",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Jetski",
+          "artist": "Pedro Sampaio, MC Meno K & Melody",
+          "released": "2024",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Sempre na Simplicidade",
+          "artist": "DJ Victor, MC Luuky & MC Ryan SP",
+          "released": "2024",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Te Maceto Depois do Baile",
+          "artist": "DJ Zigão, DJ Lafon do MD & MC Rodrigo do CN",
+          "released": "2024",
+          "fonte": "Billboard Brasil"
+        },
+        {
+          "title": "Quina da Cama",
+          "artist": "Pedro Sampaio",
+          "released": "2024",
+          "fonte": "Billboard Brasil"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Posso Até Não Te Dar Flores",
+          "artist": "DJ Japa NK, MC Ryan SP, MC Jacaré & MC Meno K",
+          "released": "2025-09",
+          "fonte": "Spotify (kworb) / Billboard Brasil Hot 100 #1"
+        },
+        {
+          "title": "Oh Garota Eu Quero Você Só pra Mim",
+          "artist": "Oruam, Zé Felipe & MC Tuto",
+          "released": "2025",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Me Postou no Daily (Festa do Big G)",
+          "artist": "MC GP, MC Lele JP, DJ Davi DogDog & DJ Andrabeat",
+          "released": "2025-09",
+          "fonte": "Spotify (kworb) / Apple Music"
+        },
+        {
+          "title": "Mãe Solteira",
+          "artist": "DG e Batidão Stronda, MC Davi, J. Eskine & MC G15",
+          "released": "2025",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Fui Mlk",
+          "artist": "Nilo, DJ Di Marques & MC Paiva",
+          "released": "2025",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sequência Feiticeira",
+          "artist": "Pedro Sampaio, MC GW, MC Jhey, MC Nito & MC Rodrigo do CN",
+          "released": "2025-11",
+          "fonte": "Spotify (kworb)"
+        }
+      ]
+    }
+  }
+}

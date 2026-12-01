@@ -1,0 +1,568 @@
+{
+  "genero": "folk",
+  "origem": "internacional",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Bridge over Troubled Water",
+          "artist": "Simon & Garfunkel",
+          "released": "1970-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fire and Rain",
+          "artist": "James Taylor",
+          "released": "1970-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wild World",
+          "artist": "Cat Stevens",
+          "released": "1970-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cecilia",
+          "artist": "Simon & Garfunkel",
+          "released": "1970-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Big Yellow Taxi",
+          "artist": "Joni Mitchell",
+          "released": "1970-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Teach Your Children",
+          "artist": "Crosby, Stills, Nash & Young",
+          "released": "1970-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Father and Son",
+          "artist": "Cat Stevens",
+          "released": "1970-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Woodstock",
+          "artist": "Crosby, Stills, Nash & Young",
+          "released": "1970-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "If You Could Read My Mind",
+          "artist": "Gordon Lightfoot",
+          "released": "1970-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "El Condor Pasa (If I Could)",
+          "artist": "Simon & Garfunkel",
+          "released": "1970-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "American Pie",
+          "artist": "Don McLean",
+          "released": "1971-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You've Got a Friend",
+          "artist": "James Taylor",
+          "released": "1971-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Me and Bobby McGee",
+          "artist": "Janis Joplin",
+          "released": "1971-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Peace Train",
+          "artist": "Cat Stevens",
+          "released": "1971-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Case of You",
+          "artist": "Joni Mitchell",
+          "released": "1971-06",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Moonshadow",
+          "artist": "Cat Stevens",
+          "released": "1971-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "A Horse with No Name",
+          "artist": "America",
+          "released": "1971-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Heart of Gold",
+          "artist": "Neil Young",
+          "released": "1972-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Vincent",
+          "artist": "Don McLean",
+          "released": "1972-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Old Man",
+          "artist": "Neil Young",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Morning Has Broken",
+          "artist": "Cat Stevens",
+          "released": "1972-01",
+          "fonte": "Wikipedia (verificado) / Billboard"
+        },
+        {
+          "title": "Ventura Highway",
+          "artist": "America",
+          "released": "1972-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Me and Julio Down by the Schoolyard",
+          "artist": "Paul Simon",
+          "released": "1972-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mother and Child Reunion",
+          "artist": "Paul Simon",
+          "released": "1972-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Don't Mess Around with Jim",
+          "artist": "Jim Croce",
+          "released": "1972-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Operator (That's Not the Way It Feels)",
+          "artist": "Jim Croce",
+          "released": "1972-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Taxi",
+          "artist": "Harry Chapin",
+          "released": "1972-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Bad, Bad Leroy Brown",
+          "artist": "Jim Croce",
+          "released": "1973-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Time in a Bottle",
+          "artist": "Jim Croce",
+          "released": "1973-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Knockin' on Heaven's Door",
+          "artist": "Bob Dylan",
+          "released": "1973-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kodachrome",
+          "artist": "Paul Simon",
+          "released": "1973-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Loves Me Like a Rock",
+          "artist": "Paul Simon",
+          "released": "1973-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Got a Name",
+          "artist": "Jim Croce",
+          "released": "1973-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Cat's in the Cradle",
+          "artist": "Harry Chapin",
+          "released": "1974-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sundown",
+          "artist": "Gordon Lightfoot",
+          "released": "1974-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tin Man",
+          "artist": "America",
+          "released": "1974-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Carefree Highway",
+          "artist": "Gordon Lightfoot",
+          "released": "1974-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I'll Have to Say I Love You in a Song",
+          "artist": "Jim Croce",
+          "released": "1974-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Forever Young",
+          "artist": "Bob Dylan",
+          "released": "1974-01",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "50 Ways to Leave Your Lover",
+          "artist": "Paul Simon",
+          "released": "1975-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Tangled Up in Blue",
+          "artist": "Bob Dylan",
+          "released": "1975-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sister Golden Hair",
+          "artist": "America",
+          "released": "1975-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hurricane",
+          "artist": "Bob Dylan",
+          "released": "1975-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "At Seventeen",
+          "artist": "Janis Ian",
+          "released": "1975-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shelter from the Storm",
+          "artist": "Bob Dylan",
+          "released": "1975-01",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Diamonds & Rust",
+          "artist": "Joan Baez",
+          "released": "1975-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Skinny Love",
+          "artist": "Bon Iver",
+          "released": "2008-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "White Winter Hymnal",
+          "artist": "Fleet Foxes",
+          "released": "2008-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Mykonos",
+          "artist": "Fleet Foxes",
+          "released": "2008-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Re: Stacks",
+          "artist": "Bon Iver",
+          "released": "2008-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Flume",
+          "artist": "Bon Iver",
+          "released": "2008-02",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Little Lion Man",
+          "artist": "Mumford & Sons",
+          "released": "2009-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Home",
+          "artist": "Edward Sharpe & the Magnetic Zeros",
+          "released": "2009-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Roll Away Your Stone",
+          "artist": "Mumford & Sons",
+          "released": "2009-10",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Awake My Soul",
+          "artist": "Mumford & Sons",
+          "released": "2009-10",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Winter Winds",
+          "artist": "Mumford & Sons",
+          "released": "2009-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Little Talks",
+          "artist": "Of Monsters and Men",
+          "released": "2011-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Holocene",
+          "artist": "Bon Iver",
+          "released": "2011-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Skinny Love",
+          "artist": "Birdy",
+          "released": "2011-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Helplessness Blues",
+          "artist": "Fleet Foxes",
+          "released": "2011-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Keep Your Head Up",
+          "artist": "Ben Howard",
+          "released": "2011-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Ho Hey",
+          "artist": "The Lumineers",
+          "released": "2012-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Let Her Go",
+          "artist": "Passenger",
+          "released": "2012-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Will Wait",
+          "artist": "Mumford & Sons",
+          "released": "2012-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Home",
+          "artist": "Phillip Phillips",
+          "released": "2012-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Stubborn Love",
+          "artist": "The Lumineers",
+          "released": "2012-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "King and Lionheart",
+          "artist": "Of Monsters and Men",
+          "released": "2012-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Mountain Sound",
+          "artist": "Of Monsters and Men",
+          "released": "2012-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Lover of the Light",
+          "artist": "Mumford & Sons",
+          "released": "2012-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ends of the Earth",
+          "artist": "Lord Huron",
+          "released": "2012-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Budapest",
+          "artist": "George Ezra",
+          "released": "2014-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Hold Back the River",
+          "artist": "James Bay",
+          "released": "2014-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Like Real People Do",
+          "artist": "Hozier",
+          "released": "2014-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Mess Is Mine",
+          "artist": "Vance Joy",
+          "released": "2014-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Holland Road",
+          "artist": "Mumford & Sons",
+          "released": "2014-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Let It Go",
+          "artist": "James Bay",
+          "released": "2015-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Night We Met",
+          "artist": "Lord Huron",
+          "released": "2015-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Fire and the Flood",
+          "artist": "Vance Joy",
+          "released": "2015-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Georgia",
+          "artist": "Vance Joy",
+          "released": "2015-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Blame It on Me",
+          "artist": "George Ezra",
+          "released": "2015-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Ophelia",
+          "artist": "The Lumineers",
+          "released": "2016-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Cleopatra",
+          "artist": "The Lumineers",
+          "released": "2016-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sleep on the Floor",
+          "artist": "The Lumineers",
+          "released": "2016-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Cherry Wine",
+          "artist": "Hozier",
+          "released": "2016-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Angela",
+          "artist": "The Lumineers",
+          "released": "2016-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    }
+  }
+}

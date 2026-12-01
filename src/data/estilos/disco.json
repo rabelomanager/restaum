@@ -1,0 +1,442 @@
+{
+  "genero": "disco",
+  "origem": "internacional",
+  "anos": {
+    "1974": {
+      "songs": [
+        {
+          "title": "Kung Fu Fighting",
+          "artist": "Carl Douglas",
+          "released": "1974-07",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Rock Your Baby",
+          "artist": "George McCrae",
+          "released": "1974-05",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Rock the Boat",
+          "artist": "The Hues Corporation",
+          "released": "1974-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Never Can Say Goodbye",
+          "artist": "Gloria Gaynor",
+          "released": "1974-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "TSOP (The Sound of Philadelphia)",
+          "artist": "MFSB feat. The Three Degrees",
+          "released": "1974-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "You're the First, the Last, My Everything",
+          "artist": "Barry White",
+          "released": "1974-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Do It ('Til You're Satisfied)",
+          "artist": "B.T. Express",
+          "released": "1974-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Get Dancin'",
+          "artist": "Disco-Tex and the Sex-O-Lettes",
+          "released": "1974-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Doctor's Orders",
+          "artist": "Carol Douglas",
+          "released": "1974-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shame, Shame, Shame",
+          "artist": "Shirley & Company",
+          "released": "1974-12",
+          "fonte": "Billboard / UK"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "That's the Way (I Like It)",
+          "artist": "KC and the Sunshine Band",
+          "released": "1975-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Love to Love You Baby",
+          "artist": "Donna Summer",
+          "released": "1975-06",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Get Down Tonight",
+          "artist": "KC and the Sunshine Band",
+          "released": "1975-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "The Hustle",
+          "artist": "Van McCoy",
+          "released": "1975-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Jive Talkin'",
+          "artist": "Bee Gees",
+          "released": "1975-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "You Sexy Thing",
+          "artist": "Hot Chocolate",
+          "released": "1975-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Fly, Robin, Fly",
+          "artist": "Silver Convention",
+          "released": "1975-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Nights on Broadway",
+          "artist": "Bee Gees",
+          "released": "1975-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Love Machine (Part 1)",
+          "artist": "The Miracles",
+          "released": "1975-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Bad Luck",
+          "artist": "Harold Melvin & the Blue Notes",
+          "released": "1975-03",
+          "fonte": "Billboard Dance"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Dancing Queen",
+          "artist": "ABBA",
+          "released": "1976-08",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Daddy Cool",
+          "artist": "Boney M.",
+          "released": "1976-02",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "You Should Be Dancing",
+          "artist": "Bee Gees",
+          "released": "1976-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Love Hangover",
+          "artist": "Diana Ross",
+          "released": "1976-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Car Wash",
+          "artist": "Rose Royce",
+          "released": "1976-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Disco Lady",
+          "artist": "Johnnie Taylor",
+          "released": "1976-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Don't Leave Me This Way",
+          "artist": "Thelma Houston",
+          "released": "1976-12",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "(Shake, Shake, Shake) Shake Your Booty",
+          "artist": "KC and the Sunshine Band",
+          "released": "1976-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "A Fifth of Beethoven",
+          "artist": "Walter Murphy & the Big Apple Band",
+          "released": "1976-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Turn the Beat Around",
+          "artist": "Vicki Sue Robinson",
+          "released": "1976-04",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Stayin' Alive",
+          "artist": "Bee Gees",
+          "released": "1977-12",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "How Deep Is Your Love",
+          "artist": "Bee Gees",
+          "released": "1977-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "I Feel Love",
+          "artist": "Donna Summer",
+          "released": "1977-07",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Best of My Love",
+          "artist": "The Emotions",
+          "released": "1977-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ma Baker",
+          "artist": "Boney M.",
+          "released": "1977-04",
+          "fonte": "Europa / UK"
+        },
+        {
+          "title": "Boogie Nights",
+          "artist": "Heatwave",
+          "released": "1977-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Love Is in the Air",
+          "artist": "John Paul Young",
+          "released": "1977-12",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "I'm Your Boogie Man",
+          "artist": "KC and the Sunshine Band",
+          "released": "1977-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Yes Sir, I Can Boogie",
+          "artist": "Baccara",
+          "released": "1977-05",
+          "fonte": "UK / Europa"
+        },
+        {
+          "title": "Dance, Dance, Dance (Yowsah, Yowsah, Yowsah)",
+          "artist": "Chic",
+          "released": "1977-09",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Night Fever",
+          "artist": "Bee Gees",
+          "released": "1978-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Le Freak",
+          "artist": "Chic",
+          "released": "1978-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Y.M.C.A.",
+          "artist": "Village People",
+          "released": "1978-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "I Will Survive",
+          "artist": "Gloria Gaynor",
+          "released": "1978-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Da Ya Think I'm Sexy?",
+          "artist": "Rod Stewart",
+          "released": "1978-11",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Too Much Heaven",
+          "artist": "Bee Gees",
+          "released": "1978-11",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Rasputin",
+          "artist": "Boney M.",
+          "released": "1978-08",
+          "fonte": "Europa / Spotify"
+        },
+        {
+          "title": "Last Dance",
+          "artist": "Donna Summer",
+          "released": "1978-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Boogie Oogie Oogie",
+          "artist": "A Taste of Honey",
+          "released": "1978-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Rivers of Babylon",
+          "artist": "Boney M.",
+          "released": "1978-04",
+          "fonte": "UK / Europa"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Don't Stop 'Til You Get Enough",
+          "artist": "Michael Jackson",
+          "released": "1979-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Bad Girls",
+          "artist": "Donna Summer",
+          "released": "1979-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Hot Stuff",
+          "artist": "Donna Summer",
+          "released": "1979-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Rock with You",
+          "artist": "Michael Jackson",
+          "released": "1979-11",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+          "artist": "ABBA",
+          "released": "1979-10",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Heart of Glass",
+          "artist": "Blondie",
+          "released": "1979-01",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Good Times",
+          "artist": "Chic",
+          "released": "1979-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "We Are Family",
+          "artist": "Sister Sledge",
+          "released": "1979-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ring My Bell",
+          "artist": "Anita Ward",
+          "released": "1979-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Boogie Wonderland",
+          "artist": "Earth, Wind & Fire with The Emotions",
+          "released": "1979-04",
+          "fonte": "Billboard / Spotify"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Funkytown",
+          "artist": "Lipps Inc.",
+          "released": "1980-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Upside Down",
+          "artist": "Diana Ross",
+          "released": "1980-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Celebration",
+          "artist": "Kool & the Gang",
+          "released": "1980-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "I'm Coming Out",
+          "artist": "Diana Ross",
+          "released": "1980-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Take Your Time (Do It Right)",
+          "artist": "The S.O.S. Band",
+          "released": "1980-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Never Knew Love Like This Before",
+          "artist": "Stephanie Mills",
+          "released": "1980-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Use It Up and Wear It Out",
+          "artist": "Odyssey",
+          "released": "1980-05",
+          "fonte": "UK"
+        },
+        {
+          "title": "Can't Stop the Music",
+          "artist": "Village People",
+          "released": "1980-05",
+          "fonte": "conhecimento"
+        }
+      ]
+    }
+  }
+}

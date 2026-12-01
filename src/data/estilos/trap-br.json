@@ -1,0 +1,200 @@
+{
+  "genero": "trap-br",
+  "origem": "brasil",
+  "anos": {
+    "2020": {
+      "songs": [
+        {
+          "title": "Máquina do Tempo",
+          "artist": "Matuê",
+          "released": "2020-09",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Amor de Fim de Noite",
+          "artist": "Orochi",
+          "released": "2020",
+          "fonte": "Spotify (kworb) / Metrópoles"
+        },
+        {
+          "title": "777-666",
+          "artist": "Matuê",
+          "released": "2020-09",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "É Sal",
+          "artist": "Matuê",
+          "released": "2020-09",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Gorilla Roxo",
+          "artist": "Matuê",
+          "released": "2020-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Malvadão 3",
+          "artist": "Xamã, Gustah & Neo Beats",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Quer Voar",
+          "artist": "Matuê",
+          "released": "2021-08",
+          "fonte": "Spotify (kworb) / Qobuz"
+        },
+        {
+          "title": "A Cara do Crime (Nós Incomoda)",
+          "artist": "MC Poze do Rodo, Bielzin, PL Quest & MC Cabelinho",
+          "released": "2021",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "M4",
+          "artist": "Teto & Matuê",
+          "released": "2021-01",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Mustang Preto",
+          "artist": "Teto",
+          "released": "2021-10",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Sem Dó",
+          "artist": "Matuê",
+          "released": "2021",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Paypal",
+          "artist": "Teto",
+          "released": "2021-04",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Groupies",
+          "artist": "Teto",
+          "released": "2021-09",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Vampiro",
+          "artist": "Matuê, Teto & WIU",
+          "released": "2022-04",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Fim de Semana no Rio",
+          "artist": "Teto",
+          "released": "2022-03",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Perdoa por Tudo Vida",
+          "artist": "Veigh",
+          "released": "2022-11",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "212",
+          "artist": "Chefin",
+          "released": "2022",
+          "fonte": "Deezer top 10 (Metrópoles)"
+        },
+        {
+          "title": "Ciumenta",
+          "artist": "WIU",
+          "released": "2022",
+          "fonte": "TecMundo (hits de 2022)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Novo Balanço",
+          "artist": "Veigh",
+          "released": "2023",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Conexões de Máfia",
+          "artist": "Matuê & Rich the Kid",
+          "released": "2023",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Melhor Só",
+          "artist": "KayBlack & Baco Exu do Blues",
+          "released": "2023",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Flow Espacial",
+          "artist": "Teto",
+          "released": "2023-01",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Clickbait",
+          "artist": "Veigh",
+          "released": "2023",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Preferida",
+          "artist": "KayBlack",
+          "released": "2023",
+          "fonte": "Billboard Brasil"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Crack com Mussilon",
+          "artist": "Matuê",
+          "released": "2024-09",
+          "fonte": "Spotify (kworb) / Billboard Brasil"
+        },
+        {
+          "title": "Melhor Vibe",
+          "artist": "MC Ryan SP, Filipe Ret, Caio Luccas, Chefin & Rocco",
+          "released": "2024",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Imagina Esse Cenário",
+          "artist": "Matuê",
+          "released": "2024-09",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Isso É Sério",
+          "artist": "Matuê",
+          "released": "2024-09",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Rolé na Favela de Nave",
+          "artist": "Oruam",
+          "released": "2024",
+          "fonte": "Spotify (kworb)"
+        }
+      ]
+    }
+  }
+}

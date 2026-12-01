@@ -1,0 +1,1742 @@
+{
+  "genero": "metal",
+  "origem": "internacional",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Paranoid",
+          "artist": "Black Sabbath",
+          "released": "1970-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "War Pigs",
+          "artist": "Black Sabbath",
+          "released": "1970-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Immigrant Song",
+          "artist": "Led Zeppelin",
+          "released": "1970-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Black Sabbath",
+          "artist": "Black Sabbath",
+          "released": "1970-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Child in Time",
+          "artist": "Deep Purple",
+          "released": "1970-06",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Black Night",
+          "artist": "Deep Purple",
+          "released": "1970-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "N.I.B.",
+          "artist": "Black Sabbath",
+          "released": "1970-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Planet Caravan",
+          "artist": "Black Sabbath",
+          "released": "1970-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Mississippi Queen",
+          "artist": "Mountain",
+          "released": "1970-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Iron Man",
+          "artist": "Black Sabbath",
+          "released": "1971-10",
+          "fonte": "Wikipedia (single EUA verificado) / Spotify"
+        },
+        {
+          "title": "Black Dog",
+          "artist": "Led Zeppelin",
+          "released": "1971-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Children of the Grave",
+          "artist": "Black Sabbath",
+          "released": "1971-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sweet Leaf",
+          "artist": "Black Sabbath",
+          "released": "1971-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "When the Levee Breaks",
+          "artist": "Led Zeppelin",
+          "released": "1971-11",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Into the Void",
+          "artist": "Black Sabbath",
+          "released": "1971-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Fireball",
+          "artist": "Deep Purple",
+          "released": "1971-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Strange Kind of Woman",
+          "artist": "Deep Purple",
+          "released": "1971-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Highway Star",
+          "artist": "Deep Purple",
+          "released": "1972-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Changes",
+          "artist": "Black Sabbath",
+          "released": "1972-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Supernaut",
+          "artist": "Black Sabbath",
+          "released": "1972-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Snowblind",
+          "artist": "Black Sabbath",
+          "released": "1972-09",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Space Truckin'",
+          "artist": "Deep Purple",
+          "released": "1972-03",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Lazy",
+          "artist": "Deep Purple",
+          "released": "1972-03",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Runnin' with the Devil",
+          "artist": "Van Halen",
+          "released": "1978-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Eruption",
+          "artist": "Van Halen",
+          "released": "1978-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Ain't Talkin' 'bout Love",
+          "artist": "Van Halen",
+          "released": "1978-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Really Got Me",
+          "artist": "Van Halen",
+          "released": "1978-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Long Live Rock 'n' Roll",
+          "artist": "Rainbow",
+          "released": "1978-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock 'n' Roll Damnation",
+          "artist": "AC/DC",
+          "released": "1978-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Highway to Hell",
+          "artist": "AC/DC",
+          "released": "1979-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Was Made for Lovin' You",
+          "artist": "Kiss",
+          "released": "1979-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Since You've Been Gone",
+          "artist": "Rainbow",
+          "released": "1979-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Overkill",
+          "artist": "Motörhead",
+          "released": "1979-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dance the Night Away",
+          "artist": "Van Halen",
+          "released": "1979-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bomber",
+          "artist": "Motörhead",
+          "released": "1979-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Girls Got Rhythm",
+          "artist": "AC/DC",
+          "released": "1979-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Back in Black",
+          "artist": "AC/DC",
+          "released": "1980-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "You Shook Me All Night Long",
+          "artist": "AC/DC",
+          "released": "1980-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crazy Train",
+          "artist": "Ozzy Osbourne",
+          "released": "1980-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hells Bells",
+          "artist": "AC/DC",
+          "released": "1980-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ace of Spades",
+          "artist": "Motörhead",
+          "released": "1980-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Breaking the Law",
+          "artist": "Judas Priest",
+          "released": "1980-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Living After Midnight",
+          "artist": "Judas Priest",
+          "released": "1980-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heaven and Hell",
+          "artist": "Black Sabbath",
+          "released": "1980-04",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Mr. Crowley",
+          "artist": "Ozzy Osbourne",
+          "released": "1980-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Running Free",
+          "artist": "Iron Maiden",
+          "released": "1980-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Flying High Again",
+          "artist": "Ozzy Osbourne",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "For Those About to Rock (We Salute You)",
+          "artist": "AC/DC",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Over the Mountain",
+          "artist": "Ozzy Osbourne",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Unchained",
+          "artist": "Van Halen",
+          "released": "1981-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bringin' On the Heartbreak",
+          "artist": "Def Leppard",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Mob Rules",
+          "artist": "Black Sabbath",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heading Out to the Highway",
+          "artist": "Judas Priest",
+          "released": "1981-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wrathchild",
+          "artist": "Iron Maiden",
+          "released": "1981-02",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Live Wire",
+          "artist": "Mötley Crüe",
+          "released": "1981-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Diary of a Madman",
+          "artist": "Ozzy Osbourne",
+          "released": "1981-11",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Run to the Hills",
+          "artist": "Iron Maiden",
+          "released": "1982-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Number of the Beast",
+          "artist": "Iron Maiden",
+          "released": "1982-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hallowed Be Thy Name",
+          "artist": "Iron Maiden",
+          "released": "1982-03",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "You've Got Another Thing Comin'",
+          "artist": "Judas Priest",
+          "released": "1982-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No One Like You",
+          "artist": "Scorpions",
+          "released": "1982-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Electric Eye",
+          "artist": "Judas Priest",
+          "released": "1982-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Iron Fist",
+          "artist": "Motörhead",
+          "released": "1982-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "The Trooper",
+          "artist": "Iron Maiden",
+          "released": "1983-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Holy Diver",
+          "artist": "Dio",
+          "released": "1983-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Photograph",
+          "artist": "Def Leppard",
+          "released": "1983-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rainbow in the Dark",
+          "artist": "Dio",
+          "released": "1983-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bark at the Moon",
+          "artist": "Ozzy Osbourne",
+          "released": "1983-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cum On Feel the Noize",
+          "artist": "Quiet Riot",
+          "released": "1983-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Seek & Destroy",
+          "artist": "Metallica",
+          "released": "1983-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Rock of Ages",
+          "artist": "Def Leppard",
+          "released": "1983-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Flight of Icarus",
+          "artist": "Iron Maiden",
+          "released": "1983-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Shout at the Devil",
+          "artist": "Mötley Crüe",
+          "released": "1983-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "We're Not Gonna Take It",
+          "artist": "Twisted Sister",
+          "released": "1984-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rock You Like a Hurricane",
+          "artist": "Scorpions",
+          "released": "1984-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Still Loving You",
+          "artist": "Scorpions",
+          "released": "1984-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Aces High",
+          "artist": "Iron Maiden",
+          "released": "1984-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "2 Minutes to Midnight",
+          "artist": "Iron Maiden",
+          "released": "1984-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "For Whom the Bell Tolls",
+          "artist": "Metallica",
+          "released": "1984-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Fade to Black",
+          "artist": "Metallica",
+          "released": "1984-07",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Round and Round",
+          "artist": "Ratt",
+          "released": "1984-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Wanna Rock",
+          "artist": "Twisted Sister",
+          "released": "1984-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Last in Line",
+          "artist": "Dio",
+          "released": "1984-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Master of Puppets",
+          "artist": "Metallica",
+          "released": "1986-03",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Raining Blood",
+          "artist": "Slayer",
+          "released": "1986-10",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Battery",
+          "artist": "Metallica",
+          "released": "1986-03",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Welcome Home (Sanitarium)",
+          "artist": "Metallica",
+          "released": "1986-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wasted Years",
+          "artist": "Iron Maiden",
+          "released": "1986-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Peace Sells",
+          "artist": "Megadeth",
+          "released": "1986-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Angel of Death",
+          "artist": "Slayer",
+          "released": "1986-10",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Shot in the Dark",
+          "artist": "Ozzy Osbourne",
+          "released": "1986-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Orion",
+          "artist": "Metallica",
+          "released": "1986-03",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Pour Some Sugar on Me",
+          "artist": "Def Leppard",
+          "released": "1987-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hysteria",
+          "artist": "Def Leppard",
+          "released": "1987-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Animal",
+          "artist": "Def Leppard",
+          "released": "1987-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Girls, Girls, Girls",
+          "artist": "Mötley Crüe",
+          "released": "1987-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wild Side",
+          "artist": "Mötley Crüe",
+          "released": "1987-05",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Dream Warriors",
+          "artist": "Dokken",
+          "released": "1987-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Indians",
+          "artist": "Anthrax",
+          "released": "1987-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Love Bites",
+          "artist": "Def Leppard",
+          "released": "1988-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Armageddon It",
+          "artist": "Def Leppard",
+          "released": "1988-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Harvester of Sorrow",
+          "artist": "Metallica",
+          "released": "1988-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "...And Justice for All",
+          "artist": "Metallica",
+          "released": "1988-08",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Blackened",
+          "artist": "Metallica",
+          "released": "1988-08",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Can I Play with Madness",
+          "artist": "Iron Maiden",
+          "released": "1988-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Evil That Men Do",
+          "artist": "Iron Maiden",
+          "released": "1988-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Want Out",
+          "artist": "Helloween",
+          "released": "1988-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Miracle Man",
+          "artist": "Ozzy Osbourne",
+          "released": "1988-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "In My Darkest Hour",
+          "artist": "Megadeth",
+          "released": "1988-01",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "One",
+          "artist": "Metallica",
+          "released": "1989-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Kickstart My Heart",
+          "artist": "Mötley Crüe",
+          "released": "1989-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dr. Feelgood",
+          "artist": "Mötley Crüe",
+          "released": "1989-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Poison",
+          "artist": "Alice Cooper",
+          "released": "1989-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "18 and Life",
+          "artist": "Skid Row",
+          "released": "1989-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Remember You",
+          "artist": "Skid Row",
+          "released": "1989-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Youth Gone Wild",
+          "artist": "Skid Row",
+          "released": "1989-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Heaven",
+          "artist": "Warrant",
+          "released": "1989-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Close My Eyes Forever",
+          "artist": "Lita Ford & Ozzy Osbourne",
+          "released": "1989-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Thunderstruck",
+          "artist": "AC/DC",
+          "released": "1990-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Holy Wars... The Punishment Due",
+          "artist": "Megadeth",
+          "released": "1990-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hangar 18",
+          "artist": "Megadeth",
+          "released": "1990-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cowboys from Hell",
+          "artist": "Pantera",
+          "released": "1990-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Cherry Pie",
+          "artist": "Warrant",
+          "released": "1990-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Painkiller",
+          "artist": "Judas Priest",
+          "released": "1990-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Moneytalks",
+          "artist": "AC/DC",
+          "released": "1990-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bring Your Daughter... to the Slaughter",
+          "artist": "Iron Maiden",
+          "released": "1990-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Seasons in the Abyss",
+          "artist": "Slayer",
+          "released": "1990-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Enter Sandman",
+          "artist": "Metallica",
+          "released": "1991-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Unforgiven",
+          "artist": "Metallica",
+          "released": "1991-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mama, I'm Coming Home",
+          "artist": "Ozzy Osbourne",
+          "released": "1991-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "No More Tears",
+          "artist": "Ozzy Osbourne",
+          "released": "1991-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Silent Lucidity",
+          "artist": "Queensrÿche",
+          "released": "1991-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Send Me an Angel",
+          "artist": "Scorpions",
+          "released": "1991-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Monkey Business",
+          "artist": "Skid Row",
+          "released": "1991-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Nothing Else Matters",
+          "artist": "Metallica",
+          "released": "1992-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Killing in the Name",
+          "artist": "Rage Against the Machine",
+          "released": "1992-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wherever I May Roam",
+          "artist": "Metallica",
+          "released": "1992-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Symphony of Destruction",
+          "artist": "Megadeth",
+          "released": "1992-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Fear of the Dark",
+          "artist": "Iron Maiden",
+          "released": "1992-05",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Mouth for War",
+          "artist": "Pantera",
+          "released": "1992-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Be Quick or Be Dead",
+          "artist": "Iron Maiden",
+          "released": "1992-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Thunder Kiss '65",
+          "artist": "White Zombie",
+          "released": "1992-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Sad but True",
+          "artist": "Metallica",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Walk",
+          "artist": "Pantera",
+          "released": "1993-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sober",
+          "artist": "Tool",
+          "released": "1993-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bullet in the Head",
+          "artist": "Rage Against the Machine",
+          "released": "1993-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sweating Bullets",
+          "artist": "Megadeth",
+          "released": "1993-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Until It Sleeps",
+          "artist": "Metallica",
+          "released": "1996-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bulls on Parade",
+          "artist": "Rage Against the Machine",
+          "released": "1996-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Hero of the Day",
+          "artist": "Metallica",
+          "released": "1996-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Stinkfist",
+          "artist": "Tool",
+          "released": "1996-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Roots Bloody Roots",
+          "artist": "Sepultura",
+          "released": "1996-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Beautiful People",
+          "artist": "Marilyn Manson",
+          "released": "1996-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mama Said",
+          "artist": "Metallica",
+          "released": "1996-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Du hast",
+          "artist": "Rammstein",
+          "released": "1997-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Memory Remains",
+          "artist": "Metallica",
+          "released": "1997-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ænema",
+          "artist": "Tool",
+          "released": "1997-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Own Summer (Shove It)",
+          "artist": "Deftones",
+          "released": "1997-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Engel",
+          "artist": "Rammstein",
+          "released": "1997-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "King Nothing",
+          "artist": "Metallica",
+          "released": "1997-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Fuel",
+          "artist": "Metallica",
+          "released": "1998-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Unforgiven II",
+          "artist": "Metallica",
+          "released": "1998-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Got the Life",
+          "artist": "Korn",
+          "released": "1998-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Dragula",
+          "artist": "Rob Zombie",
+          "released": "1998-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Turn the Page",
+          "artist": "Metallica",
+          "released": "1998-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sugar",
+          "artist": "System of a Down",
+          "released": "1998-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "The Dope Show",
+          "artist": "Marilyn Manson",
+          "released": "1998-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Freak on a Leash",
+          "artist": "Korn",
+          "released": "1999-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Falling Away from Me",
+          "artist": "Korn",
+          "released": "1999-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Nookie",
+          "artist": "Limp Bizkit",
+          "released": "1999-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Re-Arranged",
+          "artist": "Limp Bizkit",
+          "released": "1999-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Whiskey in the Jar",
+          "artist": "Metallica",
+          "released": "1999-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bawitdaba",
+          "artist": "Kid Rock",
+          "released": "1999-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Wait and Bleed",
+          "artist": "Slipknot",
+          "released": "1999-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Guerrilla Radio",
+          "artist": "Rage Against the Machine",
+          "released": "1999-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "Last Resort",
+          "artist": "Papa Roach",
+          "released": "2000-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "One Step Closer",
+          "artist": "Linkin Park",
+          "released": "2000-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Down with the Sickness",
+          "artist": "Disturbed",
+          "released": "2000-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Change (In the House of Flies)",
+          "artist": "Deftones",
+          "released": "2000-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Rollin' (Air Raid Vehicle)",
+          "artist": "Limp Bizkit",
+          "released": "2000-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Disappear",
+          "artist": "Metallica",
+          "released": "2000-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Break Stuff",
+          "artist": "Limp Bizkit",
+          "released": "2000-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Spit It Out",
+          "artist": "Slipknot",
+          "released": "2000-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "In the End",
+          "artist": "Linkin Park",
+          "released": "2001-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Chop Suey!",
+          "artist": "System of a Down",
+          "released": "2001-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Crawling",
+          "artist": "Linkin Park",
+          "released": "2001-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Sonne",
+          "artist": "Rammstein",
+          "released": "2001-02",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Papercut",
+          "artist": "Linkin Park",
+          "released": "2001-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Bodies",
+          "artist": "Drowning Pool",
+          "released": "2001-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Youth of the Nation",
+          "artist": "P.O.D.",
+          "released": "2001-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ich will",
+          "artist": "Rammstein",
+          "released": "2001-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Left Behind",
+          "artist": "Slipknot",
+          "released": "2001-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Way",
+          "artist": "Limp Bizkit",
+          "released": "2001-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Toxicity",
+          "artist": "System of a Down",
+          "released": "2002-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Aerials",
+          "artist": "System of a Down",
+          "released": "2002-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Here to Stay",
+          "artist": "Korn",
+          "released": "2002-04",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Feuer frei!",
+          "artist": "Rammstein",
+          "released": "2002-10",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "I Stand Alone",
+          "artist": "Godsmack",
+          "released": "2002-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Bring Me to Life",
+          "artist": "Evanescence",
+          "released": "2003-01",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Numb",
+          "artist": "Linkin Park",
+          "released": "2003-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Somewhere I Belong",
+          "artist": "Linkin Park",
+          "released": "2003-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Faint",
+          "artist": "Linkin Park",
+          "released": "2003-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "My Immortal",
+          "artist": "Evanescence",
+          "released": "2003-12",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Going Under",
+          "artist": "Evanescence",
+          "released": "2003-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "St. Anger",
+          "artist": "Metallica",
+          "released": "2003-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Did My Time",
+          "artist": "Korn",
+          "released": "2003-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Duality",
+          "artist": "Slipknot",
+          "released": "2004-05",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Breaking the Habit",
+          "artist": "Linkin Park",
+          "released": "2004-06",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Amerika",
+          "artist": "Rammstein",
+          "released": "2004-08",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Mein Teil",
+          "artist": "Rammstein",
+          "released": "2004-07",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Vermilion",
+          "artist": "Slipknot",
+          "released": "2004-09",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Ohne dich",
+          "artist": "Rammstein",
+          "released": "2004-11",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Lying from You",
+          "artist": "Linkin Park",
+          "released": "2004-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        },
+        {
+          "title": "Unholy Confessions",
+          "artist": "Avenged Sevenfold",
+          "released": "2004-03",
+          "fonte": "Billboard/UK charts + streams Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "B.Y.O.B.",
+          "artist": "System of a Down",
+          "released": "2005-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Bat Country",
+          "artist": "Avenged Sevenfold",
+          "released": "2005-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Before I Forget",
+          "artist": "Slipknot",
+          "released": "2005-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Hypnotize",
+          "artist": "System of a Down",
+          "released": "2005-11",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Beast and the Harlot",
+          "artist": "Avenged Sevenfold",
+          "released": "2005-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Question!",
+          "artist": "System of a Down",
+          "released": "2005-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Animal I Have Become",
+          "artist": "Three Days Grace",
+          "released": "2006-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Lonely Day",
+          "artist": "System of a Down",
+          "released": "2006-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Through the Fire and Flames",
+          "artist": "DragonForce",
+          "released": "2006-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Pain",
+          "artist": "Three Days Grace",
+          "released": "2006-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Call Me When You're Sober",
+          "artist": "Evanescence",
+          "released": "2006-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Seize the Day",
+          "artist": "Avenged Sevenfold",
+          "released": "2006-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Coming Undone",
+          "artist": "Korn",
+          "released": "2006-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Lithium",
+          "artist": "Evanescence",
+          "released": "2006-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "What I've Done",
+          "artist": "Linkin Park",
+          "released": "2007-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shadow of the Day",
+          "artist": "Linkin Park",
+          "released": "2007-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Bleed It Out",
+          "artist": "Linkin Park",
+          "released": "2007-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Never Too Late",
+          "artist": "Three Days Grace",
+          "released": "2007-03",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Afterlife",
+          "artist": "Avenged Sevenfold",
+          "released": "2007-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Almost Easy",
+          "artist": "Avenged Sevenfold",
+          "released": "2007-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Sweet Sacrifice",
+          "artist": "Evanescence",
+          "released": "2007-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Given Up",
+          "artist": "Linkin Park",
+          "released": "2007-05",
+          "fonte": "album track / Spotify"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Psychosocial",
+          "artist": "Slipknot",
+          "released": "2008-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Dear God",
+          "artist": "Avenged Sevenfold",
+          "released": "2008-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Day That Never Comes",
+          "artist": "Metallica",
+          "released": "2008-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Inside the Fire",
+          "artist": "Disturbed",
+          "released": "2008-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Indestructible",
+          "artist": "Disturbed",
+          "released": "2008-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "All Nightmare Long",
+          "artist": "Metallica",
+          "released": "2008-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Leave Out All the Rest",
+          "artist": "Linkin Park",
+          "released": "2008-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "New Divide",
+          "artist": "Linkin Park",
+          "released": "2009-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Snuff",
+          "artist": "Slipknot",
+          "released": "2009-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Monster",
+          "artist": "Skillet",
+          "released": "2009-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "I Will Not Bow",
+          "artist": "Breaking Benjamin",
+          "released": "2009-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Pussy",
+          "artist": "Rammstein",
+          "released": "2009-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Break",
+          "artist": "Three Days Grace",
+          "released": "2009-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Hero",
+          "artist": "Skillet",
+          "released": "2009-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Ich tu dir weh",
+          "artist": "Rammstein",
+          "released": "2009-12",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Nightmare",
+          "artist": "Avenged Sevenfold",
+          "released": "2010-05",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "So Far Away",
+          "artist": "Avenged Sevenfold",
+          "released": "2010-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "The Catalyst",
+          "artist": "Linkin Park",
+          "released": "2010-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Waiting for the End",
+          "artist": "Linkin Park",
+          "released": "2010-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Another Way to Die",
+          "artist": "Disturbed",
+          "released": "2010-06",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Hail to the King",
+          "artist": "Avenged Sevenfold",
+          "released": "2013-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shadow Moses",
+          "artist": "Bring Me the Horizon",
+          "released": "2013-01",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Castle of Glass",
+          "artist": "Linkin Park",
+          "released": "2013-02",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Can You Feel My Heart",
+          "artist": "Bring Me the Horizon",
+          "released": "2013-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Shepherd of Fire",
+          "artist": "Avenged Sevenfold",
+          "released": "2013-08",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "The Emptiness Machine",
+          "artist": "Linkin Park",
+          "released": "2024-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Mea culpa (Ah! Ça ira!)",
+          "artist": "Gojira, Marina Viotti & Victor Le Masne",
+          "released": "2024-07",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Heavy Is the Crown",
+          "artist": "Linkin Park",
+          "released": "2024-09",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Over Each Other",
+          "artist": "Linkin Park",
+          "released": "2024-10",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        },
+        {
+          "title": "Kool-Aid",
+          "artist": "Bring Me the Horizon",
+          "released": "2024-04",
+          "fonte": "Spotify / YouTube (conhecimento)"
+        }
+      ]
+    }
+  }
+}

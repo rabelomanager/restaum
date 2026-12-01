@@ -1,0 +1,282 @@
+{
+  "genero": "samba",
+  "origem": "brasil",
+  "anos": {
+    "1972": {
+      "songs": [
+        {
+          "title": "Brasil Pandeiro",
+          "artist": "Novos Baianos",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Batuque na Cozinha",
+          "artist": "Martinho da Vila",
+          "released": "1972",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Dança da Solidão",
+          "artist": "Paulinho da Viola",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ilu Ayê (Terra da Vida)",
+          "artist": "Clara Nunes",
+          "released": "1972",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Violão Não Se Empresta a Ninguém",
+          "artist": "Benito di Paula",
+          "released": "1972",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Alô, Alô, Taí Carmen Miranda",
+          "artist": "Império Serrano",
+          "released": "1972",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Canta, Canta, Minha Gente",
+          "artist": "Martinho da Vila",
+          "released": "1974",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Conto de Areia",
+          "artist": "Clara Nunes",
+          "released": "1974",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "O Sol Nascerá",
+          "artist": "Cartola",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Disritmia",
+          "artist": "Martinho da Vila",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Alvorada",
+          "artist": "Cartola",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Acontece",
+          "artist": "Cartola",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Beleza Que É Você Mulher",
+          "artist": "Benito di Paula",
+          "released": "1974",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Além de Tudo",
+          "artist": "Benito di Paula",
+          "released": "1974",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Charlie Brown",
+          "artist": "Benito di Paula",
+          "released": "1975",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "O Mar Serenou",
+          "artist": "Clara Nunes",
+          "released": "1975",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Não Deixe o Samba Morrer",
+          "artist": "Alcione",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pecado Capital",
+          "artist": "Paulinho da Viola",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Moro Onde Não Mora Ninguém",
+          "artist": "Agepê",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Surdo",
+          "artist": "Alcione",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mulher Brasileira",
+          "artist": "Benito di Paula",
+          "released": "1975",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Macunaíma",
+          "artist": "Clara Nunes",
+          "released": "1975",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Canto das Três Raças",
+          "artist": "Clara Nunes",
+          "released": "1976",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "As Rosas Não Falam",
+          "artist": "Cartola",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Mundo É um Moinho",
+          "artist": "Cartola",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Juízo Final",
+          "artist": "Clara Nunes",
+          "released": "1976",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Tudo Está no Seu Lugar",
+          "artist": "Benito di Paula",
+          "released": "1976",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Preciso Me Encontrar",
+          "artist": "Cartola",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sonhar com Rei Dá Leão",
+          "artist": "Beija-Flor de Nilópolis",
+          "released": "1976",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Vou Festejar",
+          "artist": "Beth Carvalho",
+          "released": "1978",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Sonho Meu",
+          "artist": "Maria Bethânia & Gal Costa",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sufoco",
+          "artist": "Alcione",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Coração Leviano",
+          "artist": "Paulinho da Viola",
+          "released": "1978",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Todo Menino É um Rei",
+          "artist": "Roberto Ribeiro",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Guerreira",
+          "artist": "Clara Nunes",
+          "released": "1978",
+          "fonte": "Wikipedia (discografia)"
+        },
+        {
+          "title": "Viva o Sol",
+          "artist": "Benito di Paula",
+          "released": "1978",
+          "fonte": "Wikipedia (discografia)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Malandragem Dá um Tempo",
+          "artist": "Bezerra da Silva",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Coração em Desalinho",
+          "artist": "Zeca Pagodinho",
+          "released": "1986",
+          "fonte": "Nova Brasil FM"
+        },
+        {
+          "title": "Coisa de Pele",
+          "artist": "Jorge Aragão",
+          "released": "1986",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Judia de Mim",
+          "artist": "Zeca Pagodinho",
+          "released": "1986",
+          "fonte": "Nova Brasil FM"
+        },
+        {
+          "title": "Brincadeira Tem Hora",
+          "artist": "Zeca Pagodinho",
+          "released": "1986",
+          "fonte": "Nova Brasil FM"
+        },
+        {
+          "title": "Caxambu",
+          "artist": "Almir Guineto",
+          "released": "1986",
+          "fonte": "conhecimento"
+        }
+      ]
+    }
+  }
+}

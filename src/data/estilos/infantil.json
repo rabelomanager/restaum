@@ -1,0 +1,362 @@
+{
+  "genero": "infantil",
+  "origem": "brasil",
+  "anos": {
+    "1977": {
+      "songs": [
+        {
+          "title": "Sítio do Picapau Amarelo",
+          "artist": "Gilberto Gil",
+          "released": "1977",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Todos Juntos",
+          "artist": "Os Saltimbancos",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "História de uma Gata",
+          "artist": "Os Saltimbancos",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bicharia",
+          "artist": "Os Saltimbancos",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Jumento",
+          "artist": "Os Saltimbancos",
+          "released": "1977",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "O Pato",
+          "artist": "MPB4",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "A Casa",
+          "artist": "Boca Livre",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "São Francisco",
+          "artist": "Ney Matogrosso",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "Corujinha",
+          "artist": "Elis Regina",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "As Abelhas",
+          "artist": "Moraes Moreira",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "O Leão",
+          "artist": "Fagner",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        },
+        {
+          "title": "A Arca de Noé",
+          "artist": "Chico Buarque & Milton Nascimento",
+          "released": "1980",
+          "fonte": "A Arca de Noé / conhecimento"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Superfantástico",
+          "artist": "Turma do Balão Mágico",
+          "released": "1983",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Carimbador Maluco",
+          "artist": "Raul Seixas",
+          "released": "1983",
+          "fonte": "Plunct Plact Zuuum / conhecimento"
+        },
+        {
+          "title": "Ursinho Pimpão",
+          "artist": "Turma do Balão Mágico",
+          "released": "1983",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Brincar de Viver",
+          "artist": "Maria Bethânia",
+          "released": "1983",
+          "fonte": "Plunct Plact Zuuum / conhecimento"
+        },
+        {
+          "title": "Juntos",
+          "artist": "Turma do Balão Mágico & Baby Consuelo",
+          "released": "1983",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Doce Mel (Bom Estar com Você)",
+          "artist": "Xuxa",
+          "released": "1986",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "He-Man",
+          "artist": "Trem da Alegria",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Amiguinha Xuxa",
+          "artist": "Xuxa",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quem Qué Pão?",
+          "artist": "Xuxa",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Fera Neném",
+          "artist": "Trem da Alegria",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "She-Ra",
+          "artist": "Xuxa",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Meu Cãozinho Xuxo",
+          "artist": "Xuxa",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tic-Tac do Amor",
+          "artist": "Trem da Alegria",
+          "released": "1986",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Thundercats",
+          "artist": "Trem da Alegria",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Piuí Abacaxi",
+          "artist": "Trem da Alegria",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Beijinho, Beijinho (Tchau, Tchau)",
+          "artist": "Xuxa",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Parabéns da Xuxa",
+          "artist": "Xuxa",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Quem Quiser Que Conte Outra",
+          "artist": "Xuxa",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Orquestra dos Bichos",
+          "artist": "Trem da Alegria",
+          "released": "1987",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "Ilariê",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Brincar de Índio",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Vou de Táxi",
+          "artist": "Angélica",
+          "released": "1988",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Arco-Íris",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Dança da Xuxa",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Abecedário da Xuxa",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Bombom",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pra Ver se Cola",
+          "artist": "Trem da Alegria",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Alto-Astral",
+          "artist": "Xuxa",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Iô-Iô",
+          "artist": "Trem da Alegria",
+          "released": "1988",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Tindolelê",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pinel por Você",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Jaspion-Changeman",
+          "artist": "Trem da Alegria",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Milagre da Vida",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Bobeou Dançou",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Remelexuxa",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Vem Dançar Comigo",
+          "artist": "Xuxa",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pula Corda",
+          "artist": "Trem da Alegria",
+          "released": "1989",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Lua de Cristal",
+          "artist": "Xuxa",
+          "released": "1990",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Hoje É Dia de Folia",
+          "artist": "Xuxa",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Vem Lambaxuxa",
+          "artist": "Xuxa",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tempero da Lambada",
+          "artist": "Xuxa",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Lambada da Alegria",
+          "artist": "Trem da Alegria",
+          "released": "1990",
+          "fonte": "Wikipedia"
+        }
+      ]
+    }
+  }
+}

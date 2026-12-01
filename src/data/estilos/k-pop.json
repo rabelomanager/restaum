@@ -1,0 +1,1094 @@
+{
+  "genero": "k-pop",
+  "origem": "internacional",
+  "anos": {
+    "2009": {
+      "songs": [
+        {
+          "title": "Gee",
+          "artist": "Girls' Generation",
+          "released": "2009-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Sorry, Sorry",
+          "artist": "Super Junior",
+          "released": "2009-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Tell Me Your Wish (Genie)",
+          "artist": "Girls' Generation",
+          "released": "2009-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Don't Care",
+          "artist": "2NE1",
+          "released": "2009-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Fire",
+          "artist": "2NE1",
+          "released": "2009-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Heartbreaker",
+          "artist": "G-Dragon",
+          "released": "2009-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Abracadabra",
+          "artist": "Brown Eyed Girls",
+          "released": "2009-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Ring Ding Dong",
+          "artist": "SHINee",
+          "released": "2009-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lollipop",
+          "artist": "BIGBANG & 2NE1",
+          "released": "2009-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bo Peep Bo Peep",
+          "artist": "T-ara",
+          "released": "2009-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Oh!",
+          "artist": "Girls' Generation",
+          "released": "2010-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bad Girl Good Girl",
+          "artist": "miss A",
+          "released": "2010-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lucifer",
+          "artist": "SHINee",
+          "released": "2010-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Run Devil Run",
+          "artist": "Girls' Generation",
+          "released": "2010-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Hoot",
+          "artist": "Girls' Generation",
+          "released": "2010-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Go Away",
+          "artist": "2NE1",
+          "released": "2010-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Can't Nobody",
+          "artist": "2NE1",
+          "released": "2010-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bonamana",
+          "artist": "Super Junior",
+          "released": "2010-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lupin",
+          "artist": "KARA",
+          "released": "2010-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Nu ABO",
+          "artist": "f(x)",
+          "released": "2010-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "I Am the Best",
+          "artist": "2NE1",
+          "released": "2011-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "The Boys",
+          "artist": "Girls' Generation",
+          "released": "2011-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Mr. Simple",
+          "artist": "Super Junior",
+          "released": "2011-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Tonight",
+          "artist": "BIGBANG",
+          "released": "2011-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lonely",
+          "artist": "2NE1",
+          "released": "2011-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Roly-Poly",
+          "artist": "T-ara",
+          "released": "2011-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "You & I",
+          "artist": "IU",
+          "released": "2011-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bubble Pop!",
+          "artist": "HyunA",
+          "released": "2011-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Pinocchio (Danger)",
+          "artist": "f(x)",
+          "released": "2011-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Love Song",
+          "artist": "BIGBANG",
+          "released": "2011-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Gangnam Style",
+          "artist": "PSY",
+          "released": "2012-07",
+          "fonte": "YouTube/Spotify/Circle Chart (catálogo)"
+        },
+        {
+          "title": "Fantastic Baby",
+          "artist": "BIGBANG",
+          "released": "2012-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bad Boy",
+          "artist": "BIGBANG",
+          "released": "2012-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Monster",
+          "artist": "BIGBANG",
+          "released": "2012-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Blue",
+          "artist": "BIGBANG",
+          "released": "2012-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Electric Shock",
+          "artist": "f(x)",
+          "released": "2012-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Sherlock",
+          "artist": "SHINee",
+          "released": "2012-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lovey-Dovey",
+          "artist": "T-ara",
+          "released": "2012-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Crayon",
+          "artist": "G-Dragon",
+          "released": "2012-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Love You",
+          "artist": "2NE1",
+          "released": "2012-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Growl",
+          "artist": "EXO",
+          "released": "2013-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Gentleman",
+          "artist": "PSY",
+          "released": "2013-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Got a Boy",
+          "artist": "Girls' Generation",
+          "released": "2013-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Crooked",
+          "artist": "G-Dragon",
+          "released": "2013-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Wolf",
+          "artist": "EXO",
+          "released": "2013-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Missing You",
+          "artist": "2NE1",
+          "released": "2013-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "No More Dream",
+          "artist": "BTS",
+          "released": "2013-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Rum Pum Pum Pum",
+          "artist": "f(x)",
+          "released": "2013-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Give It to Me",
+          "artist": "SISTAR",
+          "released": "2013-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Do You Love Me",
+          "artist": "2NE1",
+          "released": "2013-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Overdose",
+          "artist": "EXO",
+          "released": "2014-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Up & Down",
+          "artist": "EXID",
+          "released": "2014-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Eyes, Nose, Lips",
+          "artist": "Taeyang",
+          "released": "2014-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Boy in Luv",
+          "artist": "BTS",
+          "released": "2014-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Mr. Mr.",
+          "artist": "Girls' Generation",
+          "released": "2014-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Good Boy",
+          "artist": "GD X Taeyang",
+          "released": "2014-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Touch My Body",
+          "artist": "SISTAR",
+          "released": "2014-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Danger",
+          "artist": "BTS",
+          "released": "2014-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Red Light",
+          "artist": "f(x)",
+          "released": "2014-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Mr. Chu",
+          "artist": "Apink",
+          "released": "2014-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Bang Bang Bang",
+          "artist": "BIGBANG",
+          "released": "2015-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Need U",
+          "artist": "BTS",
+          "released": "2015-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Like Ooh-Ahh",
+          "artist": "TWICE",
+          "released": "2015-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Call Me Baby",
+          "artist": "EXO",
+          "released": "2015-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Dope",
+          "artist": "BTS",
+          "released": "2015-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Loser",
+          "artist": "BIGBANG",
+          "released": "2015-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Run",
+          "artist": "BTS",
+          "released": "2015-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Let's Not Fall in Love",
+          "artist": "BIGBANG",
+          "released": "2015-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Love Me Right",
+          "artist": "EXO",
+          "released": "2015-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Dumb Dumb",
+          "artist": "Red Velvet",
+          "released": "2015-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Boombayah",
+          "artist": "BLACKPINK",
+          "released": "2016-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Blood Sweat & Tears",
+          "artist": "BTS",
+          "released": "2016-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "TT",
+          "artist": "TWICE",
+          "released": "2016-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Cheer Up",
+          "artist": "TWICE",
+          "released": "2016-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Whistle",
+          "artist": "BLACKPINK",
+          "released": "2016-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Fire",
+          "artist": "BTS",
+          "released": "2016-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Playing with Fire",
+          "artist": "BLACKPINK",
+          "released": "2016-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Save Me",
+          "artist": "BTS",
+          "released": "2016-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Fxxk It",
+          "artist": "BIGBANG",
+          "released": "2016-12",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Monster",
+          "artist": "EXO",
+          "released": "2016-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "DNA",
+          "artist": "BTS",
+          "released": "2017-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Spring Day",
+          "artist": "BTS",
+          "released": "2017-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "MIC Drop (Steve Aoki Remix)",
+          "artist": "BTS feat. Desiigner",
+          "released": "2017-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "As If It's Your Last",
+          "artist": "BLACKPINK",
+          "released": "2017-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Not Today",
+          "artist": "BTS",
+          "released": "2017-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Likey",
+          "artist": "TWICE",
+          "released": "2017-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Knock Knock",
+          "artist": "TWICE",
+          "released": "2017-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Ko Ko Bop",
+          "artist": "EXO",
+          "released": "2017-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Red Flavor",
+          "artist": "Red Velvet",
+          "released": "2017-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Signal",
+          "artist": "TWICE",
+          "released": "2017-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Fake Love",
+          "artist": "BTS",
+          "released": "2018-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Ddu-Du Ddu-Du",
+          "artist": "BLACKPINK",
+          "released": "2018-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Idol",
+          "artist": "BTS",
+          "released": "2018-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Solo",
+          "artist": "Jennie",
+          "released": "2018-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Love Scenario",
+          "artist": "iKON",
+          "released": "2018-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Kiss and Make Up",
+          "artist": "Dua Lipa & BLACKPINK",
+          "released": "2018-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "What Is Love?",
+          "artist": "TWICE",
+          "released": "2018-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bad Boy",
+          "artist": "Red Velvet",
+          "released": "2018-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Yes or Yes",
+          "artist": "TWICE",
+          "released": "2018-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Bboom Bboom",
+          "artist": "MOMOLAND",
+          "released": "2018-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Boy with Luv",
+          "artist": "BTS feat. Halsey",
+          "released": "2019-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Kill This Love",
+          "artist": "BLACKPINK",
+          "released": "2019-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Fancy",
+          "artist": "TWICE",
+          "released": "2019-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Feel Special",
+          "artist": "TWICE",
+          "released": "2019-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Dalla Dalla",
+          "artist": "ITZY",
+          "released": "2019-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Psycho",
+          "artist": "Red Velvet",
+          "released": "2019-12",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Icy",
+          "artist": "ITZY",
+          "released": "2019-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Blueming",
+          "artist": "IU",
+          "released": "2019-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Make It Right",
+          "artist": "BTS",
+          "released": "2019-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Miroh",
+          "artist": "Stray Kids",
+          "released": "2019-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Dynamite",
+          "artist": "BTS",
+          "released": "2020-08",
+          "fonte": "YouTube/Spotify/Circle Chart (catálogo)"
+        },
+        {
+          "title": "How You Like That",
+          "artist": "BLACKPINK",
+          "released": "2020-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lovesick Girls",
+          "artist": "BLACKPINK",
+          "released": "2020-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Life Goes On",
+          "artist": "BTS",
+          "released": "2020-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Ice Cream",
+          "artist": "BLACKPINK & Selena Gomez",
+          "released": "2020-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "ON",
+          "artist": "BTS",
+          "released": "2020-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Can't Stop Me",
+          "artist": "TWICE",
+          "released": "2020-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Black Mamba",
+          "artist": "aespa",
+          "released": "2020-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "God's Menu",
+          "artist": "Stray Kids",
+          "released": "2020-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Wannabe",
+          "artist": "ITZY",
+          "released": "2020-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Butter",
+          "artist": "BTS",
+          "released": "2021-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Money",
+          "artist": "Lisa",
+          "released": "2021-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Permission to Dance",
+          "artist": "BTS",
+          "released": "2021-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Next Level",
+          "artist": "aespa",
+          "released": "2021-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Lalisa",
+          "artist": "Lisa",
+          "released": "2021-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "On the Ground",
+          "artist": "Rosé",
+          "released": "2021-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Eleven",
+          "artist": "IVE",
+          "released": "2021-12",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Savage",
+          "artist": "aespa",
+          "released": "2021-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "The Feels",
+          "artist": "TWICE",
+          "released": "2021-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Thunderous",
+          "artist": "Stray Kids",
+          "released": "2021-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Pink Venom",
+          "artist": "BLACKPINK",
+          "released": "2022-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Shut Down",
+          "artist": "BLACKPINK",
+          "released": "2022-09",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Hype Boy",
+          "artist": "NewJeans",
+          "released": "2022-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Ditto",
+          "artist": "NewJeans",
+          "released": "2022-12",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Love Dive",
+          "artist": "IVE",
+          "released": "2022-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Attention",
+          "artist": "NewJeans",
+          "released": "2022-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "After Like",
+          "artist": "IVE",
+          "released": "2022-08",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Antifragile",
+          "artist": "LE SSERAFIM",
+          "released": "2022-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Tomboy",
+          "artist": "(G)I-DLE",
+          "released": "2022-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Dreamers",
+          "artist": "Jung Kook",
+          "released": "2022-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Seven",
+          "artist": "Jung Kook feat. Latto",
+          "released": "2023-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Cupid",
+          "artist": "FIFTY FIFTY",
+          "released": "2023-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Like Crazy",
+          "artist": "Jimin",
+          "released": "2023-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Super Shy",
+          "artist": "NewJeans",
+          "released": "2023-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "OMG",
+          "artist": "NewJeans",
+          "released": "2023-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Flower",
+          "artist": "Jisoo",
+          "released": "2023-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Queencard",
+          "artist": "(G)I-DLE",
+          "released": "2023-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "I Am",
+          "artist": "IVE",
+          "released": "2023-04",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Standing Next to You",
+          "artist": "Jung Kook",
+          "released": "2023-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "ETA",
+          "artist": "NewJeans",
+          "released": "2023-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "APT.",
+          "artist": "ROSÉ & Bruno Mars",
+          "released": "2024-10",
+          "fonte": "YouTube/Spotify/Circle Chart (catálogo)"
+        },
+        {
+          "title": "Who",
+          "artist": "Jimin",
+          "released": "2024-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Supernova",
+          "artist": "aespa",
+          "released": "2024-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Magnetic",
+          "artist": "ILLIT",
+          "released": "2024-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Rockstar",
+          "artist": "Lisa",
+          "released": "2024-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Mantra",
+          "artist": "Jennie",
+          "released": "2024-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "How Sweet",
+          "artist": "NewJeans",
+          "released": "2024-05",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Whiplash",
+          "artist": "aespa",
+          "released": "2024-10",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Drip",
+          "artist": "BABYMONSTER",
+          "released": "2024-11",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Smart",
+          "artist": "LE SSERAFIM",
+          "released": "2024-02",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Golden",
+          "artist": "HUNTR/X",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart (catálogo)"
+        },
+        {
+          "title": "Soda Pop",
+          "artist": "Saja Boys",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart (catálogo)"
+        },
+        {
+          "title": "Your Idol",
+          "artist": "Saja Boys",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "How It's Done",
+          "artist": "HUNTR/X",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Takedown",
+          "artist": "HUNTR/X",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Jump",
+          "artist": "BLACKPINK",
+          "released": "2025-07",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "What It Sounds Like",
+          "artist": "HUNTR/X",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Free",
+          "artist": "Rumi & Jinu",
+          "released": "2025-06",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Like Jennie",
+          "artist": "Jennie",
+          "released": "2025-03",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        },
+        {
+          "title": "Rebel Heart",
+          "artist": "IVE",
+          "released": "2025-01",
+          "fonte": "YouTube/Spotify/Circle Chart"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "genero": "bossa-nova",
+  "origem": "brasil",
+  "anos": {
+    "1974": {
+      "songs": [
+        {
+          "title": "Águas de Março",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "catálogo (LP Elis & Tom)"
+        },
+        {
+          "title": "Só Tinha de Ser com Você",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Corcovado",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Triste",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Inútil Paisagem",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Retrato em Branco e Preto",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Fotografia",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Pois É",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Chovendo na Roseira",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        },
+        {
+          "title": "Por Toda a Minha Vida",
+          "artist": "Elis Regina & Tom Jobim",
+          "released": "1974",
+          "fonte": "LP Elis & Tom"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Vai Levando",
+          "artist": "Miúcha & Tom Jobim",
+          "released": "1977-07",
+          "fonte": "LP Miúcha & Antonio Carlos Jobim"
+        },
+        {
+          "title": "Wave",
+          "artist": "João Gilberto",
+          "released": "1977",
+          "fonte": "LP Amoroso"
+        },
+        {
+          "title": "Samba do Avião",
+          "artist": "Miúcha & Tom Jobim",
+          "released": "1977-07",
+          "fonte": "LP Miúcha & Antonio Carlos Jobim"
+        },
+        {
+          "title": "Estate",
+          "artist": "João Gilberto",
+          "released": "1977",
+          "fonte": "LP Amoroso"
+        },
+        {
+          "title": "Saia do Caminho",
+          "artist": "Miúcha & Tom Jobim",
+          "released": "1977-07",
+          "fonte": "LP Miúcha & Antonio Carlos Jobim"
+        },
+        {
+          "title": "'S Wonderful",
+          "artist": "João Gilberto",
+          "released": "1977",
+          "fonte": "LP Amoroso"
+        },
+        {
+          "title": "Caminhos Cruzados",
+          "artist": "João Gilberto",
+          "released": "1977",
+          "fonte": "LP Amoroso"
+        }
+      ]
+    }
+  }
+}

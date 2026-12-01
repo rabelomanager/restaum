@@ -1,0 +1,274 @@
+{
+  "genero": "soul-br",
+  "origem": "brasil",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Azul da Cor do Mar",
+          "artist": "Tim Maia",
+          "released": "1970",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Primavera (Vai Chuva)",
+          "artist": "Tim Maia",
+          "released": "1970",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "BR-3",
+          "artist": "Tony Tornado",
+          "released": "1970-10",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Eu Também Quero Mocotó",
+          "artist": "Erlon Chaves e Banda Veneno",
+          "released": "1970",
+          "fonte": "FIC 1970 / conhecimento"
+        },
+        {
+          "title": "Eu Amo Você",
+          "artist": "Tim Maia",
+          "released": "1970",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Coroné Antônio Bento",
+          "artist": "Tim Maia",
+          "released": "1970",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cristina",
+          "artist": "Tim Maia",
+          "released": "1970",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Não Quero Dinheiro (Só Quero Amar)",
+          "artist": "Tim Maia",
+          "released": "1971",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Você",
+          "artist": "Tim Maia",
+          "released": "1971",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Chocolate",
+          "artist": "Tim Maia",
+          "released": "1971",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Festa do Santo Reis",
+          "artist": "Tim Maia",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Negro É Lindo",
+          "artist": "Jorge Ben",
+          "released": "1971",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Porque É Proibido Pisar na Grama",
+          "artist": "Jorge Ben",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cassius Marcelo Clay",
+          "artist": "Jorge Ben",
+          "released": "1971",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Idade",
+          "artist": "Tim Maia",
+          "released": "1972",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Canário do Reino",
+          "artist": "Tim Maia",
+          "released": "1972",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Que Me Importa",
+          "artist": "Tim Maia",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pelo Amor de Deus",
+          "artist": "Tim Maia",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Morre o Burro, Fica o Homem",
+          "artist": "Jorge Ben",
+          "released": "1972",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Gostava Tanto de Você",
+          "artist": "Tim Maia",
+          "released": "1973",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Réu Confesso",
+          "artist": "Tim Maia",
+          "released": "1973",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Do Your Thing, Behave Yourself",
+          "artist": "Tim Maia",
+          "released": "1973",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Over Again",
+          "artist": "Tim Maia",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Música no Ar",
+          "artist": "Tim Maia",
+          "released": "1973",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Na Rua, na Chuva, na Fazenda (Casinha de Sapê)",
+          "artist": "Hyldon",
+          "released": "1975",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Imunização Racional (Que Beleza)",
+          "artist": "Tim Maia",
+          "released": "1975",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "As Dores do Mundo",
+          "artist": "Hyldon",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Jorge da Capadócia",
+          "artist": "Jorge Ben",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bom Senso",
+          "artist": "Tim Maia",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rational Culture",
+          "artist": "Tim Maia",
+          "released": "1975",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "A Lua e Eu",
+          "artist": "Cassiano",
+          "released": "1976",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Ponta de Lança Africano (Umbabarauma)",
+          "artist": "Jorge Ben",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ela Partiu",
+          "artist": "Tim Maia",
+          "released": "1976",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Coleção",
+          "artist": "Cassiano",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Onda",
+          "artist": "Cassiano",
+          "released": "1976",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Sossego",
+          "artist": "Tim Maia",
+          "released": "1978",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Acenda o Farol",
+          "artist": "Tim Maia",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "A Banda do Zé Pretinho",
+          "artist": "Jorge Ben",
+          "released": "1978",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Murmúrio",
+          "artist": "Tim Maia",
+          "released": "1978",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Fim de Voltar",
+          "artist": "Tim Maia",
+          "released": "1978",
+          "fonte": "conhecimento"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3428 @@
+{
+  "genero": "country",
+  "origem": "internacional",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Rose Garden",
+          "artist": "Lynn Anderson",
+          "released": "1970-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Hello Darlin'",
+          "artist": "Conway Twitty",
+          "released": "1970-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "For the Good Times",
+          "artist": "Ray Price",
+          "released": "1970-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Snowbird",
+          "artist": "Anne Murray",
+          "released": "1970-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Coal Miner's Daughter",
+          "artist": "Loretta Lynn",
+          "released": "1970-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Sunday Morning Coming Down",
+          "artist": "Johnny Cash",
+          "released": "1970-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Help Me Make It Through the Night",
+          "artist": "Sammi Smith",
+          "released": "1970-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Fightin' Side of Me",
+          "artist": "Merle Haggard",
+          "released": "1970-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Tennessee Bird Walk",
+          "artist": "Jack Blanchard & Misty Morgan",
+          "released": "1970-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Take Me Home, Country Roads",
+          "artist": "John Denver",
+          "released": "1971-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Kiss an Angel Good Mornin'",
+          "artist": "Charley Pride",
+          "released": "1971-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Easy Loving",
+          "artist": "Freddie Hart",
+          "released": "1971-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Coat of Many Colors",
+          "artist": "Dolly Parton",
+          "released": "1971-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Man in Black",
+          "artist": "Johnny Cash",
+          "released": "1971-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "When You're Hot, You're Hot",
+          "artist": "Jerry Reed",
+          "released": "1971-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "After the Fire Is Gone",
+          "artist": "Conway Twitty & Loretta Lynn",
+          "released": "1971-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Good Lovin' (Makes It Right)",
+          "artist": "Tammy Wynette",
+          "released": "1971-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Rocky Mountain High",
+          "artist": "John Denver",
+          "released": "1972-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Delta Dawn",
+          "artist": "Tanya Tucker",
+          "released": "1972-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Happiest Girl in the Whole U.S.A.",
+          "artist": "Donna Fargo",
+          "released": "1972-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Funny Face",
+          "artist": "Donna Fargo",
+          "released": "1972-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "It's Four in the Morning",
+          "artist": "Faron Young",
+          "released": "1972-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Woman (Sensuous Woman)",
+          "artist": "Don Gibson",
+          "released": "1972-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "My Man",
+          "artist": "Tammy Wynette",
+          "released": "1972-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Jolene",
+          "artist": "Dolly Parton",
+          "released": "1973-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Most Beautiful Girl",
+          "artist": "Charlie Rich",
+          "released": "1973-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Behind Closed Doors",
+          "artist": "Charlie Rich",
+          "released": "1973-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Why Me",
+          "artist": "Kris Kristofferson",
+          "released": "1973-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "You've Never Been This Far Before",
+          "artist": "Conway Twitty",
+          "released": "1973-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Satin Sheets",
+          "artist": "Jeanne Pruett",
+          "released": "1973-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Paper Roses",
+          "artist": "Marie Osmond",
+          "released": "1973-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Let Me Be There",
+          "artist": "Olivia Newton-John",
+          "released": "1973-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Country Sunshine",
+          "artist": "Dottie West",
+          "released": "1973-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "I Will Always Love You",
+          "artist": "Dolly Parton",
+          "released": "1974-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Annie's Song",
+          "artist": "John Denver",
+          "released": "1974-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "If You Love Me (Let Me Know)",
+          "artist": "Olivia Newton-John",
+          "released": "1974-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Back Home Again",
+          "artist": "John Denver",
+          "released": "1974-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Grand Tour",
+          "artist": "George Jones",
+          "released": "1974-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Country Bumpkin",
+          "artist": "Cal Smith",
+          "released": "1974-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Rub It In",
+          "artist": "Billy \"Crash\" Craddock",
+          "released": "1974-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love Is Like a Butterfly",
+          "artist": "Dolly Parton",
+          "released": "1974-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "There Won't Be Anymore",
+          "artist": "Charlie Rich",
+          "released": "1974-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Please Don't Tell Me How the Story Ends",
+          "artist": "Ronnie Milsap",
+          "released": "1974-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Rhinestone Cowboy",
+          "artist": "Glen Campbell",
+          "released": "1975-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Thank God I'm a Country Boy",
+          "artist": "John Denver",
+          "released": "1975-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Before the Next Teardrop Falls",
+          "artist": "Freddy Fender",
+          "released": "1975-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Convoy",
+          "artist": "C. W. McCall",
+          "released": "1975-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Blue Eyes Crying in the Rain",
+          "artist": "Willie Nelson",
+          "released": "1975-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wildfire",
+          "artist": "Michael Martin Murphey",
+          "released": "1975-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wasted Days and Wasted Nights",
+          "artist": "Freddy Fender",
+          "released": "1975-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm Not Lisa",
+          "artist": "Jessi Colter",
+          "released": "1975-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm Sorry",
+          "artist": "John Denver",
+          "released": "1975-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Good Hearted Woman",
+          "artist": "Waylon Jennings & Willie Nelson",
+          "released": "1976-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "One Piece at a Time",
+          "artist": "Johnny Cash",
+          "released": "1976-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Golden Ring",
+          "artist": "George Jones & Tammy Wynette",
+          "released": "1976-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "El Paso City",
+          "artist": "Marty Robbins",
+          "released": "1976-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Teddy Bear",
+          "artist": "Red Sovine",
+          "released": "1976-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Till I Can Make It on My Own",
+          "artist": "Tammy Wynette",
+          "released": "1976-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Thinkin' of a Rendezvous",
+          "artist": "Johnny Duncan",
+          "released": "1976-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Broken Lady",
+          "artist": "Larry Gatlin",
+          "released": "1976-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Lucille",
+          "artist": "Kenny Rogers",
+          "released": "1977-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Southern Nights",
+          "artist": "Glen Campbell",
+          "released": "1977-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Here You Come Again",
+          "artist": "Dolly Parton",
+          "released": "1977-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Don't It Make My Brown Eyes Blue",
+          "artist": "Crystal Gayle",
+          "released": "1977-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Luckenbach, Texas (Back to the Basics of Love)",
+          "artist": "Waylon Jennings",
+          "released": "1977-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Margaritaville",
+          "artist": "Jimmy Buffett",
+          "released": "1977-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Blue Bayou",
+          "artist": "Linda Ronstadt",
+          "released": "1977-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "It Was Almost Like a Song",
+          "artist": "Ronnie Milsap",
+          "released": "1977-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Heaven's Just a Sin Away",
+          "artist": "The Kendalls",
+          "released": "1977-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Daytime Friends",
+          "artist": "Kenny Rogers",
+          "released": "1977-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "The Gambler",
+          "artist": "Kenny Rogers",
+          "released": "1978-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mammas Don't Let Your Babies Grow Up to Be Cowboys",
+          "artist": "Waylon Jennings & Willie Nelson",
+          "released": "1978-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Georgia on My Mind",
+          "artist": "Willie Nelson",
+          "released": "1978-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Talking in Your Sleep",
+          "artist": "Crystal Gayle",
+          "released": "1978-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Tulsa Time",
+          "artist": "Don Williams",
+          "released": "1978-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Every Which Way but Loose",
+          "artist": "Eddie Rabbitt",
+          "released": "1978-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Sleeping Single in a Double Bed",
+          "artist": "Barbara Mandrell",
+          "released": "1978-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Heartbreaker",
+          "artist": "Dolly Parton",
+          "released": "1978-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "The Devil Went Down to Georgia",
+          "artist": "The Charlie Daniels Band",
+          "released": "1979-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Coward of the County",
+          "artist": "Kenny Rogers",
+          "released": "1979-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "She Believes in Me",
+          "artist": "Kenny Rogers",
+          "released": "1979-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Suspicions",
+          "artist": "Eddie Rabbitt",
+          "released": "1979-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "You Decorated My Life",
+          "artist": "Kenny Rogers",
+          "released": "1979-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Amanda",
+          "artist": "Waylon Jennings",
+          "released": "1979-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "All the Gold in California",
+          "artist": "Larry Gatlin & the Gatlin Brothers Band",
+          "released": "1979-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Lady",
+          "artist": "Kenny Rogers",
+          "released": "1980-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "9 to 5",
+          "artist": "Dolly Parton",
+          "released": "1980-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "On the Road Again",
+          "artist": "Willie Nelson",
+          "released": "1980-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "He Stopped Loving Her Today",
+          "artist": "George Jones",
+          "released": "1980-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Love a Rainy Night",
+          "artist": "Eddie Rabbitt",
+          "released": "1980-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Lookin' for Love",
+          "artist": "Johnny Lee",
+          "released": "1980-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Drivin' My Life Away",
+          "artist": "Eddie Rabbitt",
+          "released": "1980-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Could I Have This Dance",
+          "artist": "Anne Murray",
+          "released": "1980-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Smoky Mountain Rain",
+          "artist": "Ronnie Milsap",
+          "released": "1980-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Don't Fall in Love with a Dreamer",
+          "artist": "Kenny Rogers & Kim Carnes",
+          "released": "1980-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Elvira",
+          "artist": "The Oak Ridge Boys",
+          "released": "1981-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Queen of Hearts",
+          "artist": "Juice Newton",
+          "released": "1981-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Angel of the Morning",
+          "artist": "Juice Newton",
+          "released": "1981-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Step by Step",
+          "artist": "Eddie Rabbitt",
+          "released": "1981-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Feels So Right",
+          "artist": "Alabama",
+          "released": "1981-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love in the First Degree",
+          "artist": "Alabama",
+          "released": "1981-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Seven Year Ache",
+          "artist": "Rosanne Cash",
+          "released": "1981-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Don't Need You",
+          "artist": "Kenny Rogers",
+          "released": "1981-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Share Your Love with Me",
+          "artist": "Kenny Rogers",
+          "released": "1981-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Always on My Mind",
+          "artist": "Willie Nelson",
+          "released": "1982-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mountain Music",
+          "artist": "Alabama",
+          "released": "1982-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Nobody",
+          "artist": "Sylvia",
+          "released": "1982-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Take Me Down",
+          "artist": "Alabama",
+          "released": "1982-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Close Enough to Perfect",
+          "artist": "Alabama",
+          "released": "1982-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love Will Turn You Around",
+          "artist": "Kenny Rogers",
+          "released": "1982-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Bobbie Sue",
+          "artist": "The Oak Ridge Boys",
+          "released": "1982-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Break It to Me Gently",
+          "artist": "Juice Newton",
+          "released": "1982-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Islands in the Stream",
+          "artist": "Kenny Rogers & Dolly Parton",
+          "released": "1983-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Swingin'",
+          "artist": "John Anderson",
+          "released": "1983-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Pancho and Lefty",
+          "artist": "Willie Nelson & Merle Haggard",
+          "released": "1983-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Dixieland Delight",
+          "artist": "Alabama",
+          "released": "1983-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Closer You Get",
+          "artist": "Alabama",
+          "released": "1983-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "We've Got Tonight",
+          "artist": "Kenny Rogers & Sheena Easton",
+          "released": "1983-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I.O.U.",
+          "artist": "Lee Greenwood",
+          "released": "1983-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Stranger in My House",
+          "artist": "Ronnie Milsap",
+          "released": "1983-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Holding Her and Loving You",
+          "artist": "Earl Thomas Conley",
+          "released": "1983-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Lady Down on Love",
+          "artist": "Alabama",
+          "released": "1983-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "God Bless the U.S.A.",
+          "artist": "Lee Greenwood",
+          "released": "1984-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "To All the Girls I've Loved Before",
+          "artist": "Julio Iglesias & Willie Nelson",
+          "released": "1984-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mama He's Crazy",
+          "artist": "The Judds",
+          "released": "1984-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Why Not Me",
+          "artist": "The Judds",
+          "released": "1984-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Roll On (Eighteen Wheeler)",
+          "artist": "Alabama",
+          "released": "1984-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "If You're Gonna Play in Texas (You Gotta Have a Fiddle in the Band)",
+          "artist": "Alabama",
+          "released": "1984-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Does Fort Worth Ever Cross Your Mind",
+          "artist": "George Strait",
+          "released": "1984-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Right or Wrong",
+          "artist": "George Strait",
+          "released": "1984-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1985": {
+      "songs": [
+        {
+          "title": "Highwayman",
+          "artist": "The Highwaymen",
+          "released": "1985-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Chair",
+          "artist": "George Strait",
+          "released": "1985-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love Is Alive",
+          "artist": "The Judds",
+          "released": "1985-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Have Mercy",
+          "artist": "The Judds",
+          "released": "1985-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Forty Hour Week (For a Livin')",
+          "artist": "Alabama",
+          "released": "1985-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Lost in the Fifties Tonight (In the Still of the Night)",
+          "artist": "Ronnie Milsap",
+          "released": "1985-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Meet Me in Montana",
+          "artist": "Marie Osmond & Dan Seals",
+          "released": "1985-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Real Love",
+          "artist": "Dolly Parton & Kenny Rogers",
+          "released": "1985-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Bop",
+          "artist": "Dan Seals",
+          "released": "1985-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1986": {
+      "songs": [
+        {
+          "title": "Diggin' Up Bones",
+          "artist": "Randy Travis",
+          "released": "1986-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Whoever's in New England",
+          "artist": "Reba McEntire",
+          "released": "1986-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Grandpa (Tell Me 'Bout the Good Old Days)",
+          "artist": "The Judds",
+          "released": "1986-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Guitars, Cadillacs",
+          "artist": "Dwight Yoakam",
+          "released": "1986-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Honky Tonk Man",
+          "artist": "Dwight Yoakam",
+          "released": "1986-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Daddy's Hands",
+          "artist": "Holly Dunn",
+          "released": "1986-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Guitar Town",
+          "artist": "Steve Earle",
+          "released": "1986-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mind Your Own Business",
+          "artist": "Hank Williams Jr.",
+          "released": "1986-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Nobody in His Right Mind Would've Left Her",
+          "artist": "George Strait",
+          "released": "1986-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Little Rock",
+          "artist": "Reba McEntire",
+          "released": "1986-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1987": {
+      "songs": [
+        {
+          "title": "Fishin' in the Dark",
+          "artist": "Nitty Gritty Dirt Band",
+          "released": "1987-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Forever and Ever, Amen",
+          "artist": "Randy Travis",
+          "released": "1987-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "All My Ex's Live in Texas",
+          "artist": "George Strait",
+          "released": "1987-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Ocean Front Property",
+          "artist": "George Strait",
+          "released": "1987-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "80's Ladies",
+          "artist": "K. T. Oslin",
+          "released": "1987-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'll Still Be Loving You",
+          "artist": "Restless Heart",
+          "released": "1987-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Rose in Paradise",
+          "artist": "Waylon Jennings",
+          "released": "1987-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "To Know Him Is to Love Him",
+          "artist": "Dolly Parton, Linda Ronstadt & Emmylou Harris",
+          "released": "1987-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Do Ya'",
+          "artist": "K. T. Oslin",
+          "released": "1987-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Won't Need You Anymore (Always and Forever)",
+          "artist": "Randy Travis",
+          "released": "1987-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1988": {
+      "songs": [
+        {
+          "title": "When You Say Nothing at All",
+          "artist": "Keith Whitley",
+          "released": "1988-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Streets of Bakersfield",
+          "artist": "Dwight Yoakam & Buck Owens",
+          "released": "1988-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Don't Close Your Eyes",
+          "artist": "Keith Whitley",
+          "released": "1988-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Deeper Than the Holler",
+          "artist": "Randy Travis",
+          "released": "1988-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Told You So",
+          "artist": "Randy Travis",
+          "released": "1988-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Eighteen Wheels and a Dozen Roses",
+          "artist": "Kathy Mattea",
+          "released": "1988-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Song of the South",
+          "artist": "Alabama",
+          "released": "1988-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Set 'Em Up Joe",
+          "artist": "Vern Gosdin",
+          "released": "1988-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Baby Blue",
+          "artist": "George Strait",
+          "released": "1988-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Hold Me",
+          "artist": "K. T. Oslin",
+          "released": "1988-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "If Tomorrow Never Comes",
+          "artist": "Garth Brooks",
+          "released": "1989-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "A Better Man",
+          "artist": "Clint Black",
+          "released": "1989-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Killin' Time",
+          "artist": "Clint Black",
+          "released": "1989-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm No Stranger to the Rain",
+          "artist": "Keith Whitley",
+          "released": "1989-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Much Too Young (To Feel This Damn Old)",
+          "artist": "Garth Brooks",
+          "released": "1989-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Cathy's Clown",
+          "artist": "Reba McEntire",
+          "released": "1989-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "If I Had You",
+          "artist": "Alabama",
+          "released": "1989-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Big Wheels in the Moonlight",
+          "artist": "Dan Seals",
+          "released": "1989-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Ace in the Hole",
+          "artist": "George Strait",
+          "released": "1989-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Nobody's Home",
+          "artist": "Clint Black",
+          "released": "1989-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1990": {
+      "songs": [
+        {
+          "title": "Friends in Low Places",
+          "artist": "Garth Brooks",
+          "released": "1990-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Dance",
+          "artist": "Garth Brooks",
+          "released": "1990-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Unanswered Prayers",
+          "artist": "Garth Brooks",
+          "released": "1990-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "When I Call Your Name",
+          "artist": "Vince Gill",
+          "released": "1990-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Here in the Real World",
+          "artist": "Alan Jackson",
+          "released": "1990-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love Without End, Amen",
+          "artist": "George Strait",
+          "released": "1990-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Chasin' That Neon Rainbow",
+          "artist": "Alan Jackson",
+          "released": "1990-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Walkin' Away",
+          "artist": "Clint Black",
+          "released": "1990-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Hard Rock Bottom of Your Heart",
+          "artist": "Randy Travis",
+          "released": "1990-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I've Come to Expect It from You",
+          "artist": "George Strait",
+          "released": "1990-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "The Thunder Rolls",
+          "artist": "Garth Brooks",
+          "released": "1991-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Rodeo",
+          "artist": "Garth Brooks",
+          "released": "1991-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Shameless",
+          "artist": "Garth Brooks",
+          "released": "1991-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Fancy",
+          "artist": "Reba McEntire",
+          "released": "1991-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Don't Rock the Jukebox",
+          "artist": "Alan Jackson",
+          "released": "1991-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Brand New Man",
+          "artist": "Brooks & Dunn",
+          "released": "1991-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Two of a Kind, Workin' on a Full House",
+          "artist": "Garth Brooks",
+          "released": "1991-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Down at the Twist and Shout",
+          "artist": "Mary Chapin Carpenter",
+          "released": "1991-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love, Me",
+          "artist": "Collin Raye",
+          "released": "1991-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Meet in the Middle",
+          "artist": "Diamond Rio",
+          "released": "1991-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Achy Breaky Heart",
+          "artist": "Billy Ray Cyrus",
+          "released": "1992-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Boot Scootin' Boogie",
+          "artist": "Brooks & Dunn",
+          "released": "1992-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Neon Moon",
+          "artist": "Brooks & Dunn",
+          "released": "1992-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The River",
+          "artist": "Garth Brooks",
+          "released": "1992-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Feel Lucky",
+          "artist": "Mary Chapin Carpenter",
+          "released": "1992-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "No One Else on Earth",
+          "artist": "Wynonna",
+          "released": "1992-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Saw the Light",
+          "artist": "Wynonna",
+          "released": "1992-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "She Is His Only Need",
+          "artist": "Wynonna",
+          "released": "1992-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Two Sparrows in a Hurricane",
+          "artist": "Tanya Tucker",
+          "released": "1992-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Chattahoochee",
+          "artist": "Alan Jackson",
+          "released": "1993-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Should've Been a Cowboy",
+          "artist": "Toby Keith",
+          "released": "1993-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Ain't Going Down ('Til the Sun Comes Up)",
+          "artist": "Garth Brooks",
+          "released": "1993-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wild One",
+          "artist": "Faith Hill",
+          "released": "1993-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Does He Love You",
+          "artist": "Reba McEntire & Linda Davis",
+          "released": "1993-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Easy Come, Easy Go",
+          "artist": "George Strait",
+          "released": "1993-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Standing Outside the Fire",
+          "artist": "Garth Brooks",
+          "released": "1993-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Fast as You",
+          "artist": "Dwight Yoakam",
+          "released": "1993-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "What Might Have Been",
+          "artist": "Little Texas",
+          "released": "1993-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "She Don't Know She's Beautiful",
+          "artist": "Sammy Kershaw",
+          "released": "1993-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Don't Take the Girl",
+          "artist": "Tim McGraw",
+          "released": "1994-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Indian Outlaw",
+          "artist": "Tim McGraw",
+          "released": "1994-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Gone Country",
+          "artist": "Alan Jackson",
+          "released": "1994-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Pickup Man",
+          "artist": "Joe Diffie",
+          "released": "1994-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wink",
+          "artist": "Neal McCoy",
+          "released": "1994-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Be My Baby Tonight",
+          "artist": "John Michael Montgomery",
+          "released": "1994-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Watermelon Crawl",
+          "artist": "Tracy Byrd",
+          "released": "1994-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "XXX's and OOO's (An American Girl)",
+          "artist": "Trisha Yearwood",
+          "released": "1994-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Third Rock from the Sun",
+          "artist": "Joe Diffie",
+          "released": "1994-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Livin' on Love",
+          "artist": "Alan Jackson",
+          "released": "1994-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1995": {
+      "songs": [
+        {
+          "title": "Any Man of Mine",
+          "artist": "Shania Twain",
+          "released": "1995-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Check Yes or No",
+          "artist": "George Strait",
+          "released": "1995-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Like It, I Love It",
+          "artist": "Tim McGraw",
+          "released": "1995-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "(If You're Not in It for Love) I'm Outta Here!",
+          "artist": "Shania Twain",
+          "released": "1995-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Sold (The Grundy County Auction Incident)",
+          "artist": "John Michael Montgomery",
+          "released": "1995-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Dust on the Bottle",
+          "artist": "David Lee Murphy",
+          "released": "1995-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Whose Bed Have Your Boots Been Under?",
+          "artist": "Shania Twain",
+          "released": "1995-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Tall, Tall Trees",
+          "artist": "Alan Jackson",
+          "released": "1995-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wild Angels",
+          "artist": "Martina McBride",
+          "released": "1995-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Someone Else's Star",
+          "artist": "Bryan White",
+          "released": "1995-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1996": {
+      "songs": [
+        {
+          "title": "Blue",
+          "artist": "LeAnn Rimes",
+          "released": "1996-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Strawberry Wine",
+          "artist": "Deana Carter",
+          "released": "1996-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "My Maria",
+          "artist": "Brooks & Dunn",
+          "released": "1996-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Little Bitty",
+          "artist": "Alan Jackson",
+          "released": "1996-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Carried Away",
+          "artist": "George Strait",
+          "released": "1996-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Time Marches On",
+          "artist": "Tracy Lawrence",
+          "released": "1996-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "No News",
+          "artist": "Lonestar",
+          "released": "1996-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Every Light in the House",
+          "artist": "Trace Adkins",
+          "released": "1996-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Believe Me Baby (I Lied)",
+          "artist": "Trisha Yearwood",
+          "released": "1996-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "You Win My Love",
+          "artist": "Shania Twain",
+          "released": "1996-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "How Do I Live",
+          "artist": "LeAnn Rimes",
+          "released": "1997-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "It's Your Love",
+          "artist": "Tim McGraw & Faith Hill",
+          "released": "1997-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Love Gets Me Every Time",
+          "artist": "Shania Twain",
+          "released": "1997-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Just to See You Smile",
+          "artist": "Tim McGraw",
+          "released": "1997-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Everywhere",
+          "artist": "Tim McGraw",
+          "released": "1997-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "One Night at a Time",
+          "artist": "George Strait",
+          "released": "1997-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Carrying Your Love with Me",
+          "artist": "George Strait",
+          "released": "1997-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "She's Got It All",
+          "artist": "Kenny Chesney",
+          "released": "1997-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "How Your Love Makes Me Feel",
+          "artist": "Diamond Rio",
+          "released": "1997-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Longneck Bottle",
+          "artist": "Garth Brooks",
+          "released": "1997-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "You're Still the One",
+          "artist": "Shania Twain",
+          "released": "1998-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "This Kiss",
+          "artist": "Faith Hill",
+          "released": "1998-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "From This Moment On",
+          "artist": "Shania Twain",
+          "released": "1998-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "That Don't Impress Me Much",
+          "artist": "Shania Twain",
+          "released": "1998-12",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wide Open Spaces",
+          "artist": "Dixie Chicks",
+          "released": "1998-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "There's Your Trouble",
+          "artist": "Dixie Chicks",
+          "released": "1998-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Holes in the Floor of Heaven",
+          "artist": "Steve Wariner",
+          "released": "1998-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Bye Bye",
+          "artist": "Jo Dee Messina",
+          "released": "1998-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm Alright",
+          "artist": "Jo Dee Messina",
+          "released": "1998-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Right on the Money",
+          "artist": "Alan Jackson",
+          "released": "1998-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "Breathe",
+          "artist": "Faith Hill",
+          "released": "1999-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Amazed",
+          "artist": "Lonestar",
+          "released": "1999-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Man! I Feel Like a Woman!",
+          "artist": "Shania Twain",
+          "released": "1999-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Cowboy Take Me Away",
+          "artist": "Dixie Chicks",
+          "released": "1999-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "How Forever Feels",
+          "artist": "Kenny Chesney",
+          "released": "1999-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Something Like That",
+          "artist": "Tim McGraw",
+          "released": "1999-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Please Remember Me",
+          "artist": "Tim McGraw",
+          "released": "1999-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Ready to Run",
+          "artist": "Dixie Chicks",
+          "released": "1999-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Write This Down",
+          "artist": "George Strait",
+          "released": "1999-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "He Didn't Have to Be",
+          "artist": "Brad Paisley",
+          "released": "1999-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "I Hope You Dance",
+          "artist": "Lee Ann Womack",
+          "released": "2000-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Goodbye Earl",
+          "artist": "Dixie Chicks",
+          "released": "2000-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Way You Love Me",
+          "artist": "Faith Hill",
+          "released": "2000-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Born to Fly",
+          "artist": "Sara Evans",
+          "released": "2000-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "My Next Thirty Years",
+          "artist": "Tim McGraw",
+          "released": "2000-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Buy Me a Rose",
+          "artist": "Kenny Rogers",
+          "released": "2000-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "What About Now",
+          "artist": "Lonestar",
+          "released": "2000-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Best of Intentions",
+          "artist": "Travis Tritt",
+          "released": "2000-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Kiss This",
+          "artist": "Aaron Tippin",
+          "released": "2000-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Without You",
+          "artist": "Dixie Chicks",
+          "released": "2000-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Where Were You (When the World Stopped Turning)",
+          "artist": "Alan Jackson",
+          "released": "2001-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm Already There",
+          "artist": "Lonestar",
+          "released": "2001-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Austin",
+          "artist": "Blake Shelton",
+          "released": "2001-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Ain't Nothing 'bout You",
+          "artist": "Brooks & Dunn",
+          "released": "2001-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I Wanna Talk About Me",
+          "artist": "Toby Keith",
+          "released": "2001-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Cowboy in Me",
+          "artist": "Tim McGraw",
+          "released": "2001-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Grown Men Don't Cry",
+          "artist": "Tim McGraw",
+          "released": "2001-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Riding with Private Malone",
+          "artist": "David Ball",
+          "released": "2001-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Run",
+          "artist": "George Strait",
+          "released": "2001-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Wrapped Around",
+          "artist": "Brad Paisley",
+          "released": "2001-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Somebody Like You",
+          "artist": "Keith Urban",
+          "released": "2002-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Courtesy of the Red, White and Blue (The Angry American)",
+          "artist": "Toby Keith",
+          "released": "2002-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Good Stuff",
+          "artist": "Kenny Chesney",
+          "released": "2002-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Drive (For Daddy Gene)",
+          "artist": "Alan Jackson",
+          "released": "2002-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Long Time Gone",
+          "artist": "Dixie Chicks",
+          "released": "2002-05",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Landslide",
+          "artist": "Dixie Chicks",
+          "released": "2002-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Who's Your Daddy?",
+          "artist": "Toby Keith",
+          "released": "2002-09",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "I'm Gonna Miss Her (The Fishin' Song)",
+          "artist": "Brad Paisley",
+          "released": "2002-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Living and Living Well",
+          "artist": "George Strait",
+          "released": "2002-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "The Baby",
+          "artist": "Blake Shelton",
+          "released": "2002-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "It's Five O'Clock Somewhere",
+          "artist": "Alan Jackson & Jimmy Buffett",
+          "released": "2003-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "There Goes My Life",
+          "artist": "Kenny Chesney",
+          "released": "2003-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Beer for My Horses",
+          "artist": "Toby Keith & Willie Nelson",
+          "released": "2003-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Have You Forgotten?",
+          "artist": "Darryl Worley",
+          "released": "2003-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Remember When",
+          "artist": "Alan Jackson",
+          "released": "2003-10",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Red Dirt Road",
+          "artist": "Brooks & Dunn",
+          "released": "2003-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mayberry",
+          "artist": "Rascal Flatts",
+          "released": "2003-08",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Real Good Man",
+          "artist": "Tim McGraw",
+          "released": "2003-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Celebrity",
+          "artist": "Brad Paisley",
+          "released": "2003-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "No Shoes, No Shirt, No Problems",
+          "artist": "Kenny Chesney",
+          "released": "2003-02",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Live Like You Were Dying",
+          "artist": "Tim McGraw",
+          "released": "2004-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Bless the Broken Road",
+          "artist": "Rascal Flatts",
+          "released": "2004-11",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Redneck Woman",
+          "artist": "Gretchen Wilson",
+          "released": "2004-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Save a Horse (Ride a Cowboy)",
+          "artist": "Big & Rich",
+          "released": "2004-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Whiskey Lullaby",
+          "artist": "Brad Paisley & Alison Krauss",
+          "released": "2004-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Days Go By",
+          "artist": "Keith Urban",
+          "released": "2004-07",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Suds in the Bucket",
+          "artist": "Sara Evans",
+          "released": "2004-03",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Whiskey Girl",
+          "artist": "Toby Keith",
+          "released": "2004-04",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Some Beach",
+          "artist": "Blake Shelton",
+          "released": "2004-06",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        },
+        {
+          "title": "Mud on the Tires",
+          "artist": "Brad Paisley",
+          "released": "2004-01",
+          "fonte": "Billboard Hot Country YE (conhecimento)"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Jesus, Take the Wheel",
+          "artist": "Carrie Underwood",
+          "released": "2005-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "As Good as I Once Was",
+          "artist": "Toby Keith",
+          "released": "2005-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Making Memories of Us",
+          "artist": "Keith Urban",
+          "released": "2005-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Alcohol",
+          "artist": "Brad Paisley",
+          "released": "2005-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Better Life",
+          "artist": "Keith Urban",
+          "released": "2005-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Mississippi Girl",
+          "artist": "Faith Hill",
+          "released": "2005-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Tequila Makes Her Clothes Fall Off",
+          "artist": "Joe Nichols",
+          "released": "2005-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Play Something Country",
+          "artist": "Brooks & Dunn",
+          "released": "2005-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Must Be Doin' Somethin' Right",
+          "artist": "Billy Currington",
+          "released": "2005-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Fast Cars and Freedom",
+          "artist": "Rascal Flatts",
+          "released": "2005-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Before He Cheats",
+          "artist": "Carrie Underwood",
+          "released": "2006-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "What Hurts the Most",
+          "artist": "Rascal Flatts",
+          "released": "2006-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Tim McGraw",
+          "artist": "Taylor Swift",
+          "released": "2006-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Life Is a Highway",
+          "artist": "Rascal Flatts",
+          "released": "2006-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Watching You",
+          "artist": "Rodney Atkins",
+          "released": "2006-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Want To",
+          "artist": "Sugarland",
+          "released": "2006-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Give It Away",
+          "artist": "George Strait",
+          "released": "2006-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Wasted",
+          "artist": "Carrie Underwood",
+          "released": "2006-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "If You're Going Through Hell (Before the Devil Even Knows)",
+          "artist": "Rodney Atkins",
+          "released": "2006-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Summertime",
+          "artist": "Kenny Chesney",
+          "released": "2006-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Teardrops on My Guitar",
+          "artist": "Taylor Swift",
+          "released": "2007-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Our Song",
+          "artist": "Taylor Swift",
+          "released": "2007-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Stay",
+          "artist": "Sugarland",
+          "released": "2007-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Ticks",
+          "artist": "Brad Paisley",
+          "released": "2007-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't Blink",
+          "artist": "Kenny Chesney",
+          "released": "2007-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "So Small",
+          "artist": "Carrie Underwood",
+          "released": "2007-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Online",
+          "artist": "Brad Paisley",
+          "released": "2007-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Never Wanted Nothing More",
+          "artist": "Kenny Chesney",
+          "released": "2007-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Letter to Me",
+          "artist": "Brad Paisley",
+          "released": "2007-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Lost in This Moment",
+          "artist": "Big & Rich",
+          "released": "2007-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2008": {
+      "songs": [
+        {
+          "title": "Love Story",
+          "artist": "Taylor Swift",
+          "released": "2008-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "White Horse",
+          "artist": "Taylor Swift",
+          "released": "2008-12",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Should've Said No",
+          "artist": "Taylor Swift",
+          "released": "2008-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Picture to Burn",
+          "artist": "Taylor Swift",
+          "released": "2008-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Chicken Fried",
+          "artist": "Zac Brown Band",
+          "released": "2008-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Last Name",
+          "artist": "Carrie Underwood",
+          "released": "2008-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Just a Dream",
+          "artist": "Carrie Underwood",
+          "released": "2008-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "You're Gonna Miss This",
+          "artist": "Trace Adkins",
+          "released": "2008-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Gunpowder & Lead",
+          "artist": "Miranda Lambert",
+          "released": "2008-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Sweet Thing",
+          "artist": "Keith Urban",
+          "released": "2008-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Need You Now",
+          "artist": "Lady Antebellum",
+          "released": "2009-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "You Belong with Me",
+          "artist": "Taylor Swift",
+          "released": "2009-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Fifteen",
+          "artist": "Taylor Swift",
+          "released": "2009-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Cowboy Casanova",
+          "artist": "Carrie Underwood",
+          "released": "2009-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "I Run to You",
+          "artist": "Lady Antebellum",
+          "released": "2009-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Toes",
+          "artist": "Zac Brown Band",
+          "released": "2009-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Big Green Tractor",
+          "artist": "Jason Aldean",
+          "released": "2009-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "People Are Crazy",
+          "artist": "Billy Currington",
+          "released": "2009-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Small Town USA",
+          "artist": "Justin Moore",
+          "released": "2009-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Out Last Night",
+          "artist": "Kenny Chesney",
+          "released": "2009-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Mine",
+          "artist": "Taylor Swift",
+          "released": "2010-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Back to December",
+          "artist": "Taylor Swift",
+          "released": "2010-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "If I Die Young",
+          "artist": "The Band Perry",
+          "released": "2010-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "The House That Built Me",
+          "artist": "Miranda Lambert",
+          "released": "2010-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "American Honey",
+          "artist": "Lady Antebellum",
+          "released": "2010-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Undo It",
+          "artist": "Carrie Underwood",
+          "released": "2010-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Don't You Wanna Stay",
+          "artist": "Jason Aldean & Kelly Clarkson",
+          "released": "2010-12",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Colder Weather",
+          "artist": "Zac Brown Band",
+          "released": "2010-12",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Somewhere with You",
+          "artist": "Kenny Chesney",
+          "released": "2010-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Little White Church",
+          "artist": "Little Big Town",
+          "released": "2010-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Mean",
+          "artist": "Taylor Swift",
+          "released": "2011-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Sparks Fly",
+          "artist": "Taylor Swift",
+          "released": "2011-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Just a Kiss",
+          "artist": "Lady Antebellum",
+          "released": "2011-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Dirt Road Anthem",
+          "artist": "Jason Aldean",
+          "released": "2011-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Country Girl (Shake It for Me)",
+          "artist": "Luke Bryan",
+          "released": "2011-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Honey Bee",
+          "artist": "Blake Shelton",
+          "released": "2011-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Crazy Girl",
+          "artist": "Eli Young Band",
+          "released": "2011-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Red Solo Cup",
+          "artist": "Toby Keith",
+          "released": "2011-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "God Gave Me You",
+          "artist": "Blake Shelton",
+          "released": "2011-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Barefoot Blue Jean Night",
+          "artist": "Jake Owen",
+          "released": "2011-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2012": {
+      "songs": [
+        {
+          "title": "Cruise",
+          "artist": "Florida Georgia Line",
+          "released": "2012-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Begin Again",
+          "artist": "Taylor Swift",
+          "released": "2012-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Wanted",
+          "artist": "Hunter Hayes",
+          "released": "2012-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Springsteen",
+          "artist": "Eric Church",
+          "released": "2012-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Good Girl",
+          "artist": "Carrie Underwood",
+          "released": "2012-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Blown Away",
+          "artist": "Carrie Underwood",
+          "released": "2012-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Over You",
+          "artist": "Miranda Lambert",
+          "released": "2012-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Pontoon",
+          "artist": "Little Big Town",
+          "released": "2012-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Take a Little Ride",
+          "artist": "Jason Aldean",
+          "released": "2012-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Merry Go 'Round",
+          "artist": "Kacey Musgraves",
+          "released": "2012-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Wagon Wheel",
+          "artist": "Darius Rucker",
+          "released": "2013-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Boys 'Round Here",
+          "artist": "Blake Shelton",
+          "released": "2013-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Red",
+          "artist": "Taylor Swift",
+          "released": "2013-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Highway Don't Care",
+          "artist": "Tim McGraw",
+          "released": "2013-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Sure Be Cool If You Did",
+          "artist": "Blake Shelton",
+          "released": "2013-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "That's My Kind of Night",
+          "artist": "Luke Bryan",
+          "released": "2013-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Follow Your Arrow",
+          "artist": "Kacey Musgraves",
+          "released": "2013-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Crash My Party",
+          "artist": "Luke Bryan",
+          "released": "2013-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Round Here",
+          "artist": "Florida Georgia Line",
+          "released": "2013-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Mama's Broken Heart",
+          "artist": "Miranda Lambert",
+          "released": "2013-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Take Your Time",
+          "artist": "Sam Hunt",
+          "released": "2014-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Girl Crush",
+          "artist": "Little Big Town",
+          "released": "2014-12",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Burnin' It Down",
+          "artist": "Jason Aldean",
+          "released": "2014-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Dirt",
+          "artist": "Florida Georgia Line",
+          "released": "2014-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "This Is How We Roll",
+          "artist": "Florida Georgia Line feat. Luke Bryan",
+          "released": "2014-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Leave the Night On",
+          "artist": "Sam Hunt",
+          "released": "2014-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Bartender",
+          "artist": "Lady Antebellum",
+          "released": "2014-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Play It Again",
+          "artist": "Luke Bryan",
+          "released": "2014-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Something in the Water",
+          "artist": "Carrie Underwood",
+          "released": "2014-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Drunk on a Plane",
+          "artist": "Dierks Bentley",
+          "released": "2014-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2015": {
+      "songs": [
+        {
+          "title": "Tennessee Whiskey",
+          "artist": "Chris Stapleton",
+          "released": "2015-05",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Die a Happy Man",
+          "artist": "Thomas Rhett",
+          "released": "2015-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Burning House",
+          "artist": "Cam",
+          "released": "2015-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Kick the Dust Up",
+          "artist": "Luke Bryan",
+          "released": "2015-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Homegrown",
+          "artist": "Zac Brown Band",
+          "released": "2015-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Sangria",
+          "artist": "Blake Shelton",
+          "released": "2015-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Buy Me a Boat",
+          "artist": "Chris Janson",
+          "released": "2015-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Strip It Down",
+          "artist": "Luke Bryan",
+          "released": "2015-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Crash and Burn",
+          "artist": "Thomas Rhett",
+          "released": "2015-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Smoke Break",
+          "artist": "Carrie Underwood",
+          "released": "2015-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "H.O.L.Y.",
+          "artist": "Florida Georgia Line",
+          "released": "2016-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Humble and Kind",
+          "artist": "Tim McGraw",
+          "released": "2016-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Blue Ain't Your Color",
+          "artist": "Keith Urban",
+          "released": "2016-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Better Man",
+          "artist": "Little Big Town",
+          "released": "2016-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Somewhere on a Beach",
+          "artist": "Dierks Bentley",
+          "released": "2016-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Head Over Boots",
+          "artist": "Jon Pardi",
+          "released": "2016-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Record Year",
+          "artist": "Eric Church",
+          "released": "2016-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Dirt on My Boots",
+          "artist": "Jon Pardi",
+          "released": "2016-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "May We All",
+          "artist": "Florida Georgia Line feat. Tim McGraw",
+          "released": "2016-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Setting the World on Fire",
+          "artist": "Kenny Chesney & P!nk",
+          "released": "2016-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Meant to Be",
+          "artist": "Bebe Rexha & Florida Georgia Line",
+          "released": "2017-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Body Like a Back Road",
+          "artist": "Sam Hunt",
+          "released": "2017-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "When It Rains It Pours",
+          "artist": "Luke Combs",
+          "released": "2017-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "What Ifs",
+          "artist": "Kane Brown feat. Lauren Alaina",
+          "released": "2017-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Heaven",
+          "artist": "Kane Brown",
+          "released": "2017-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "In Case You Didn't Know",
+          "artist": "Brett Young",
+          "released": "2017-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Drinkin' Problem",
+          "artist": "Midland",
+          "released": "2017-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Up Down",
+          "artist": "Morgan Wallen feat. Florida Georgia Line",
+          "released": "2017-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Marry Me",
+          "artist": "Thomas Rhett",
+          "released": "2017-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Unforgettable",
+          "artist": "Thomas Rhett",
+          "released": "2017-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Tequila",
+          "artist": "Dan + Shay",
+          "released": "2018-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Whiskey Glasses",
+          "artist": "Morgan Wallen",
+          "released": "2018-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Beautiful Crazy",
+          "artist": "Luke Combs",
+          "released": "2018-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Speechless",
+          "artist": "Dan + Shay",
+          "released": "2018-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "She Got the Best of Me",
+          "artist": "Luke Combs",
+          "released": "2018-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Mercy",
+          "artist": "Brett Young",
+          "released": "2018-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Most People Are Good",
+          "artist": "Luke Bryan",
+          "released": "2018-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Lose It",
+          "artist": "Kane Brown",
+          "released": "2018-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Burning Man",
+          "artist": "Dierks Bentley feat. Brothers Osborne",
+          "released": "2018-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Simple",
+          "artist": "Florida Georgia Line",
+          "released": "2018-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Old Town Road (Remix)",
+          "artist": "Lil Nas X feat. Billy Ray Cyrus",
+          "released": "2019-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "The Bones",
+          "artist": "Maren Morris",
+          "released": "2019-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "10,000 Hours",
+          "artist": "Dan + Shay & Justin Bieber",
+          "released": "2019-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "God's Country",
+          "artist": "Blake Shelton",
+          "released": "2019-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "I Hope",
+          "artist": "Gabby Barrett",
+          "released": "2019-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Beer Never Broke My Heart",
+          "artist": "Luke Combs",
+          "released": "2019-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Even Though I'm Leaving",
+          "artist": "Luke Combs",
+          "released": "2019-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Chasin' You",
+          "artist": "Morgan Wallen",
+          "released": "2019-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Nobody but You",
+          "artist": "Blake Shelton & Gwen Stefani",
+          "released": "2019-12",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Some of It",
+          "artist": "Eric Church",
+          "released": "2019-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Forever After All",
+          "artist": "Luke Combs",
+          "released": "2020-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "7 Summers",
+          "artist": "Morgan Wallen",
+          "released": "2020-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "More Than My Hometown",
+          "artist": "Morgan Wallen",
+          "released": "2020-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Better Together",
+          "artist": "Luke Combs",
+          "released": "2020-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Starting Over",
+          "artist": "Chris Stapleton",
+          "released": "2020-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "The Good Ones",
+          "artist": "Gabby Barrett",
+          "released": "2020-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Hell of a View",
+          "artist": "Eric Church",
+          "released": "2020-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "One Too Many",
+          "artist": "Keith Urban & P!nk",
+          "released": "2020-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Does to Me",
+          "artist": "Luke Combs feat. Eric Church",
+          "released": "2020-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Bluebird",
+          "artist": "Miranda Lambert",
+          "released": "2020-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Fancy Like",
+          "artist": "Walker Hayes",
+          "released": "2021-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Wasted on You",
+          "artist": "Morgan Wallen",
+          "released": "2021-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Sand in My Boots",
+          "artist": "Morgan Wallen",
+          "released": "2021-01",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Cover Me Up",
+          "artist": "Morgan Wallen",
+          "released": "2021-01",
+          "fonte": "album track / Spotify"
+        },
+        {
+          "title": "Buy Dirt",
+          "artist": "Jordan Davis feat. Luke Bryan",
+          "released": "2021-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Til You Can't",
+          "artist": "Cody Johnson",
+          "released": "2021-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "You Should Probably Leave",
+          "artist": "Chris Stapleton",
+          "released": "2021-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "If I Didn't Love You",
+          "artist": "Jason Aldean & Carrie Underwood",
+          "released": "2021-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Glad You Exist",
+          "artist": "Dan + Shay",
+          "released": "2021-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Chasing After You",
+          "artist": "Ryan Hurd & Maren Morris",
+          "released": "2021-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Something in the Orange",
+          "artist": "Zach Bryan",
+          "released": "2022-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "You Proof",
+          "artist": "Morgan Wallen",
+          "released": "2022-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Thought You Should Know",
+          "artist": "Morgan Wallen",
+          "released": "2022-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "She Had Me at Heads Carolina",
+          "artist": "Cole Swindell",
+          "released": "2022-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Wait in the Truck",
+          "artist": "HARDY feat. Lainey Wilson",
+          "released": "2022-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Need a Favor",
+          "artist": "Jelly Roll",
+          "released": "2022-11",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Heart Like a Truck",
+          "artist": "Lainey Wilson",
+          "released": "2022-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Son of a Sinner",
+          "artist": "Jelly Roll",
+          "released": "2022-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "The Kind of Love We Make",
+          "artist": "Luke Combs",
+          "released": "2022-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Doin' This",
+          "artist": "Luke Combs",
+          "released": "2022-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Last Night",
+          "artist": "Morgan Wallen",
+          "released": "2023-01",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Fast Car",
+          "artist": "Luke Combs",
+          "released": "2023-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "I Remember Everything",
+          "artist": "Zach Bryan feat. Kacey Musgraves",
+          "released": "2023-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Thinkin' Bout Me",
+          "artist": "Morgan Wallen",
+          "released": "2023-03",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Rich Men North of Richmond",
+          "artist": "Oliver Anthony Music",
+          "released": "2023-08",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Try That in a Small Town",
+          "artist": "Jason Aldean",
+          "released": "2023-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "White Horse",
+          "artist": "Chris Stapleton",
+          "released": "2023-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Burn, Burn, Burn",
+          "artist": "Zach Bryan",
+          "released": "2023-06",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Religiously",
+          "artist": "Bailey Zimmerman",
+          "released": "2023-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Save Me",
+          "artist": "Jelly Roll & Lainey Wilson",
+          "released": "2023-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "A Bar Song (Tipsy)",
+          "artist": "Shaboozey",
+          "released": "2024-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "I Had Some Help",
+          "artist": "Post Malone feat. Morgan Wallen",
+          "released": "2024-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Love Somebody",
+          "artist": "Morgan Wallen",
+          "released": "2024-10",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Texas Hold 'Em",
+          "artist": "Beyoncé",
+          "released": "2024-02",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Lies Lies Lies",
+          "artist": "Morgan Wallen",
+          "released": "2024-07",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Pink Skies",
+          "artist": "Zach Bryan",
+          "released": "2024-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Good News",
+          "artist": "Shaboozey",
+          "released": "2024-11",
+          "fonte": "Billboard YE 2025 / imprensa (verificado)"
+        },
+        {
+          "title": "I Never Lie",
+          "artist": "Zach Top",
+          "released": "2024-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Miles on It",
+          "artist": "Marshmello & Kane Brown",
+          "released": "2024-04",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "Austin (Boots Stop Workin')",
+          "artist": "Dasha",
+          "released": "2024-09",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "What I Want",
+          "artist": "Morgan Wallen feat. Tate McRae",
+          "released": "2025-05",
+          "fonte": "Billboard Hot Country YE / Spotify (conhecimento)"
+        },
+        {
+          "title": "I'm the Problem",
+          "artist": "Morgan Wallen",
+          "released": "2025-03",
+          "fonte": "Billboard YE 2025 (verificado)"
+        },
+        {
+          "title": "Just in Case",
+          "artist": "Morgan Wallen",
+          "released": "2025-05",
+          "fonte": "Billboard YE 2025 (verificado)"
+        },
+        {
+          "title": "All the Way",
+          "artist": "BigXthaPlug feat. Bailey Zimmerman",
+          "released": "2025-04",
+          "fonte": "Billboard YE 2025 / imprensa (verificado)"
+        },
+        {
+          "title": "I Got Better",
+          "artist": "Morgan Wallen",
+          "released": "2025-05",
+          "fonte": "Billboard YE 2025 (verificado)"
+        }
+      ]
+    }
+  }
+}

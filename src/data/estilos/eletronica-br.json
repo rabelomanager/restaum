@@ -1,0 +1,202 @@
+{
+  "genero": "eletronica-br",
+  "origem": "brasil",
+  "anos": {
+    "2018": {
+      "songs": [
+        {
+          "title": "Ocean",
+          "artist": "Alok, Zeeba & IRO",
+          "released": "2018",
+          "fonte": "Pro-Música 2× Diamante"
+        },
+        {
+          "title": "Pour Over",
+          "artist": "Vintage Culture & Adam K",
+          "released": "2018",
+          "fonte": "Pro-Música 2× Diamante"
+        },
+        {
+          "title": "I Will Find",
+          "artist": "Vintage Culture & Rooftime",
+          "released": "2018",
+          "fonte": "Pro-Música 2× Diamante"
+        },
+        {
+          "title": "Save Me",
+          "artist": "Vintage Culture, Adam K & MKLA",
+          "released": "2018",
+          "fonte": "Pro-Música Diamante"
+        },
+        {
+          "title": "I Miss U",
+          "artist": "Alok & Selva",
+          "released": "2018",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "Próximo Amor",
+          "artist": "Alok & Luan Santana",
+          "released": "2018",
+          "fonte": "Pro-Música Platina / BR #57"
+        },
+        {
+          "title": "Pray",
+          "artist": "Alok & Conor Maynard",
+          "released": "2018",
+          "fonte": "Pro-Música Platina"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "In the Dark",
+          "artist": "Vintage Culture & Fancy Inc",
+          "released": "2019",
+          "fonte": "Pro-Música Diamante"
+        },
+        {
+          "title": "All the Lies",
+          "artist": "Alok, Felix Jaehn & The Vamps",
+          "released": "2019",
+          "fonte": "Pro-Música Diamante"
+        },
+        {
+          "title": "My Girl",
+          "artist": "Vintage Culture & Fancy Inc",
+          "released": "2019",
+          "fonte": "Pro-Música 3× Platina"
+        },
+        {
+          "title": "Yesterday",
+          "artist": "Vintage Culture & Pimpo Gama",
+          "released": "2019",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "Metaphor",
+          "artist": "Alok & Timmy Trumpet",
+          "released": "2019",
+          "fonte": "Pro-Música Ouro"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Alive (It Feels Like)",
+          "artist": "Alok",
+          "released": "2020",
+          "fonte": "Pro-Música Diamante"
+        },
+        {
+          "title": "Deep Inside of Me",
+          "artist": "Vintage Culture, Adam K & MKLA",
+          "released": "2020",
+          "fonte": "Pro-Música 3× Platina"
+        },
+        {
+          "title": "Party On My Own",
+          "artist": "Alok & Faulhaber",
+          "released": "2020",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "Don't Cry for Me",
+          "artist": "Alok, Martin Jensen & Jason Derulo",
+          "released": "2020",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "Bros",
+          "artist": "Vintage Culture",
+          "released": "2020",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "Coffee (Give Me Something)",
+          "artist": "Vintage Culture & Tiësto",
+          "released": "2020",
+          "fonte": "Pro-Música Platina"
+        },
+        {
+          "title": "It Is What It Is",
+          "artist": "Vintage Culture & Elise LeGrow",
+          "released": "2020",
+          "fonte": "Pro-Música Platina"
+        },
+        {
+          "title": "Let Me Go",
+          "artist": "Alok, KSHMR & MKLA",
+          "released": "2020",
+          "fonte": "Pro-Música Ouro"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Cali Dreams",
+          "artist": "Vintage Culture, Fancy Inc & The Beach",
+          "released": "2021",
+          "fonte": "Pro-Música 2× Platina"
+        },
+        {
+          "title": "My Head (Can't Get You Out)",
+          "artist": "Alok & Glimmer of Blooms",
+          "released": "2021",
+          "fonte": "Brasil Hot 100 #37"
+        },
+        {
+          "title": "Wherever You Go",
+          "artist": "Alok & John Martin",
+          "released": "2021",
+          "fonte": "Brasil Hot 100 #37"
+        },
+        {
+          "title": "It Don't Matter",
+          "artist": "Alok, Sofi Tukker & Inna",
+          "released": "2021",
+          "fonte": "Brasil Hot 100 #48"
+        },
+        {
+          "title": "Love Again",
+          "artist": "Alok, VIZE & Alida",
+          "released": "2021",
+          "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Love Love",
+          "artist": "Alok, Mojjo & Gilsons",
+          "released": "2021",
+          "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Body on My Mind",
+          "artist": "Alok",
+          "released": "2021",
+          "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Rapture",
+          "artist": "Alok & Daniel Blume",
+          "released": "2021",
+          "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Another You",
+          "artist": "Alok, Bloodline & The Vamps",
+          "released": "2021",
+          "fonte": "Pro-Música Ouro"
+        },
+        {
+          "title": "Terrified",
+          "artist": "Vintage Culture, KVSH, Bruno Be & The Beach",
+          "released": "2021",
+          "fonte": "Wikipedia"
+        }
+      ]
+    }
+  }
+}

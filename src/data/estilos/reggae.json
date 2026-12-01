@@ -1,0 +1,262 @@
+{
+  "genero": "reggae",
+  "origem": "internacional",
+  "anos": {
+    "1973": {
+      "songs": [
+        {
+          "title": "Get Up, Stand Up",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1973-10",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Stir It Up",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1973-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "I Shot the Sheriff",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1973-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Concrete Jungle",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1973-04",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Small Axe",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1973-10",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Jamming",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Waiting in Vain",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-08",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Exodus",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Turn Your Lights Down Low",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "Natural Mystic",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1977-06",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "Uptown Top Ranking",
+          "artist": "Althea & Donna",
+          "released": "1977-10",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Is This Love",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-02",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Sun Is Shining",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-03",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Satisfy My Soul",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-05",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Easy Skanking",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1978-03",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "(You Gotta Walk) Don't Look Back",
+          "artist": "Peter Tosh feat. Mick Jagger",
+          "released": "1978-09",
+          "fonte": "Billboard / UK"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Could You Be Loved",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-05",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Three Little Birds",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-09",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Redemption Song",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-10",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Coming in from the Cold",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-06",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Forever Loving Jah",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1980-06",
+          "fonte": "Spotify (faixa de álbum)"
+        },
+        {
+          "title": "Food for Thought",
+          "artist": "UB40",
+          "released": "1980-02",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Buffalo Soldier",
+          "artist": "Bob Marley & The Wailers",
+          "released": "1983-05",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Red Red Wine",
+          "artist": "UB40",
+          "released": "1983-08",
+          "fonte": "UK / Billboard"
+        },
+        {
+          "title": "Electric Avenue",
+          "artist": "Eddy Grant",
+          "released": "1983-01",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Many Rivers to Cross",
+          "artist": "UB40",
+          "released": "1983-11",
+          "fonte": "UK"
+        },
+        {
+          "title": "Please Don't Make Me Cry",
+          "artist": "UB40",
+          "released": "1983-10",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Can't Help Falling in Love",
+          "artist": "UB40",
+          "released": "1993-05",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Oh Carolina",
+          "artist": "Shaggy",
+          "released": "1993-01",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Tease Me",
+          "artist": "Chaka Demus & Pliers",
+          "released": "1993-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Twist and Shout",
+          "artist": "Chaka Demus & Pliers feat. Jack Radics & Taxi Gang",
+          "released": "1993-12",
+          "fonte": "UK"
+        },
+        {
+          "title": "Higher Ground",
+          "artist": "UB40",
+          "released": "1993-08",
+          "fonte": "UK"
+        },
+        {
+          "title": "Boom Shack-a-Lak",
+          "artist": "Apache Indian",
+          "released": "1993-08",
+          "fonte": "UK"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Here Comes the Hotstepper",
+          "artist": "Ini Kamoze",
+          "released": "1994-09",
+          "fonte": "Billboard YE / UK"
+        },
+        {
+          "title": "Baby, I Love Your Way",
+          "artist": "Big Mountain",
+          "released": "1994-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Sweets for My Sweet",
+          "artist": "C.J. Lewis",
+          "released": "1994-06",
+          "fonte": "UK"
+        },
+        {
+          "title": "Compliments on Your Kiss",
+          "artist": "Red Dragon with Brian & Tony Gold",
+          "released": "1994-07",
+          "fonte": "UK"
+        },
+        {
+          "title": "Searching",
+          "artist": "China Black",
+          "released": "1994-07",
+          "fonte": "UK"
+        }
+      ]
+    }
+  }
+}

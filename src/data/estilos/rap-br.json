@@ -1,0 +1,304 @@
+{
+  "genero": "rap-br",
+  "origem": "brasil",
+  "anos": {
+    "1993": {
+      "songs": [
+        {
+          "title": "Fim de Semana no Parque",
+          "artist": "Racionais MC's",
+          "released": "1993",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Lôraburra",
+          "artist": "Gabriel o Pensador",
+          "released": "1993",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "Homem na Estrada",
+          "artist": "Racionais MC's",
+          "released": "1993",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Retrato de um Playboy",
+          "artist": "Gabriel o Pensador",
+          "released": "1993",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "O Resto do Mundo",
+          "artist": "Gabriel o Pensador",
+          "released": "1993",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "Lavagem Cerebral",
+          "artist": "Gabriel o Pensador",
+          "released": "1993",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1997": {
+      "songs": [
+        {
+          "title": "Diário de um Detento",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cachimbo da Paz",
+          "artist": "Gabriel o Pensador",
+          "released": "1997",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "Capítulo 4, Versículo 3",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Fórmula Mágica da Paz",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mágico de Oz",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Periferia É Periferia (Em Qualquer Lugar)",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Tô Ouvindo Alguém Me Chamar",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pátria que Me Pariu",
+          "artist": "Gabriel o Pensador",
+          "released": "1997",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rapaz Comum",
+          "artist": "Racionais MC's",
+          "released": "1997",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Negro Drama",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Vida Loka, Parte II",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Vida Loka, Parte I",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "Spotify (kworb)"
+        },
+        {
+          "title": "Jesus Chorou",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "A Vida É Desafio",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Da Ponte pra Cá",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Só Deus Pode Me Julgar",
+          "artist": "MV Bill",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Sou 157",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Estilo Cachorro",
+          "artist": "Racionais MC's",
+          "released": "2002",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2011": {
+      "songs": [
+        {
+          "title": "Não Existe Amor em SP",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Subirusdoistiozin",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bogotá",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Mariô",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Freguês da Meia-Noite",
+          "artist": "Criolo",
+          "released": "2011",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Poesia Acústica #2: Sobre Nós",
+          "artist": "Delacruz, Maria, Ducon, Luiz Lins, Diomedes Chinaski, BK' & Kayuá",
+          "released": "2017",
+          "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Te Amo Disgraça",
+          "artist": "Baco Exu do Blues",
+          "released": "2017",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Olho de Tigre",
+          "artist": "Djonga",
+          "released": "2017",
+          "fonte": "YouTube / conhecimento"
+        },
+        {
+          "title": "Poesia Acústica #3: Capricorniana",
+          "artist": "Choice, Lord, Sant, Maria & Tiago Mac",
+          "released": "2017",
+          "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Poesia Acústica #1: Descompasso do Compasso",
+          "artist": "Choice, Juyè & Jean Tassy",
+          "released": "2017-05",
+          "fonte": "YouTube (Pineapple StormTv)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Poesia Acústica #6: Era uma Vez",
+          "artist": "MC Cabelinho, Orochi, Bob, Maquiny, Azzy, Filipe Ret, Dudu & Xamã",
+          "released": "2018",
+          "fonte": "YouTube (Pineapple StormTv) / Spotify (kworb)"
+        },
+        {
+          "title": "Poesia Acústica #4: Todo Mundo Odeia Acústico",
+          "artist": "Bob do Contra, MV Bill, Froid, Djonga, Azzy & Delacruz",
+          "released": "2018",
+          "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Bluesman",
+          "artist": "Baco Exu do Blues",
+          "released": "2018",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Girassóis de Van Gogh",
+          "artist": "Baco Exu do Blues",
+          "released": "2018",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Junho de 94",
+          "artist": "Djonga",
+          "released": "2018",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Poesia Acústica #5: Teu Popô (Remix)",
+          "artist": "Hodari, Ducon, Chris MC, Kayuá, Don L, Luccas Carlos & Maria",
+          "released": "2018",
+          "fonte": "YouTube (Pineapple StormTv)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Poesia Acústica #7: Céu Azul",
+          "artist": "MC Hariel, Negra Li, Ducon, Kevin O Chris, Chris MC, Matuê, DK & Vitão",
+          "released": "2019",
+          "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "AmarElo",
+          "artist": "Emicida, Majur & Pabllo Vittar",
+          "released": "2019",
+          "fonte": "Spotify / conhecimento"
+        },
+        {
+          "title": "Poesia Acústica #8: Amor e Samba",
+          "artist": "Cesar MC, Elana, Kayuá, Projota, Cynthia Luz, Froid, MV Bill & Bob do Contra",
+          "released": "2019",
+          "fonte": "YouTube (Pineapple StormTv)"
+        },
+        {
+          "title": "Hat-Trick",
+          "artist": "Djonga",
+          "released": "2019",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Principia",
+          "artist": "Emicida",
+          "released": "2019",
+          "fonte": "conhecimento"
+        }
+      ]
+    }
+  }
+}

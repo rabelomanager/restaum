@@ -1,0 +1,114 @@
+{
+  "genero": "brega",
+  "origem": "brasil",
+  "anos": {
+    "1972": {
+      "songs": [
+        {
+          "title": "Eu Não Sou Cachorro, Não",
+          "artist": "Waldick Soriano",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Oração de um Jovem Triste",
+          "artist": "Antonio Marcos",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Eu Vou Tirar Você Desse Lugar",
+          "artist": "Odair José",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Mon Amour, Meu Bem, Ma Femme",
+          "artist": "Reginaldo Rossi",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Por Deus Eu Juro",
+          "artist": "Claudia Barroso",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Casa e Comida",
+          "artist": "Núbia Lafayette",
+          "released": "1972",
+          "fonte": "Carnaval / parada anual Nopem"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Pare de Tomar a Pílula",
+          "artist": "Odair José",
+          "released": "1973",
+          "fonte": "conhecimento / Carnaval"
+        },
+        {
+          "title": "O Homem de Nazareth",
+          "artist": "Antonio Marcos",
+          "released": "1973",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "A Desconhecida",
+          "artist": "Fernando Mendes",
+          "released": "1973",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Não Tenho Culpa de Ser Triste",
+          "artist": "Nelson Ned",
+          "released": "1973",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Esta Noite Você Vai Ter Que Ser Minha",
+          "artist": "Odair José",
+          "released": "1973",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Sorte Tem Quem Acredita Nela",
+          "artist": "Fernando Mendes",
+          "released": "1977",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Se Te Agarro com Outro Te Mato",
+          "artist": "Sidney Magal",
+          "released": "1977",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Senhorita",
+          "artist": "Wando",
+          "released": "1977",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Meu Sangue Ferve por Você",
+          "artist": "Sidney Magal",
+          "released": "1977",
+          "fonte": "Carnaval / parada anual Nopem"
+        },
+        {
+          "title": "Amante Latino",
+          "artist": "Sidney Magal",
+          "released": "1977",
+          "fonte": "conhecimento / Carnaval"
+        }
+      ]
+    }
+  }
+}

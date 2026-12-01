@@ -1,0 +1,1290 @@
+{
+  "genero": "mpb",
+  "origem": "brasil",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Apesar de Você",
+          "artist": "Chico Buarque",
+          "released": "1970",
+          "fonte": "catálogo / rádio"
+        },
+        {
+          "title": "Universo no Teu Corpo",
+          "artist": "Taiguara",
+          "released": "1970",
+          "fonte": "catálogo / rádio"
+        },
+        {
+          "title": "Quero Voltar pra Bahia",
+          "artist": "Paulo Diniz",
+          "released": "1970",
+          "fonte": "catálogo / rádio"
+        },
+        {
+          "title": "Vou Deitar e Rolar (Quaquaraquaquá)",
+          "artist": "Elis Regina",
+          "released": "1970",
+          "fonte": "conhecimento (LP Em Pleno Verão)"
+        },
+        {
+          "title": "Essa Moça Tá Diferente",
+          "artist": "Chico Buarque",
+          "released": "1970",
+          "fonte": "conhecimento (LP vol. 4)"
+        },
+        {
+          "title": "O Amor É o Meu País",
+          "artist": "Ivan Lins",
+          "released": "1970",
+          "fonte": "FIC 1970"
+        },
+        {
+          "title": "Oba, Lá Vem Ela",
+          "artist": "Jorge Ben",
+          "released": "1970",
+          "fonte": "conhecimento (LP Força Bruta)"
+        },
+        {
+          "title": "Para Lennon e McCartney",
+          "artist": "Milton Nascimento",
+          "released": "1970",
+          "fonte": "conhecimento (LP Milton)"
+        },
+        {
+          "title": "Clube da Esquina",
+          "artist": "Milton Nascimento",
+          "released": "1970",
+          "fonte": "conhecimento (LP Milton)"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Construção",
+          "artist": "Chico Buarque",
+          "released": "1971-12",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Madalena",
+          "artist": "Elis Regina",
+          "released": "1971",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Cotidiano",
+          "artist": "Chico Buarque",
+          "released": "1971-12",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Pingos de Amor",
+          "artist": "Paulo Diniz",
+          "released": "1971",
+          "fonte": "Nopem / conhecimento"
+        },
+        {
+          "title": "Vapor Barato",
+          "artist": "Gal Costa",
+          "released": "1971",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "London, London",
+          "artist": "Caetano Veloso",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Deus Lhe Pague",
+          "artist": "Chico Buarque",
+          "released": "1971",
+          "fonte": "conhecimento (LP Construção)"
+        },
+        {
+          "title": "Samba de Orly",
+          "artist": "Chico Buarque",
+          "released": "1971",
+          "fonte": "conhecimento (LP Construção)"
+        },
+        {
+          "title": "Pérola Negra",
+          "artist": "Gal Costa",
+          "released": "1971",
+          "fonte": "conhecimento (Gal a Todo Vapor)"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Fio Maravilha",
+          "artist": "Jorge Ben",
+          "released": "1972",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Casa no Campo",
+          "artist": "Elis Regina",
+          "released": "1972",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Eu Quero É Botar Meu Bloco na Rua",
+          "artist": "Sérgio Sampaio",
+          "released": "1972",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Preta Pretinha",
+          "artist": "Novos Baianos",
+          "released": "1972",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Nada Será Como Antes",
+          "artist": "Milton Nascimento",
+          "released": "1972",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Atrás da Porta",
+          "artist": "Elis Regina",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Back in Bahia",
+          "artist": "Gilberto Gil",
+          "released": "1972",
+          "fonte": "conhecimento (Expresso 2222)"
+        },
+        {
+          "title": "Tudo Que Você Podia Ser",
+          "artist": "Milton Nascimento",
+          "released": "1972",
+          "fonte": "conhecimento (Clube da Esquina)"
+        },
+        {
+          "title": "Taj Mahal",
+          "artist": "Jorge Ben",
+          "released": "1972",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Trem Azul",
+          "artist": "Lô Borges",
+          "released": "1972",
+          "fonte": "conhecimento (Clube da Esquina)"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Tatuagem",
+          "artist": "Chico Buarque",
+          "released": "1973",
+          "fonte": "conhecimento (Chico Canta)"
+        },
+        {
+          "title": "Folhas Secas",
+          "artist": "Elis Regina",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Canteiros",
+          "artist": "Fagner",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Comportamento Geral",
+          "artist": "Gonzaguinha",
+          "released": "1973",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ana de Amsterdam",
+          "artist": "Chico Buarque",
+          "released": "1973",
+          "fonte": "conhecimento (Chico Canta)"
+        },
+        {
+          "title": "Índia",
+          "artist": "Gal Costa",
+          "released": "1973",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Dois pra Lá, Dois pra Cá",
+          "artist": "Elis Regina",
+          "released": "1974",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "O Mestre-Sala dos Mares",
+          "artist": "Elis Regina",
+          "released": "1974",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Pavão Mysteriozo",
+          "artist": "Ednardo",
+          "released": "1974",
+          "fonte": "catálogo / novela Saramandaia"
+        },
+        {
+          "title": "Os Alquimistas Estão Chegando",
+          "artist": "Jorge Ben",
+          "released": "1974",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Acorda Amor",
+          "artist": "Chico Buarque",
+          "released": "1974",
+          "fonte": "conhecimento (Sinal Fechado)"
+        },
+        {
+          "title": "Conversando no Bar (Saudade dos Aviões da Panair)",
+          "artist": "Elis Regina",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Barato Total",
+          "artist": "Gal Costa",
+          "released": "1974",
+          "fonte": "conhecimento (Cantar)"
+        },
+        {
+          "title": "A Palo Seco",
+          "artist": "Belchior",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Zumbi",
+          "artist": "Jorge Ben",
+          "released": "1974",
+          "fonte": "conhecimento (A Tábua de Esmeralda)"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Modinha para Gabriela",
+          "artist": "Gal Costa",
+          "released": "1975",
+          "fonte": "novela Gabriela"
+        },
+        {
+          "title": "Juventude Transviada",
+          "artist": "Luiz Melodia",
+          "released": "1975",
+          "fonte": "catálogo / novela Pecado Capital"
+        },
+        {
+          "title": "Fé Cega, Faca Amolada",
+          "artist": "Milton Nascimento",
+          "released": "1975",
+          "fonte": "conhecimento (Minas)"
+        },
+        {
+          "title": "Qualquer Coisa",
+          "artist": "Caetano Veloso",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "América do Sul",
+          "artist": "Ney Matogrosso",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Refazenda",
+          "artist": "Gilberto Gil",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ponta de Areia",
+          "artist": "Milton Nascimento",
+          "released": "1975",
+          "fonte": "conhecimento (Minas)"
+        },
+        {
+          "title": "Fato Consumado",
+          "artist": "Djavan",
+          "released": "1975",
+          "fonte": "Festival Abertura"
+        },
+        {
+          "title": "De Frente pro Crime",
+          "artist": "João Bosco",
+          "released": "1975",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ave Noturna",
+          "artist": "Fagner",
+          "released": "1975",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Como Nossos Pais",
+          "artist": "Elis Regina",
+          "released": "1976",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "O Que Será (À Flor da Pele)",
+          "artist": "Chico Buarque & Milton Nascimento",
+          "released": "1976",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Flor de Lis",
+          "artist": "Djavan",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Apenas um Rapaz Latino-Americano",
+          "artist": "Belchior",
+          "released": "1976",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Xica da Silva",
+          "artist": "Jorge Ben",
+          "released": "1976",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Olhos nos Olhos",
+          "artist": "Maria Bethânia",
+          "released": "1976",
+          "fonte": "conhecimento (Pássaro Proibido)"
+        },
+        {
+          "title": "Retirantes",
+          "artist": "Dorival Caymmi",
+          "released": "1976",
+          "fonte": "catálogo / novela Escrava Isaura"
+        },
+        {
+          "title": "Velha Roupa Colorida",
+          "artist": "Elis Regina",
+          "released": "1976",
+          "fonte": "conhecimento (Falso Brilhante)"
+        },
+        {
+          "title": "Mulheres de Atenas",
+          "artist": "Chico Buarque",
+          "released": "1976",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bandido Corazón",
+          "artist": "Ney Matogrosso",
+          "released": "1976",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "O Leãozinho",
+          "artist": "Caetano Veloso",
+          "released": "1977",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Romaria",
+          "artist": "Elis Regina",
+          "released": "1977",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Começaria Tudo Outra Vez",
+          "artist": "Gonzaguinha",
+          "released": "1977",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Tigresa",
+          "artist": "Caetano Veloso",
+          "released": "1977",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Odara",
+          "artist": "Caetano Veloso",
+          "released": "1977",
+          "fonte": "conhecimento (Bicho)"
+        },
+        {
+          "title": "Refavela",
+          "artist": "Gilberto Gil",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Jura Secreta",
+          "artist": "Simone",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Aqui e Agora",
+          "artist": "Gilberto Gil",
+          "released": "1977",
+          "fonte": "conhecimento (Refavela)"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "Chão de Giz",
+          "artist": "Zé Ramalho",
+          "released": "1978",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Sampa",
+          "artist": "Caetano Veloso",
+          "released": "1978",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Explode Coração",
+          "artist": "Maria Bethânia",
+          "released": "1978",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Maria, Maria",
+          "artist": "Milton Nascimento",
+          "released": "1978",
+          "fonte": "conhecimento (Clube da Esquina 2)"
+        },
+        {
+          "title": "Cálice",
+          "artist": "Chico Buarque & Milton Nascimento",
+          "released": "1978",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Avôhai",
+          "artist": "Zé Ramalho",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Serrado",
+          "artist": "Djavan",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Trocando em Miúdos",
+          "artist": "Chico Buarque",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Revelação",
+          "artist": "Fagner",
+          "released": "1978",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Terra",
+          "artist": "Caetano Veloso",
+          "released": "1978",
+          "fonte": "conhecimento (Muito)"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "O Bêbado e a Equilibrista",
+          "artist": "Elis Regina",
+          "released": "1979",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Começar de Novo",
+          "artist": "Simone",
+          "released": "1979",
+          "fonte": "catálogo / seriado Malu Mulher"
+        },
+        {
+          "title": "Admirável Gado Novo",
+          "artist": "Zé Ramalho",
+          "released": "1979",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Realce",
+          "artist": "Gilberto Gil",
+          "released": "1979",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Balancê",
+          "artist": "Gal Costa",
+          "released": "1979",
+          "fonte": "Nopem / conhecimento"
+        },
+        {
+          "title": "Tô Voltando",
+          "artist": "Simone",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Beleza Pura",
+          "artist": "Caetano Veloso",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cajuína",
+          "artist": "Caetano Veloso",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Toda Menina Baiana",
+          "artist": "Gilberto Gil",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Geni e o Zepelim",
+          "artist": "Chico Buarque",
+          "released": "1979",
+          "fonte": "conhecimento (Ópera do Malandro)"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Menino do Rio",
+          "artist": "Baby Consuelo",
+          "released": "1980",
+          "fonte": "catálogo / novela Água Viva"
+        },
+        {
+          "title": "Coração Bobo",
+          "artist": "Alceu Valença",
+          "released": "1980",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Meu Bem Querer",
+          "artist": "Djavan",
+          "released": "1980",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Noturno (Coração Alado)",
+          "artist": "Fagner",
+          "released": "1980",
+          "fonte": "catálogo / novela Coração Alado"
+        },
+        {
+          "title": "Alô Alô Marciano",
+          "artist": "Elis Regina",
+          "released": "1980",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Bandolins",
+          "artist": "Oswaldo Montenegro",
+          "released": "1980",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Sangrando",
+          "artist": "Gonzaguinha",
+          "released": "1980",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Canção da América",
+          "artist": "Milton Nascimento",
+          "released": "1980",
+          "fonte": "conhecimento (Sentinela)"
+        },
+        {
+          "title": "Bastidores",
+          "artist": "Cauby Peixoto",
+          "released": "1980",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Te Amo",
+          "artist": "Chico Buarque & Telma Costa",
+          "released": "1980",
+          "fonte": "conhecimento (Vida)"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Festa do Interior",
+          "artist": "Gal Costa",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Caçador de Mim",
+          "artist": "Milton Nascimento",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Homem com H",
+          "artist": "Ney Matogrosso",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Meu Bem, Meu Mal",
+          "artist": "Gal Costa",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Faltando um Pedaço",
+          "artist": "Djavan",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Açaí",
+          "artist": "Djavan",
+          "released": "1981",
+          "fonte": "conhecimento (Seduzir)"
+        },
+        {
+          "title": "Daquilo Que Eu Sei",
+          "artist": "Ivan Lins",
+          "released": "1981",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Luar (A Gente Precisa Ver o Luar)",
+          "artist": "Gilberto Gil",
+          "released": "1981",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Rapte-me Camaleoa",
+          "artist": "Caetano Veloso",
+          "released": "1981",
+          "fonte": "conhecimento (Outras Palavras)"
+        },
+        {
+          "title": "Outras Palavras",
+          "artist": "Caetano Veloso",
+          "released": "1981",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Andar com Fé",
+          "artist": "Gilberto Gil",
+          "released": "1982",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Drão",
+          "artist": "Gilberto Gil",
+          "released": "1982",
+          "fonte": "conhecimento (Um Banda Um)"
+        },
+        {
+          "title": "Queixa",
+          "artist": "Caetano Veloso",
+          "released": "1982",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Morena Tropicana",
+          "artist": "Alceu Valença",
+          "released": "1982",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "O Que É, o Que É?",
+          "artist": "Gonzaguinha",
+          "released": "1982",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Sina",
+          "artist": "Djavan",
+          "released": "1982",
+          "fonte": "conhecimento (Luz)"
+        },
+        {
+          "title": "Azul",
+          "artist": "Gal Costa",
+          "released": "1982",
+          "fonte": "conhecimento (Minha Voz)"
+        },
+        {
+          "title": "Samurai",
+          "artist": "Djavan",
+          "released": "1982",
+          "fonte": "conhecimento (Luz)"
+        },
+        {
+          "title": "Luz do Sol",
+          "artist": "Caetano Veloso",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dom de Iludir",
+          "artist": "Gal Costa",
+          "released": "1982",
+          "fonte": "conhecimento (Minha Voz)"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Coração de Estudante",
+          "artist": "Milton Nascimento",
+          "released": "1983",
+          "fonte": "Milton Nascimento Ao Vivo (1983) / Diretas Já"
+        },
+        {
+          "title": "Aquarela",
+          "artist": "Toquinho",
+          "released": "1983",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Anunciação",
+          "artist": "Alceu Valença",
+          "released": "1983",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Masculino e Feminino",
+          "artist": "Pepeu Gomes",
+          "released": "1983",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Brincar de Viver",
+          "artist": "Maria Bethânia",
+          "released": "1983",
+          "fonte": "especial Plunct Plact Zuum"
+        },
+        {
+          "title": "Eclipse Oculto",
+          "artist": "Caetano Veloso",
+          "released": "1983",
+          "fonte": "conhecimento (Uns)"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Chuva de Prata",
+          "artist": "Gal Costa",
+          "released": "1984",
+          "fonte": "catálogo / novela Um Sonho a Mais"
+        },
+        {
+          "title": "Lilás",
+          "artist": "Djavan",
+          "released": "1984",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Quereres",
+          "artist": "Caetano Veloso",
+          "released": "1984",
+          "fonte": "conhecimento (Velô)"
+        },
+        {
+          "title": "Podres Poderes",
+          "artist": "Caetano Veloso",
+          "released": "1984",
+          "fonte": "conhecimento (Velô)"
+        },
+        {
+          "title": "Vaca Profana",
+          "artist": "Gal Costa",
+          "released": "1984",
+          "fonte": "conhecimento (Profana)"
+        },
+        {
+          "title": "Iolanda",
+          "artist": "Simone & Chico Buarque",
+          "released": "1984",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1989": {
+      "songs": [
+        {
+          "title": "Bem Que Se Quis",
+          "artist": "Marisa Monte",
+          "released": "1989",
+          "fonte": "catálogo / novela O Salvador da Pátria"
+        },
+        {
+          "title": "Oceano",
+          "artist": "Djavan",
+          "released": "1989",
+          "fonte": "catálogo / novela Top Model"
+        },
+        {
+          "title": "Meia Lua Inteira",
+          "artist": "Caetano Veloso",
+          "released": "1989",
+          "fonte": "catálogo / novela Tieta"
+        },
+        {
+          "title": "Cigano",
+          "artist": "Djavan",
+          "released": "1989",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Preciso Me Encontrar",
+          "artist": "Marisa Monte",
+          "released": "1989",
+          "fonte": "conhecimento (MM)"
+        }
+      ]
+    },
+    "1991": {
+      "songs": [
+        {
+          "title": "Ainda Lembro",
+          "artist": "Marisa Monte & Ed Motta",
+          "released": "1991",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Beija Eu",
+          "artist": "Marisa Monte",
+          "released": "1991",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Volte para o Seu Lar",
+          "artist": "Marisa Monte",
+          "released": "1991",
+          "fonte": "conhecimento (Mais)"
+        },
+        {
+          "title": "Diariamente",
+          "artist": "Marisa Monte",
+          "released": "1991",
+          "fonte": "conhecimento (Mais)"
+        },
+        {
+          "title": "Fora da Ordem",
+          "artist": "Caetano Veloso",
+          "released": "1991",
+          "fonte": "conhecimento (Circuladô)"
+        }
+      ]
+    },
+    "1992": {
+      "songs": [
+        {
+          "title": "Se...",
+          "artist": "Djavan",
+          "released": "1992",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Esquadros",
+          "artist": "Adriana Calcanhotto",
+          "released": "1992",
+          "fonte": "conhecimento (Senhas)"
+        },
+        {
+          "title": "Parabolicamará",
+          "artist": "Gilberto Gil",
+          "released": "1992",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Linha do Equador",
+          "artist": "Djavan",
+          "released": "1992",
+          "fonte": "conhecimento (Coisa de Acender)"
+        },
+        {
+          "title": "Mentiras",
+          "artist": "Adriana Calcanhotto",
+          "released": "1992",
+          "fonte": "conhecimento (Senhas)"
+        }
+      ]
+    },
+    "1993": {
+      "songs": [
+        {
+          "title": "Haiti",
+          "artist": "Caetano Veloso & Gilberto Gil",
+          "released": "1993",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Desde Que o Samba É Samba",
+          "artist": "Caetano Veloso & Gilberto Gil",
+          "released": "1993",
+          "fonte": "conhecimento (Tropicália 2)"
+        },
+        {
+          "title": "Futuros Amantes",
+          "artist": "Chico Buarque",
+          "released": "1993",
+          "fonte": "conhecimento (Paratodos)"
+        },
+        {
+          "title": "Paratodos",
+          "artist": "Chico Buarque",
+          "released": "1993",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cinema Novo",
+          "artist": "Caetano Veloso & Gilberto Gil",
+          "released": "1993",
+          "fonte": "conhecimento (Tropicália 2)"
+        }
+      ]
+    },
+    "1994": {
+      "songs": [
+        {
+          "title": "Catedral",
+          "artist": "Zélia Duncan",
+          "released": "1994",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Segue o Seco",
+          "artist": "Marisa Monte",
+          "released": "1994",
+          "fonte": "conhecimento (Verde, Anil, Amarelo...)"
+        },
+        {
+          "title": "Na Estrada",
+          "artist": "Marisa Monte",
+          "released": "1994",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ao Meu Redor",
+          "artist": "Marisa Monte",
+          "released": "1994",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Maria de Verdade",
+          "artist": "Marisa Monte",
+          "released": "1994",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dança da Solidão",
+          "artist": "Marisa Monte",
+          "released": "1994",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2001": {
+      "songs": [
+        {
+          "title": "Relicário",
+          "artist": "Cássia Eller",
+          "released": "2001",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Quem de Nós Dois",
+          "artist": "Ana Carolina",
+          "released": "2001",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "Alma",
+          "artist": "Zélia Duncan",
+          "released": "2001",
+          "fonte": "conhecimento (Sortimento)"
+        },
+        {
+          "title": "Carolina",
+          "artist": "Seu Jorge",
+          "released": "2001",
+          "fonte": "conhecimento (Samba Esporte Fino)"
+        },
+        {
+          "title": "Milagreiro",
+          "artist": "Djavan",
+          "released": "2001",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Já Sei Namorar",
+          "artist": "Tribalistas",
+          "released": "2002-11",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Não Me Deixe Só",
+          "artist": "Vanessa da Mata",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Passe em Casa",
+          "artist": "Tribalistas",
+          "released": "2002",
+          "fonte": "conhecimento (Tribalistas)"
+        },
+        {
+          "title": "Telegrama",
+          "artist": "Zeca Baleiro",
+          "released": "2002",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "É Você",
+          "artist": "Tribalistas",
+          "released": "2002",
+          "fonte": "conhecimento (Tribalistas)"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Velha Infância",
+          "artist": "Tribalistas",
+          "released": "2003",
+          "fonte": "catálogo / novela Mulheres Apaixonadas"
+        },
+        {
+          "title": "Encontros e Despedidas",
+          "artist": "Maria Rita",
+          "released": "2003",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Encostar na Tua",
+          "artist": "Ana Carolina",
+          "released": "2003",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Pra Você Guardei o Amor",
+          "artist": "Nando Reis",
+          "released": "2003",
+          "fonte": "rádio / conhecimento"
+        },
+        {
+          "title": "A Festa",
+          "artist": "Maria Rita",
+          "released": "2003",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cara Valente",
+          "artist": "Maria Rita",
+          "released": "2003",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2006": {
+      "songs": [
+        {
+          "title": "Rosas",
+          "artist": "Ana Carolina",
+          "released": "2006-12",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Vilarejo",
+          "artist": "Marisa Monte",
+          "released": "2006",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Infinito Particular",
+          "artist": "Marisa Monte",
+          "released": "2006",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pra Rua Me Levar",
+          "artist": "Ana Carolina",
+          "released": "2006",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Universo ao Meu Redor",
+          "artist": "Marisa Monte",
+          "released": "2006",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Shimbalaiê",
+          "artist": "Maria Gadú",
+          "released": "2009",
+          "fonte": "catálogo"
+        },
+        {
+          "title": "Altar Particular",
+          "artist": "Maria Gadú",
+          "released": "2009",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Bela Flor",
+          "artist": "Maria Gadú",
+          "released": "2009",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Dona Cila",
+          "artist": "Maria Gadú",
+          "released": "2009",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Laranja",
+          "artist": "Maria Gadú",
+          "released": "2009",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Trevo (Tu)",
+          "artist": "Anavitória & Tiago Iorc",
+          "released": "2017",
+          "fonte": "Spotify / Latin Grammy"
+        },
+        {
+          "title": "Fica",
+          "artist": "Anavitória & Matheus & Kauan",
+          "released": "2017",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Aliança",
+          "artist": "Tribalistas",
+          "released": "2017-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Meu Abrigo",
+          "artist": "Melim",
+          "released": "2017-12",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Flutua",
+          "artist": "Johnny Hooker & Liniker",
+          "released": "2017",
+          "fonte": "Spotify / YouTube"
+        },
+        {
+          "title": "Diáspora",
+          "artist": "Tribalistas",
+          "released": "2017-08",
+          "fonte": "Spotify"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Lisboa",
+          "artist": "Anavitória & Lenine",
+          "released": "2021-01",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Calma",
+          "artist": "Marisa Monte & Chico Brown",
+          "released": "2021",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Masculinidade",
+          "artist": "Tiago Iorc",
+          "released": "2021",
+          "fonte": "YouTube / Spotify"
+        },
+        {
+          "title": "Baby 95",
+          "artist": "Liniker",
+          "released": "2021",
+          "fonte": "Spotify / Latin Grammy"
+        },
+        {
+          "title": "Portas",
+          "artist": "Marisa Monte",
+          "released": "2021",
+          "fonte": "Spotify"
+        }
+      ]
+    }
+  }
+}

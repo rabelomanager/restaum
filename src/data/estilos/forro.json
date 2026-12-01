@@ -1,0 +1,528 @@
+{
+  "genero": "forro",
+  "origem": "brasil",
+  "anos": {
+    "2017": {
+      "songs": [
+        {
+          "title": "Ninguém É de Ferro",
+          "artist": "Wesley Safadão & Marília Mendonça",
+          "released": "2017-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Ressaca de Saudade",
+          "artist": "Wesley Safadão",
+          "released": "2017-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Se É pra Gente Ficar",
+          "artist": "Solange Almeida",
+          "released": "2017-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Com Amor Não Se Brinca",
+          "artist": "Jonas Esticado",
+          "released": "2017-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não Deixo Não",
+          "artist": "Mano Walter",
+          "released": "2017-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Sonhei Que Tava Me Casando",
+          "artist": "Wesley Safadão",
+          "released": "2017-07",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Só Pra Castigar",
+          "artist": "Wesley Safadão",
+          "released": "2018-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Romance com Safadeza",
+          "artist": "Wesley Safadão & Anitta",
+          "released": "2018-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Juramento do Dedinho",
+          "artist": "Mano Walter",
+          "released": "2018-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não Atende Não",
+          "artist": "Wesley Safadão",
+          "released": "2018-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Contrário",
+          "artist": "Jonas Esticado",
+          "released": "2018-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Amor Falso",
+          "artist": "Wesley Safadão & Aldair Playboy & Kevinho",
+          "released": "2018",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Sortudo",
+          "artist": "Wesley Safadão",
+          "released": "2018-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Psiquiatra do Bumbum (Bumbum Endoidado)",
+          "artist": "Wesley Safadão",
+          "released": "2018-01",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Investe em Mim",
+          "artist": "Jonas Esticado",
+          "released": "2019-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Algo Mais (Amante)",
+          "artist": "Xand Avião & Gusttavo Lima",
+          "released": "2019",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Fingindo Maturidade",
+          "artist": "Mano Walter",
+          "released": "2019-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Maturidade",
+          "artist": "Avine Vinny",
+          "released": "2019-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Dois Lados",
+          "artist": "Wesley Safadão",
+          "released": "2019-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Vidrado em Você",
+          "artist": "DJ Guuga",
+          "released": "2019-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Então Vem Cá",
+          "artist": "Mano Walter",
+          "released": "2019-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Na Cama Que Eu Paguei",
+          "artist": "Wesley Safadão",
+          "released": "2019-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Igual Ela Só Uma",
+          "artist": "Wesley Safadão",
+          "released": "2019-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Casal Raiz",
+          "artist": "Xand Avião",
+          "released": "2019-05",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Ele É Ele, Eu Sou Eu",
+          "artist": "Wesley Safadão & Os Barões da Pisadinha",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Ele Não Tem",
+          "artist": "Jonas Esticado",
+          "released": "2020-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Despedida",
+          "artist": "Wesley Safadão",
+          "released": "2020-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não Valeu",
+          "artist": "Wesley Safadão",
+          "released": "2020-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Romance Desapegado",
+          "artist": "Conde do Forró",
+          "released": "2020-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Seu Beijo Joga Sujo",
+          "artist": "Avine Vinny",
+          "released": "2020-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Ela Aperta a Minha Mente",
+          "artist": "Xand Avião",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Vai Lá",
+          "artist": "Wesley Safadão",
+          "released": "2020-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Confidencial",
+          "artist": "Wesley Safadão",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Tá Faltando Eu",
+          "artist": "Luan Estilizado",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Parada Louca",
+          "artist": "Mari Fernandez",
+          "released": "2021-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Coração Cachorro",
+          "artist": "Avine Vinny & Matheus Fernandes",
+          "released": "2021-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não, Não Vou",
+          "artist": "Mari Fernandez",
+          "released": "2021-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Volta Bebê, Volta Neném",
+          "artist": "DJ Guuga",
+          "released": "2021-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Putariazinha",
+          "artist": "Felipe Amorim",
+          "released": "2021-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Passatempo",
+          "artist": "Wesley Safadão",
+          "released": "2021-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Morena",
+          "artist": "Nattan",
+          "released": "2021-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não Pode Se Apaixonar",
+          "artist": "Xand Avião",
+          "released": "2021-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Superação Digital",
+          "artist": "Xand Avião",
+          "released": "2021-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Ele Não Te Merece",
+          "artist": "Wesley Safadão",
+          "released": "2021-06",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Love Gostosinho",
+          "artist": "Nattan",
+          "released": "2022-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "No Ouvidinho",
+          "artist": "Felipe Amorim",
+          "released": "2022-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Comunicação Falhou",
+          "artist": "Mari Fernandez & Nattan",
+          "released": "2022",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Eu Já Tava Bem",
+          "artist": "Wesley Safadão",
+          "released": "2022-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Gostosinha É Ela",
+          "artist": "Felipe Amorim",
+          "released": "2022-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Depende",
+          "artist": "DJ Guuga, Wesley Safadão & Zé Felipe",
+          "released": "2022",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Tu Tava na Revoada",
+          "artist": "Wesley Safadão",
+          "released": "2022-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Pega o Guanabara",
+          "artist": "Wesley Safadão",
+          "released": "2022-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Pode Apostar",
+          "artist": "Mari Fernandez",
+          "released": "2022-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Debaixo do Cobertor",
+          "artist": "Felipe Amorim",
+          "released": "2022-06",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Toca o Trompete",
+          "artist": "Felipe Amorim",
+          "released": "2023-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Fode Bem",
+          "artist": "Felipe Amorim",
+          "released": "2023-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Coisas Que Eu Sei",
+          "artist": "Felipe Amorim",
+          "released": "2023-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Covardia",
+          "artist": "Wesley Safadão",
+          "released": "2023-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Cama Embrasa",
+          "artist": "Felipe Amorim",
+          "released": "2023-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Love Absurdo",
+          "artist": "Mari Fernandez",
+          "released": "2023-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Forró e Desmantelo",
+          "artist": "Manim Vaqueiro",
+          "released": "2023-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Rua",
+          "artist": "Wesley Safadão",
+          "released": "2023-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "A Gente Se Entrega",
+          "artist": "Nattan",
+          "released": "2023-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Deixa Eu Viver",
+          "artist": "Mari Fernandez",
+          "released": "2023-04",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Mentira Estampada",
+          "artist": "Wesley Safadão",
+          "released": "2024-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Amor na Praia",
+          "artist": "Nattan",
+          "released": "2024-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Última Noite",
+          "artist": "Nattan",
+          "released": "2024-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Página de Ex",
+          "artist": "Mari Fernandez",
+          "released": "2024-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Novinha do TKT",
+          "artist": "Felipe Amorim",
+          "released": "2024-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Pega Cabuloso",
+          "artist": "Nattan",
+          "released": "2024-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Eu Vou Sentar",
+          "artist": "Nattan",
+          "released": "2024-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Louco, Louco",
+          "artist": "Mari Fernandez",
+          "released": "2024-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Tenho Que Me Decidir",
+          "artist": "Felipe Amorim",
+          "released": "2024-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Patrai",
+          "artist": "Nattan",
+          "released": "2024-07",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Eu Vou na Sua Casa",
+          "artist": "Felipe Amorim",
+          "released": "2025-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Saudade do Carai",
+          "artist": "Mari Fernandez",
+          "released": "2025-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Nossas Fotos",
+          "artist": "Felipe Amorim",
+          "released": "2025-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Homem É Homem, Moleque É Moleque",
+          "artist": "Nattan",
+          "released": "2025-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Amor Traumatizado",
+          "artist": "Felipe Amorim",
+          "released": "2025-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não É o Lugar, É a Pessoa",
+          "artist": "Xand Avião",
+          "released": "2025-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Pé na Rua",
+          "artist": "Mari Fernandez",
+          "released": "2025-07",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    }
+  }
+}

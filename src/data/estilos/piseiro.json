@@ -1,0 +1,360 @@
+{
+  "genero": "piseiro",
+  "origem": "brasil",
+  "anos": {
+    "2020": {
+      "songs": [
+        {
+          "title": "Recairei",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2020",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Basta Você Me Ligar",
+          "artist": "Os Barões da Pisadinha & Xand Avião",
+          "released": "2020",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Meia Noite (Você Tem Meu Whatsapp)",
+          "artist": "Tarcísio do Acordeon",
+          "released": "2020-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Cidade Inteira",
+          "artist": "Eric Land",
+          "released": "2020-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Amor da Despedida",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2020-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Acaso",
+          "artist": "Vitor Fernandes",
+          "released": "2020-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Eu Tenho Medo",
+          "artist": "Zé Vaqueiro",
+          "released": "2020-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Letícia",
+          "artist": "Zé Vaqueiro",
+          "released": "2020-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Nêga",
+          "artist": "Tarcísio do Acordeon",
+          "released": "2020-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Elas Gostam de Gasolina",
+          "artist": "Anderson & Vei da Pisadinha",
+          "released": "2020-09",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Meu Pedaço de Pecado",
+          "artist": "João Gomes",
+          "released": "2021-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Baby Me Atende",
+          "artist": "Matheus Fernandes & Dilsinho",
+          "released": "2021",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Tapão na Raba",
+          "artist": "Raí Saia Rodada",
+          "released": "2021",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Esquema Preferido",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2021",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Aquelas Coisas",
+          "artist": "João Gomes",
+          "released": "2021-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Rolê",
+          "artist": "Tarcísio do Acordeon",
+          "released": "2021-07",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Se For Amor",
+          "artist": "João Gomes",
+          "released": "2021-06",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Quero Ver É Me Esquecer",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2021-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Zero Saudade",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2021-08",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Volta Comigo BB",
+          "artist": "Zé Vaqueiro",
+          "released": "2021",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Balanço da Rede",
+          "artist": "Matheus Fernandes & Xand Avião",
+          "released": "2022",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Dengo",
+          "artist": "João Gomes",
+          "released": "2022-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Novinha do Onlyfans (Tchan Ran Tchan Tchan)",
+          "artist": "Kadu Martins",
+          "released": "2022-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Te Love",
+          "artist": "Kevi Jonny",
+          "released": "2022-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Virando o Olhinho",
+          "artist": "Kadu Martins",
+          "released": "2022-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Digo ou Não Digo",
+          "artist": "João Gomes",
+          "released": "2022-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Coladin (Minha Deusa)",
+          "artist": "Zé Vaqueiro",
+          "released": "2022-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Meu Cafofo",
+          "artist": "João Gomes",
+          "released": "2022-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Me Evita Mais",
+          "artist": "Henry Freitas",
+          "released": "2022-06",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Halls na Língua",
+          "artist": "Kadu Martins",
+          "released": "2023-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Chorei na Vaquejada",
+          "artist": "Eric Land",
+          "released": "2023-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Altas Loucurinhas (Uni Duni Tê)",
+          "artist": "Matheus Fernandes",
+          "released": "2023-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "5 da Manhã",
+          "artist": "Raí Saia Rodada",
+          "released": "2023-10",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Eu Nem Lembro",
+          "artist": "Henry Freitas",
+          "released": "2023-01",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Não Deixa Eu Saber",
+          "artist": "Os Barões da Pisadinha",
+          "released": "2023-07",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Triplex",
+          "artist": "Matheus Fernandes",
+          "released": "2024-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Imã de Problema",
+          "artist": "Henry Freitas",
+          "released": "2024-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Uma e Quinze da Manhã",
+          "artist": "Natanzinho Lima",
+          "released": "2024-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Casca de Bala",
+          "artist": "Thullio Milionário",
+          "released": "2024",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Maravilhosa",
+          "artist": "Zé Vaqueiro",
+          "released": "2024-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Toque de Romance",
+          "artist": "Henry Freitas",
+          "released": "2024-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Vem Desestressar",
+          "artist": "Eric Land",
+          "released": "2024-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Barulho do Prazer",
+          "artist": "Henry Freitas",
+          "released": "2024-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Coração de Vaqueiro",
+          "artist": "João Gomes",
+          "released": "2024-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Piseiro Hawaiano",
+          "artist": "DJ Marcão 019",
+          "released": "2024-08",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    },
+    "2025": {
+      "songs": [
+        {
+          "title": "Eu Me Apaixonei",
+          "artist": "Vitinho Imperador",
+          "released": "2025-02",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Pilantra e Meio",
+          "artist": "Eric Land & Natanzinho Lima",
+          "released": "2025",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Sonho de Amor",
+          "artist": "Natanzinho Lima",
+          "released": "2025-09",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Raparigas",
+          "artist": "Filho do Piseiro",
+          "released": "2025-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Me Apaixonei Nessa Morena",
+          "artist": "Natanzinho Lima",
+          "released": "2025-03",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Na Imaginação",
+          "artist": "Eric Land",
+          "released": "2025-04",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Ritmo da Sanfoninha (Fomfomrom)",
+          "artist": "Kadu Martins",
+          "released": "2025-05",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Superfantasticamente",
+          "artist": "Henry Freitas",
+          "released": "2025-12",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Morena Jambo",
+          "artist": "Matheus Fernandes",
+          "released": "2025-11",
+          "fonte": "Spotify BR (kworb)"
+        },
+        {
+          "title": "Verãozão",
+          "artist": "Henry Freitas",
+          "released": "2025-12",
+          "fonte": "Spotify BR (kworb)"
+        }
+      ]
+    }
+  }
+}

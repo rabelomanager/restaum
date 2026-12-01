@@ -1,0 +1,216 @@
+{
+  "genero": "reggae-br",
+  "origem": "brasil",
+  "anos": {
+    "2002": {
+      "songs": [
+        {
+          "title": "Leve com Você",
+          "artist": "Natiruts",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Ursinho de Dormir",
+          "artist": "Armandinho",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Balanço da Rede",
+          "artist": "Armandinho",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Berlim",
+          "artist": "Cidade Negra",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Outra Noite Que Se Vai",
+          "artist": "Armandinho",
+          "released": "2002",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2004": {
+      "songs": [
+        {
+          "title": "Desenho de Deus",
+          "artist": "Armandinho",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Perto de Deus",
+          "artist": "Cidade Negra",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Casinha",
+          "artist": "Armandinho",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Além das Ondas",
+          "artist": "Cidade Negra",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "O Homem Que Faz a Guerra",
+          "artist": "Cidade Negra",
+          "released": "2004",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2005": {
+      "songs": [
+        {
+          "title": "Sorri, Sou Rei",
+          "artist": "Natiruts",
+          "released": "2005",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Versos Simples",
+          "artist": "Chimarruts",
+          "released": "2005",
+          "fonte": "Wikipedia (nº1 rádio)"
+        },
+        {
+          "title": "Quero Ser Feliz Também",
+          "artist": "Natiruts",
+          "released": "2005",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Se For Embora",
+          "artist": "Chimarruts",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Nova Ordem",
+          "artist": "Chimarruts",
+          "released": "2005",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Natiruts Reggae Power",
+          "artist": "Natiruts",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Pra Ela",
+          "artist": "Chimarruts",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Semente",
+          "artist": "Armandinho",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Morena Nativa",
+          "artist": "Armandinho",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Meu Coração",
+          "artist": "Cidade Negra",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Oh Lua",
+          "artist": "Armandinho",
+          "released": "2007",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2009": {
+      "songs": [
+        {
+          "title": "Amor de Primavera",
+          "artist": "Armandinho",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Meu Pai É Rastafari",
+          "artist": "Maneva",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Desejos do Mar",
+          "artist": "Armandinho",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Não Vai Dizer Que Não",
+          "artist": "Maneva",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Tá Todo Mundo Aí",
+          "artist": "Armandinho",
+          "released": "2009",
+          "fonte": "Wikipedia"
+        }
+      ]
+    },
+    "2013": {
+      "songs": [
+        {
+          "title": "Pisando Descalço",
+          "artist": "Maneva",
+          "released": "2013",
+          "fonte": "Wikipedia / Spotify"
+        },
+        {
+          "title": "Sol Loiro",
+          "artist": "Armandinho",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Luz Que Me Traz Paz",
+          "artist": "Maneva",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "A Ilha",
+          "artist": "Armandinho",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        },
+        {
+          "title": "Trilha do Sol",
+          "artist": "Armandinho",
+          "released": "2013",
+          "fonte": "Wikipedia"
+        }
+      ]
+    }
+  }
+}

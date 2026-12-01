@@ -1,0 +1,824 @@
+{
+  "genero": "soul-funk",
+  "origem": "internacional",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "I'll Be There",
+          "artist": "The Jackson 5",
+          "released": "1970-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "ABC",
+          "artist": "The Jackson 5",
+          "released": "1970-02",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Ain't No Mountain High Enough",
+          "artist": "Diana Ross",
+          "released": "1970-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "War",
+          "artist": "Edwin Starr",
+          "released": "1970-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "The Tears of a Clown",
+          "artist": "Smokey Robinson & the Miracles",
+          "released": "1970-09",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Signed, Sealed, Delivered I'm Yours",
+          "artist": "Stevie Wonder",
+          "released": "1970-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Get Up (I Feel Like Being a) Sex Machine",
+          "artist": "James Brown",
+          "released": "1970-07",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "The Love You Save",
+          "artist": "The Jackson 5",
+          "released": "1970-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Band of Gold",
+          "artist": "Freda Payne",
+          "released": "1970-03",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Ball of Confusion (That's What the World Is Today)",
+          "artist": "The Temptations",
+          "released": "1970-05",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "What's Going On",
+          "artist": "Marvin Gaye",
+          "released": "1971-01",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Ain't No Sunshine",
+          "artist": "Bill Withers",
+          "released": "1971-05",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Let's Stay Together",
+          "artist": "Al Green",
+          "released": "1971-11",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Family Affair",
+          "artist": "Sly and the Family Stone",
+          "released": "1971-11",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Just My Imagination (Running Away with Me)",
+          "artist": "The Temptations",
+          "released": "1971-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Theme from Shaft",
+          "artist": "Isaac Hayes",
+          "released": "1971-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Mercy Mercy Me (The Ecology)",
+          "artist": "Marvin Gaye",
+          "released": "1971-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Never Can Say Goodbye",
+          "artist": "The Jackson 5",
+          "released": "1971-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Have You Seen Her",
+          "artist": "The Chi-Lites",
+          "released": "1971-10",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Want Ads",
+          "artist": "The Honey Cone",
+          "released": "1971-03",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "1972": {
+      "songs": [
+        {
+          "title": "Superstition",
+          "artist": "Stevie Wonder",
+          "released": "1972-10",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Lean on Me",
+          "artist": "Bill Withers",
+          "released": "1972-04",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "The First Time Ever I Saw Your Face",
+          "artist": "Roberta Flack",
+          "released": "1972-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Papa Was a Rollin' Stone",
+          "artist": "The Temptations",
+          "released": "1972-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Me and Mrs. Jones",
+          "artist": "Billy Paul",
+          "released": "1972-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Love Train",
+          "artist": "The O'Jays",
+          "released": "1972-12",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "I'll Take You There",
+          "artist": "The Staple Singers",
+          "released": "1972-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Use Me",
+          "artist": "Bill Withers",
+          "released": "1972-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "If You Don't Know Me by Now",
+          "artist": "Harold Melvin & the Blue Notes",
+          "released": "1972-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Back Stabbers",
+          "artist": "The O'Jays",
+          "released": "1972-06",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1973": {
+      "songs": [
+        {
+          "title": "Killing Me Softly with His Song",
+          "artist": "Roberta Flack",
+          "released": "1973-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Let's Get It On",
+          "artist": "Marvin Gaye",
+          "released": "1973-06",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "You Are the Sunshine of My Life",
+          "artist": "Stevie Wonder",
+          "released": "1973-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Midnight Train to Georgia",
+          "artist": "Gladys Knight & the Pips",
+          "released": "1973-08",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Higher Ground",
+          "artist": "Stevie Wonder",
+          "released": "1973-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Living for the City",
+          "artist": "Stevie Wonder",
+          "released": "1973-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Jungle Boogie",
+          "artist": "Kool & the Gang",
+          "released": "1973-11",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "I'm Gonna Love You Just a Little More Baby",
+          "artist": "Barry White",
+          "released": "1973-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Keep On Truckin'",
+          "artist": "Eddie Kendricks",
+          "released": "1973-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Neither One of Us (Wants to Be the First to Say Goodbye)",
+          "artist": "Gladys Knight & the Pips",
+          "released": "1973-01",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Lady Marmalade",
+          "artist": "Labelle",
+          "released": "1974-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Can't Get Enough of Your Love, Babe",
+          "artist": "Barry White",
+          "released": "1974-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Then Came You",
+          "artist": "Dionne Warwick & The Spinners",
+          "released": "1974-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Dancing Machine",
+          "artist": "The Jackson 5",
+          "released": "1974-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Boogie On Reggae Woman",
+          "artist": "Stevie Wonder",
+          "released": "1974-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Tell Me Something Good",
+          "artist": "Rufus",
+          "released": "1974-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Pick Up the Pieces",
+          "artist": "Average White Band",
+          "released": "1974-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Fire",
+          "artist": "Ohio Players",
+          "released": "1974-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "You Haven't Done Nothin'",
+          "artist": "Stevie Wonder",
+          "released": "1974-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Hollywood Swinging",
+          "artist": "Kool & the Gang",
+          "released": "1974-04",
+          "fonte": "Billboard"
+        }
+      ]
+    },
+    "1975": {
+      "songs": [
+        {
+          "title": "Shining Star",
+          "artist": "Earth, Wind & Fire",
+          "released": "1975-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Lovin' You",
+          "artist": "Minnie Riperton",
+          "released": "1975-01",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Low Rider",
+          "artist": "War",
+          "released": "1975-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Why Can't We Be Friends?",
+          "artist": "War",
+          "released": "1975-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Love Rollercoaster",
+          "artist": "Ohio Players",
+          "released": "1975-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Fight the Power (Part 1)",
+          "artist": "The Isley Brothers",
+          "released": "1975-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Let's Do It Again",
+          "artist": "The Staple Singers",
+          "released": "1975-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Theme from Mahogany (Do You Know Where You're Going To)",
+          "artist": "Diana Ross",
+          "released": "1975-09",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Sing a Song",
+          "artist": "Earth, Wind & Fire",
+          "released": "1975-11",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Walking in Rhythm",
+          "artist": "The Blackbyrds",
+          "released": "1975-01",
+          "fonte": "Billboard YE"
+        }
+      ]
+    },
+    "1976": {
+      "songs": [
+        {
+          "title": "Play That Funky Music",
+          "artist": "Wild Cherry",
+          "released": "1976-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Kiss and Say Goodbye",
+          "artist": "The Manhattans",
+          "released": "1976-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "I Wish",
+          "artist": "Stevie Wonder",
+          "released": "1976-11",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Misty Blue",
+          "artist": "Dorothy Moore",
+          "released": "1976-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Lowdown",
+          "artist": "Boz Scaggs",
+          "released": "1976-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Give Up the Funk (Tear the Roof off the Sucker)",
+          "artist": "Parliament",
+          "released": "1976-02",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Getaway",
+          "artist": "Earth, Wind & Fire",
+          "released": "1976-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Just to Be Close to You",
+          "artist": "Commodores",
+          "released": "1976-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Sweet Thing",
+          "artist": "Rufus feat. Chaka Khan",
+          "released": "1976-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Get Up Offa That Thing",
+          "artist": "James Brown",
+          "released": "1976-05",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Sir Duke",
+          "artist": "Stevie Wonder",
+          "released": "1977-03",
+          "fonte": "Billboard YE / Spotify"
+        },
+        {
+          "title": "Lovely Day",
+          "artist": "Bill Withers",
+          "released": "1977-12",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Got to Give It Up",
+          "artist": "Marvin Gaye",
+          "released": "1977-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Easy",
+          "artist": "Commodores",
+          "released": "1977-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Brick House",
+          "artist": "Commodores",
+          "released": "1977-08",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Strawberry Letter 23",
+          "artist": "The Brothers Johnson",
+          "released": "1977-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Serpentine Fire",
+          "artist": "Earth, Wind & Fire",
+          "released": "1977-10",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Float On",
+          "artist": "The Floaters",
+          "released": "1977-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Slide",
+          "artist": "Slave",
+          "released": "1977-03",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "1978": {
+      "songs": [
+        {
+          "title": "September",
+          "artist": "Earth, Wind & Fire",
+          "released": "1978-11",
+          "fonte": "Spotify / Billboard"
+        },
+        {
+          "title": "Three Times a Lady",
+          "artist": "Commodores",
+          "released": "1978-06",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Got to Be Real",
+          "artist": "Cheryl Lynn",
+          "released": "1978-08",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Fantasy",
+          "artist": "Earth, Wind & Fire",
+          "released": "1978-01",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Flash Light",
+          "artist": "Parliament",
+          "released": "1978-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "One Nation Under a Groove",
+          "artist": "Funkadelic",
+          "released": "1978-08",
+          "fonte": "Billboard R&B"
+        },
+        {
+          "title": "Too Much, Too Little, Too Late",
+          "artist": "Johnny Mathis & Deniece Williams",
+          "released": "1978-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Use ta Be My Girl",
+          "artist": "The O'Jays",
+          "released": "1978-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Close the Door",
+          "artist": "Teddy Pendergrass",
+          "released": "1978-05",
+          "fonte": "Billboard R&B"
+        },
+        {
+          "title": "You and I",
+          "artist": "Rick James",
+          "released": "1978-05",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Reunited",
+          "artist": "Peaches & Herb",
+          "released": "1979-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "After the Love Has Gone",
+          "artist": "Earth, Wind & Fire",
+          "released": "1979-07",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ladies' Night",
+          "artist": "Kool & the Gang",
+          "released": "1979-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Still",
+          "artist": "Commodores",
+          "released": "1979-09",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Ain't No Stoppin' Us Now",
+          "artist": "McFadden & Whitehead",
+          "released": "1979-04",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shake Your Body (Down to the Ground)",
+          "artist": "The Jacksons",
+          "released": "1979-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Sail On",
+          "artist": "Commodores",
+          "released": "1979-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "(Not Just) Knee Deep",
+          "artist": "Funkadelic",
+          "released": "1979-09",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Master Blaster (Jammin')",
+          "artist": "Stevie Wonder",
+          "released": "1980-09",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Give Me the Night",
+          "artist": "George Benson",
+          "released": "1980-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Let's Get Serious",
+          "artist": "Jermaine Jackson",
+          "released": "1980-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Too Hot",
+          "artist": "Kool & the Gang",
+          "released": "1980-01",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Shining Star",
+          "artist": "The Manhattans",
+          "released": "1980-04",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "One in a Million You",
+          "artist": "Larry Graham",
+          "released": "1980-05",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Burn Rubber on Me (Why You Wanna Hurt Me)",
+          "artist": "The Gap Band",
+          "released": "1980-09",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Super Freak",
+          "artist": "Rick James",
+          "released": "1981-07",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Let's Groove",
+          "artist": "Earth, Wind & Fire",
+          "released": "1981-10",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Just the Two of Us",
+          "artist": "Grover Washington Jr. feat. Bill Withers",
+          "released": "1981-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Being with You",
+          "artist": "Smokey Robinson",
+          "released": "1981-02",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Get Down On It",
+          "artist": "Kool & the Gang",
+          "released": "1981-11",
+          "fonte": "Billboard / UK"
+        },
+        {
+          "title": "Give It to Me Baby",
+          "artist": "Rick James",
+          "released": "1981-04",
+          "fonte": "Billboard R&B"
+        },
+        {
+          "title": "Lady (You Bring Me Up)",
+          "artist": "Commodores",
+          "released": "1981-06",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Can You Feel It",
+          "artist": "The Jacksons",
+          "released": "1981-02",
+          "fonte": "UK / Spotify"
+        },
+        {
+          "title": "Never Too Much",
+          "artist": "Luther Vandross",
+          "released": "1981-08",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "Let It Whip",
+          "artist": "Dazz Band",
+          "released": "1982-03",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Atomic Dog",
+          "artist": "George Clinton",
+          "released": "1982-12",
+          "fonte": "Billboard R&B / Spotify"
+        },
+        {
+          "title": "Love Come Down",
+          "artist": "Evelyn \"Champagne\" King",
+          "released": "1982-07",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Jump to It",
+          "artist": "Aretha Franklin",
+          "released": "1982-07",
+          "fonte": "Billboard R&B"
+        },
+        {
+          "title": "That Girl",
+          "artist": "Stevie Wonder",
+          "released": "1982-01",
+          "fonte": "Billboard YE"
+        },
+        {
+          "title": "Do I Do",
+          "artist": "Stevie Wonder",
+          "released": "1982-05",
+          "fonte": "Billboard"
+        },
+        {
+          "title": "Forget Me Nots",
+          "artist": "Patrice Rushen",
+          "released": "1982-03",
+          "fonte": "Billboard / Spotify"
+        },
+        {
+          "title": "Early in the Morning",
+          "artist": "The Gap Band",
+          "released": "1982-05",
+          "fonte": "Billboard R&B"
+        }
+      ]
+    },
+    "2007": {
+      "songs": [
+        {
+          "title": "Back to Black",
+          "artist": "Amy Winehouse",
+          "released": "2007-04",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Valerie",
+          "artist": "Mark Ronson feat. Amy Winehouse",
+          "released": "2007-10",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "You Know I'm No Good",
+          "artist": "Amy Winehouse",
+          "released": "2007-01",
+          "fonte": "Spotify / UK"
+        },
+        {
+          "title": "Tears Dry on Their Own",
+          "artist": "Amy Winehouse",
+          "released": "2007-08",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Love Is a Losing Game",
+          "artist": "Amy Winehouse",
+          "released": "2007-12",
+          "fonte": "Spotify"
+        },
+        {
+          "title": "Rockferry",
+          "artist": "Duffy",
+          "released": "2007-11",
+          "fonte": "UK"
+        }
+      ]
+    }
+  }
+}

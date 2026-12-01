@@ -1,0 +1,1124 @@
+{
+  "genero": "pop-br",
+  "origem": "brasil",
+  "anos": {
+    "1970": {
+      "songs": [
+        {
+          "title": "Jesus Cristo",
+          "artist": "Roberto Carlos",
+          "released": "1970-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Eu Te Amo, Meu Brasil",
+          "artist": "Os Incríveis",
+          "released": "1970",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "120... 150... 200 Km por Hora",
+          "artist": "Roberto Carlos",
+          "released": "1970",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pra Frente Brasil",
+          "artist": "Coral JOAB",
+          "released": "1970",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Meu Pequeno Cachoeiro",
+          "artist": "Roberto Carlos",
+          "released": "1970",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1971": {
+      "songs": [
+        {
+          "title": "Detalhes",
+          "artist": "Roberto Carlos",
+          "released": "1971-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Debaixo dos Caracóis dos Seus Cabelos",
+          "artist": "Roberto Carlos",
+          "released": "1971-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Amada Amante",
+          "artist": "Roberto Carlos",
+          "released": "1971-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Como Dois e Dois",
+          "artist": "Roberto Carlos",
+          "released": "1971",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Todos Estão Surdos",
+          "artist": "Roberto Carlos",
+          "released": "1971",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1974": {
+      "songs": [
+        {
+          "title": "Feelings",
+          "artist": "Morris Albert",
+          "released": "1974",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "O Portão",
+          "artist": "Roberto Carlos",
+          "released": "1974-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Despedida",
+          "artist": "Roberto Carlos",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "É Preciso Saber Viver",
+          "artist": "Roberto Carlos",
+          "released": "1974",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Quero Apenas",
+          "artist": "Roberto Carlos",
+          "released": "1974",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1977": {
+      "songs": [
+        {
+          "title": "Amigo",
+          "artist": "Roberto Carlos",
+          "released": "1977-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Sonhos",
+          "artist": "Peninha",
+          "released": "1977",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Cavalgada",
+          "artist": "Roberto Carlos",
+          "released": "1977-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Outra Vez",
+          "artist": "Roberto Carlos",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Perigosa",
+          "artist": "As Frenéticas",
+          "released": "1977",
+          "fonte": "conhecimento / letras.com.br (álbum Frenéticas)"
+        },
+        {
+          "title": "A Felicidade Bate à Sua Porta",
+          "artist": "As Frenéticas",
+          "released": "1977",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Amanhã",
+          "artist": "Guilherme Arantes",
+          "released": "1977",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1979": {
+      "songs": [
+        {
+          "title": "Pai",
+          "artist": "Fábio Jr.",
+          "released": "1979",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Mania de Você",
+          "artist": "Rita Lee",
+          "released": "1979",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Meu Querido, Meu Velho, Meu Amigo",
+          "artist": "Roberto Carlos",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Doce Vampiro",
+          "artist": "Rita Lee",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Chega Mais",
+          "artist": "Rita Lee",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Desabafo",
+          "artist": "Roberto Carlos",
+          "released": "1979",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Papai Me Empresta o Carro",
+          "artist": "Rita Lee",
+          "released": "1979",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1980": {
+      "songs": [
+        {
+          "title": "Lança Perfume",
+          "artist": "Rita Lee",
+          "released": "1980",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Baila Comigo",
+          "artist": "Rita Lee",
+          "released": "1980",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "A Guerra dos Meninos",
+          "artist": "Roberto Carlos",
+          "released": "1980-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Caso Sério",
+          "artist": "Rita Lee",
+          "released": "1980",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Amante à Moda Antiga",
+          "artist": "Roberto Carlos",
+          "released": "1980",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Nem Luxo, Nem Lixo",
+          "artist": "Rita Lee",
+          "released": "1980",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1981": {
+      "songs": [
+        {
+          "title": "Planeta Água",
+          "artist": "Guilherme Arantes",
+          "released": "1981",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Emoções",
+          "artist": "Roberto Carlos",
+          "released": "1981-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Saúde",
+          "artist": "Rita Lee",
+          "released": "1981",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Sapato Velho",
+          "artist": "Roupa Nova",
+          "released": "1981",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Banho de Espuma",
+          "artist": "Rita Lee",
+          "released": "1981",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Cama e Mesa",
+          "artist": "Roberto Carlos",
+          "released": "1981",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "As Baleias",
+          "artist": "Roberto Carlos",
+          "released": "1981",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1982": {
+      "songs": [
+        {
+          "title": "De Repente Califórnia",
+          "artist": "Lulu Santos",
+          "released": "1982",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Cor de Rosa Choque",
+          "artist": "Rita Lee",
+          "released": "1982",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Fera Ferida",
+          "artist": "Roberto Carlos",
+          "released": "1982-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Flagra",
+          "artist": "Rita Lee",
+          "released": "1982",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Tempos Modernos",
+          "artist": "Lulu Santos",
+          "released": "1982",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1983": {
+      "songs": [
+        {
+          "title": "Menina Veneno",
+          "artist": "Ritchie",
+          "released": "1983",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Como uma Onda",
+          "artist": "Lulu Santos",
+          "released": "1983",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "A Vida Tem Dessas Coisas",
+          "artist": "Ritchie",
+          "released": "1983",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Ursinho Blau Blau",
+          "artist": "Absyntho",
+          "released": "1983",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pelo Interfone",
+          "artist": "Ritchie",
+          "released": "1983",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Desculpe o Auê",
+          "artist": "Rita Lee",
+          "released": "1983",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Adivinha o Quê",
+          "artist": "Lulu Santos",
+          "released": "1983",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1984": {
+      "songs": [
+        {
+          "title": "Fullgás",
+          "artist": "Marina Lima",
+          "released": "1984",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Caminhoneiro",
+          "artist": "Roberto Carlos",
+          "released": "1984-12",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Whisky a Go-Go",
+          "artist": "Roupa Nova",
+          "released": "1984",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Certas Coisas",
+          "artist": "Lulu Santos",
+          "released": "1984",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "O Último Romântico",
+          "artist": "Lulu Santos",
+          "released": "1984",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Eu Sou Free",
+          "artist": "Sempre Livre",
+          "released": "1984",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1998": {
+      "songs": [
+        {
+          "title": "Fácil",
+          "artist": "Jota Quest",
+          "released": "1998",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Era Uma Vez",
+          "artist": "Sandy & Junior",
+          "released": "1998",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Em Cada Sonho (O Amor Feito Flecha)",
+          "artist": "Sandy & Junior",
+          "released": "1998",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Jeito Sexy",
+          "artist": "Fat Family",
+          "released": "1998",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Sempre Assim",
+          "artist": "Jota Quest",
+          "released": "1998",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "1999": {
+      "songs": [
+        {
+          "title": "As Quatro Estações",
+          "artist": "Sandy & Junior",
+          "released": "1999-01",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Vamo Pulá!",
+          "artist": "Sandy & Junior",
+          "released": "1999-01",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Imortal",
+          "artist": "Sandy & Junior",
+          "released": "1999",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Aprender a Amar",
+          "artist": "Sandy & Junior",
+          "released": "1999",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "A Lenda",
+          "artist": "Sandy & Junior",
+          "released": "1999",
+          "fonte": "conhecimento (álbum As Quatro Estações)"
+        }
+      ]
+    },
+    "2000": {
+      "songs": [
+        {
+          "title": "A Dor Desse Amor",
+          "artist": "KLB",
+          "released": "2000",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "O Que Eu Também Não Entendo",
+          "artist": "Jota Quest",
+          "released": "2000",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "O Amor Não Deixa",
+          "artist": "Wanessa Camargo",
+          "released": "2000",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Olha o Que o Amor Me Faz",
+          "artist": "Sandy & Junior",
+          "released": "2000",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Oxigênio",
+          "artist": "Jota Quest",
+          "released": "2000",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2002": {
+      "songs": [
+        {
+          "title": "Ragatanga",
+          "artist": "Rouge",
+          "released": "2002",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Só Hoje",
+          "artist": "Jota Quest",
+          "released": "2002",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Cachorrinho",
+          "artist": "Kelly Key",
+          "released": "2002",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Nada Sei (Apnéia)",
+          "artist": "Kid Abelha",
+          "released": "2002",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Quando Você Passa (Turu Turu)",
+          "artist": "Sandy & Junior",
+          "released": "2002",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Não Dá pra Resistir",
+          "artist": "Rouge",
+          "released": "2002",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2003": {
+      "songs": [
+        {
+          "title": "Tô Nem Aí",
+          "artist": "Luka",
+          "released": "2003",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Desperdiçou",
+          "artist": "Sandy & Junior",
+          "released": "2003",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Brilha La Luna",
+          "artist": "Rouge",
+          "released": "2003",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Do Seu Lado",
+          "artist": "Jota Quest",
+          "released": "2003",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Cai a Chuva",
+          "artist": "Sandy & Junior",
+          "released": "2003",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Prometida",
+          "artist": "Br'oz",
+          "released": "2003",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2010": {
+      "songs": [
+        {
+          "title": "Recomeçar",
+          "artist": "Restart",
+          "released": "2010",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Sou Eu",
+          "artist": "Fiuk",
+          "released": "2010",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Levo Comigo",
+          "artist": "Restart",
+          "released": "2010",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Pés Cansados",
+          "artist": "Sandy",
+          "released": "2010",
+          "fonte": "conhecimento"
+        },
+        {
+          "title": "Garota Radical",
+          "artist": "Cine",
+          "released": "2010",
+          "fonte": "conhecimento"
+        }
+      ]
+    },
+    "2014": {
+      "songs": [
+        {
+          "title": "Na Batida",
+          "artist": "Anitta",
+          "released": "2014",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #3)"
+        },
+        {
+          "title": "Ritmo Perfeito",
+          "artist": "Anitta",
+          "released": "2014",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #2)"
+        },
+        {
+          "title": "Blá Blá Blá",
+          "artist": "Anitta",
+          "released": "2014",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #2)"
+        },
+        {
+          "title": "No Meu Talento",
+          "artist": "Anitta & MC Guimê",
+          "released": "2014",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #14)"
+        },
+        {
+          "title": "Cobertor",
+          "artist": "Anitta & Projota",
+          "released": "2014",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2016": {
+      "songs": [
+        {
+          "title": "Sim ou Não",
+          "artist": "Anitta & Maluma",
+          "released": "2016-01",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Amei Te Ver",
+          "artist": "Tiago Iorc",
+          "released": "2016",
+          "fonte": "conhecimento / streaming"
+        },
+        {
+          "title": "Trem-Bala",
+          "artist": "Ana Vilela",
+          "released": "2016",
+          "fonte": "conhecimento / YouTube"
+        },
+        {
+          "title": "Essa Mina É Louca",
+          "artist": "Anitta & Jhama",
+          "released": "2016",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #14)"
+        },
+        {
+          "title": "Cravo e Canela",
+          "artist": "Anitta & Vitin",
+          "released": "2016",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2017": {
+      "songs": [
+        {
+          "title": "Você Partiu Meu Coração",
+          "artist": "Nego do Borel & Anitta & Wesley Safadão",
+          "released": "2017-01",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Corpo Sensual",
+          "artist": "Pabllo Vittar & Mateus Carrilho",
+          "released": "2017",
+          "fonte": "Wikipedia (Pro-Música streaming #5)"
+        },
+        {
+          "title": "K.O.",
+          "artist": "Pabllo Vittar",
+          "released": "2017",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "Paradinha",
+          "artist": "Anitta",
+          "released": "2017-05",
+          "fonte": "catálogo principal / conhecimento"
+        },
+        {
+          "title": "O Sol",
+          "artist": "Vitor Kley",
+          "released": "2017",
+          "fonte": "CartaCapital / streaming"
+        },
+        {
+          "title": "Pesadão",
+          "artist": "Iza & Marcelo Falcão",
+          "released": "2017",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Te Pegar",
+          "artist": "Iza",
+          "released": "2017",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2018": {
+      "songs": [
+        {
+          "title": "Ouvi Dizer",
+          "artist": "Melim",
+          "released": "2018",
+          "fonte": "conhecimento / streaming"
+        },
+        {
+          "title": "Dona de Mim",
+          "artist": "Iza",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Medicina",
+          "artist": "Anitta",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Indecente",
+          "artist": "Anitta",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Problema Seu",
+          "artist": "Pabllo Vittar",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Disk Me",
+          "artist": "Pabllo Vittar",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Vou Morrer Sozinho",
+          "artist": "Jão",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Bumbum de Ouro",
+          "artist": "Gloria Groove",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Não Perco Meu Tempo",
+          "artist": "Anitta",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Ginga",
+          "artist": "Iza & Rincon Sapiência",
+          "released": "2018",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2019": {
+      "songs": [
+        {
+          "title": "Some Que Ele Vem Atrás",
+          "artist": "Anitta & Marília Mendonça",
+          "released": "2019",
+          "fonte": "Wikipedia (singles, Top 100 Brasil #15)"
+        },
+        {
+          "title": "Garupa",
+          "artist": "Luísa Sonza & Pabllo Vittar",
+          "released": "2019",
+          "fonte": "Wikipedia (Pro-Música streaming #29)"
+        },
+        {
+          "title": "Amor de Que",
+          "artist": "Pabllo Vittar",
+          "released": "2019",
+          "fonte": "Wikipedia (Pro-Música streaming #14)"
+        },
+        {
+          "title": "Combatchy",
+          "artist": "Anitta, Lexa & Luísa Sonza",
+          "released": "2019",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Boa Menina",
+          "artist": "Luísa Sonza",
+          "released": "2019",
+          "fonte": "Wikipedia (álbum Pandora)"
+        },
+        {
+          "title": "Brisa",
+          "artist": "Iza",
+          "released": "2019",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "A Tal Canção pra Lua",
+          "artist": "Vitor Kley",
+          "released": "2019",
+          "fonte": "CartaCapital / streaming"
+        },
+        {
+          "title": "Pior Que Possa Imaginar",
+          "artist": "Luísa Sonza",
+          "released": "2019",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Parabéns",
+          "artist": "Pabllo Vittar & Psirico",
+          "released": "2019",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Enquanto Me Beija",
+          "artist": "Jão",
+          "released": "2019",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2020": {
+      "songs": [
+        {
+          "title": "Modo Turbo",
+          "artist": "Luísa Sonza, Pabllo Vittar & Anitta",
+          "released": "2020",
+          "fonte": "Wikipedia (Pro-Música streaming #3)"
+        },
+        {
+          "title": "Braba",
+          "artist": "Luísa Sonza",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Flores",
+          "artist": "Luísa Sonza & Vitão",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Toma",
+          "artist": "Luísa Sonza & MC Zaac",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Não Vai Embora",
+          "artist": "Luísa Sonza & Dilsinho",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Rajadão",
+          "artist": "Pabllo Vittar",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Let Me Be the One",
+          "artist": "Iza & Maejor",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Me Liga",
+          "artist": "Jão & Ivete Sangalo",
+          "released": "2020",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2021": {
+      "songs": [
+        {
+          "title": "Envolver",
+          "artist": "Anitta",
+          "released": "2021-11",
+          "fonte": "Wikipedia (singles, #1 Brasil)"
+        },
+        {
+          "title": "Penhasco",
+          "artist": "Luísa Sonza",
+          "released": "2021",
+          "fonte": "Wikipedia (singles, #2 Spotify Brasil)"
+        },
+        {
+          "title": "A Queda",
+          "artist": "Gloria Groove",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Coringa",
+          "artist": "Jão",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Bonekinha",
+          "artist": "Gloria Groove",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Melhor Sozinha",
+          "artist": "Luísa Sonza & Marília Mendonça",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Por Supuesto",
+          "artist": "Marina Sena",
+          "released": "2021",
+          "fonte": "conhecimento / streaming"
+        },
+        {
+          "title": "Gueto",
+          "artist": "Iza",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Triste com T",
+          "artist": "Pabllo Vittar",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Cansar Você",
+          "artist": "Luísa Sonza & Thiaguinho",
+          "released": "2021",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2022": {
+      "songs": [
+        {
+          "title": "Café da Manhã",
+          "artist": "Luísa Sonza & Ludmilla",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Idiota",
+          "artist": "Jão",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Cachorrinhas",
+          "artist": "Luísa Sonza",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Vermelho",
+          "artist": "Gloria Groove",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Ameianoite",
+          "artist": "Pabllo Vittar & Gloria Groove",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Boys Don't Cry",
+          "artist": "Anitta",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Sim",
+          "artist": "Jão & Nando Reis",
+          "released": "2022",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2023": {
+      "songs": [
+        {
+          "title": "Chico",
+          "artist": "Luísa Sonza",
+          "released": "2023-08",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Pilantra",
+          "artist": "Jão & Anitta",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Funk Rave",
+          "artist": "Anitta",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Me Lambe",
+          "artist": "Jão",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Campo de Morango",
+          "artist": "Luísa Sonza",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Fé nas Maluca",
+          "artist": "Iza",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Principalmente Me Sinto Arrasada",
+          "artist": "Luísa Sonza",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Proibidona",
+          "artist": "Gloria Groove, Anitta & Valesca Popozuda",
+          "released": "2023",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    },
+    "2024": {
+      "songs": [
+        {
+          "title": "Bêbada Favorita",
+          "artist": "Luísa Sonza & Maiara & Maraisa",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Aceita",
+          "artist": "Anitta",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Alinhamento Milenar",
+          "artist": "Jão",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Pede pra Eu Ficar",
+          "artist": "Pabllo Vittar",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Sagrado Profano",
+          "artist": "Luísa Sonza & Kayblack",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Mal",
+          "artist": "Jão & Gustavo Mioto",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        },
+        {
+          "title": "Modo Xuxa",
+          "artist": "Gloria Groove",
+          "released": "2024",
+          "fonte": "Wikipedia (singles)"
+        }
+      ]
+    }
+  }
+}
