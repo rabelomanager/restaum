@@ -9,9 +9,10 @@ público mais salvou em cada ano e década.
   jogo com placar próprio, em `/<slug>`. As listas ficam em `src/data/estilos/` e os grupos em
   `GRUPOS` (`src/lib/catalogo.ts`). Um módulo só fica ativo com pelo menos 10 anos de músicas; os
   outros aparecem como "em breve" e passam a valer sozinhos quando as listas crescerem.
-- **Playlist:** em "Suas escolhas" o jogador exporta as músicas salvas para o **Spotify** (login
-  PKCE, cria a playlist na conta dele) ou para o **YouTube** (playlist temporária com até 50
-  vídeos por link, que ele pode salvar).
+- **Playlist:** em "Suas escolhas" o jogador abre as músicas salvas no **YouTube** (playlist
+  temporária montada pelo servidor, até 50 vídeos por link) ou no **Spotify** (link de busca de cada
+  música, sem login). O login do Spotify foi descartado: desde 2026 apps novos exigem Premium e
+  aceitam no máximo 5 usuários.
 - **Capas e prévias de 30s:** vêm da API pública do Deezer (`/api/faixa`), sem chave.
 
 ## Rodar localmente
@@ -50,7 +51,6 @@ uma música aparecer em dois, defina o estilo dela em `scripts/estilo-unico.mjs`
 - `/api/faixa` e `/api/youtube` aceitam só IDs do catálogo e têm limite por IP; a do YouTube só
   responde ao próprio site.
 - Cabeçalhos de segurança (CSP, HSTS, anti-iframe) ficam em `next.config.ts`.
-- Login do Spotify usa PKCE com `state`.
 
 ## Configuração dos serviços
 
@@ -62,12 +62,7 @@ Copie `.env.example` para `.env.local` e preencha.
    copie a `Project URL` e a chave publicável (sb_publishable_...) para `NEXT_PUBLIC_SUPABASE_URL` e
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`. As tabelas ficam fechadas por RLS; o site só usa as funções
    `votar`, `totais_do_ano`, `totais_do_modulo`, `registrar_mata_mata`, `ranking_mata_mata`.
-2. **Spotify**: em developer.spotify.com crie um app (Web API), cadastre os Redirect URIs
-   `http://127.0.0.1:3000/spotify/callback` e `https://SEU-DOMINIO/spotify/callback`, e coloque o
-   Client ID em `NEXT_PUBLIC_SPOTIFY_CLIENT_ID`. Atenção: em "Development mode" só usuários
-   adicionados manualmente no painel conseguem logar; para abrir ao público é preciso pedir
-   "Extended quota" ao Spotify.
-3. **YouTube**: no Google Cloud ative a *YouTube Data API v3*, crie uma API key (restrinja à
+2. **YouTube**: no Google Cloud ative a *YouTube Data API v3*, crie uma API key (restrinja à
    API) e coloque em `YOUTUBE_API_KEY` (só servidor). Cada busca usa 100 unidades da cota diária
    de 10.000 (~100 músicas/dia sem cache). Sem a chave, o botão mostra links de busca por música.
-4. **Vercel**: importe o repositório do GitHub e cadastre as mesmas variáveis de ambiente.
+3. **Vercel**: importe o repositório do GitHub e cadastre as mesmas variáveis de ambiente.

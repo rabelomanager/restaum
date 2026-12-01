@@ -5,7 +5,6 @@ import { useEffect, useMemo, useState } from "react";
 import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import { anosSelecionados, lerProgresso } from "@/lib/progresso";
-import { iniciarExportacaoSpotify, spotifyConfigurado } from "@/lib/spotify";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
@@ -67,7 +66,7 @@ export function Escolhas({ modulo, nome, musicas }: { modulo: string; nome: stri
                 </li>
               ))}
             </ul>
-            <ExportarPlaylist modulo={modulo} nomeModulo={nome} musicas={escolhas} />
+            <ExportarPlaylist nomeModulo={nome} musicas={escolhas} />
           </div>
         )}
       </div>
@@ -75,13 +74,20 @@ export function Escolhas({ modulo, nome, musicas }: { modulo: string; nome: stri
   );
 }
 
-function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nomeModulo: string; musicas: Musica[] }) {
+/** Texto de busca curto: título sem parênteses + artista principal (sem "feat."). */
+function busca(m: Musica) {
+  const titulo = m.titulo.replace(/\(.*?\)/g, " ").trim();
+  const artista = m.artista.replace(/\b(feat\.?|featuring|part\.?)\b.*$/i, "").split(/\s*(?:&|,| e | x )\s*/i)[0];
+  return `${titulo} ${artista}`.replace(/\s+/g, " ").trim();
+}
+
+function ExportarPlaylist({ nomeModulo, musicas }: { nomeModulo: string; musicas: Musica[] }) {
   const [estadoYt, setEstadoYt] = useState<"ocioso" | "buscando" | "sem-chave" | "pronto" | "erro">("ocioso");
   const [linksYt, setLinksYt] = useState<string[]>([]);
+  const [verSpotify, setVerSpotify] = useState(false);
   const [copiado, setCopiado] = useState(false);
 
   const nome = `Resta Um: ${nomeModulo}`;
-  const lista = musicas.map((m) => ({ titulo: m.titulo, artista: m.artista }));
 
   async function youtube() {
     setEstadoYt("buscando");
@@ -92,7 +98,6 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
         body: JSON.stringify({ ids: musicas.map((m) => m.id) }),
       });
       if (r.status === 501) return setEstadoYt("sem-chave");
-      if (r.status === 429) return setEstadoYt("erro");
       if (!r.ok) return setEstadoYt("erro");
       const { ids } = (await r.json()) as { ids: (string | null)[] };
       const validos = ids.filter((x): x is string => Boolean(x));
@@ -109,7 +114,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
   }
 
   async function copiar() {
-    const texto = musicas.map((m) => `${m.ano}, ${m.titulo}, ${m.artista}`).join("\n");
+    const texto = musicas.map((m) => `${m.titulo} - ${m.artista}`).join("\n");
     await navigator.clipboard.writeText(`${nome}\n\n${texto}`);
     setCopiado(true);
     setTimeout(() => setCopiado(false), 2000);
@@ -124,25 +129,18 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
       <p className="mt-1 text-sm text-texto-3">Leve as {musicas.length} músicas que você salvou para o seu app de música.</p>
 
       <div className="mt-4 flex flex-col gap-2">
-        <button
-          type="button"
-          disabled={!spotifyConfigurado}
-          onClick={() =>
-            iniciarExportacaoSpotify({
-              nome,
-              descricao: `Minhas músicas salvas no Resta Um (${musicas.length} anos).`,
-              musicas: lista,
-              voltarPara: `/${modulo}/escolhas`,
-            })
-          }
-          className="botao botao-tonal w-full justify-start"
-          title={spotifyConfigurado ? "Entrar no Spotify e criar a playlist" : "Spotify ainda não configurado"}
-        >
-          <Icone nome="library_music" tamanho={20} /> Salvar no Spotify
-        </button>
         <button type="button" onClick={youtube} disabled={estadoYt === "buscando"} className="botao botao-tonal w-full justify-start">
           <Icone nome="smart_display" tamanho={20} />
-          {estadoYt === "buscando" ? "Buscando vídeos…" : "Abrir no YouTube"}
+          {estadoYt === "buscando" ? "Buscando vídeos…" : "Tocar no YouTube"}
+        </button>
+        <button
+          type="button"
+          onClick={() => setVerSpotify((v) => !v)}
+          aria-expanded={verSpotify}
+          className="botao botao-tonal w-full justify-start"
+        >
+          <Icone nome="library_music" tamanho={20} /> Abrir no Spotify
+          <Icone nome={verSpotify ? "expand_less" : "expand_more"} tamanho={20} className="ml-auto" />
         </button>
         <button type="button" onClick={copiar} className="botao botao-texto w-full justify-start">
           <Icone nome={copiado ? "check" : "content_copy"} tamanho={20} />
@@ -150,7 +148,29 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
         </button>
       </div>
 
-      {!spotifyConfigurado && <p className="mt-3 text-xs text-texto-3">Spotify: falta configurar o app (em breve).</p>}
+      {verSpotify && (
+        <div className="mt-4 text-sm">
+          <p className="text-texto-3">Abra cada música no Spotify e use “Adicionar à playlist”. Não precisa entrar com a sua conta aqui.</p>
+          <ul className="mt-2 max-h-72 overflow-y-auto rounded-[10px] bg-sup-2 p-1">
+            {musicas.map((m) => (
+              <li key={m.id}>
+                <a
+                  className="flex items-center gap-2 rounded-md px-2 py-1.5 text-texto-2 hover:bg-sup-3 hover:text-texto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href={`https://open.spotify.com/search/${encodeURIComponent(busca(m))}`}
+                >
+                  <span className="w-9 shrink-0 tabular-nums text-texto-3">{m.ano}</span>
+                  <span className="min-w-0 flex-1 truncate">
+                    {m.titulo} <span className="text-texto-3">· {m.artista}</span>
+                  </span>
+                  <Icone nome="open_in_new" tamanho={16} className="shrink-0 text-texto-3" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {estadoYt === "pronto" && (
         <div className="mt-4 flex flex-col gap-1 text-sm">
@@ -166,7 +186,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
       {(estadoYt === "sem-chave" || estadoYt === "erro") && (
         <div className="mt-4 text-sm">
           <p className="text-texto-3">
-            {estadoYt === "sem-chave" ? "A busca automática no YouTube ainda não foi configurada." : "Não deu certo agora."} Abra cada
+            {estadoYt === "sem-chave" ? "A busca automática no YouTube não está disponível agora." : "Não deu certo agora."} Abra cada
             música:
           </p>
           <ul className="mt-2 max-h-56 overflow-y-auto rounded-[10px] bg-sup-2 p-1">
@@ -176,7 +196,7 @@ function ExportarPlaylist({ modulo, nomeModulo, musicas }: { modulo: string; nom
                   className="block truncate rounded-md px-2 py-1 text-texto-2 hover:bg-sup-3 hover:text-texto"
                   target="_blank"
                   rel="noopener noreferrer"
-                  href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${m.artista} ${m.titulo}`)}`}
+                  href={`https://www.youtube.com/results?search_query=${encodeURIComponent(busca(m))}`}
                 >
                   {m.ano} · {m.titulo}, {m.artista}
                 </a>

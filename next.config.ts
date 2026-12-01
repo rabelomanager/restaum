@@ -11,7 +11,7 @@ const csp = [
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data: https://*.dzcdn.net",
   "media-src 'self' https://*.dzcdn.net",
-  `connect-src 'self' https://*.supabase.co https://accounts.spotify.com https://api.spotify.com${dev ? " ws:" : ""}`,
+  `connect-src 'self' https://*.supabase.co${dev ? " ws:" : ""}`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "object-src 'none'",
