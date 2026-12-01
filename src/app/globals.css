@@ -312,6 +312,24 @@ body {
   30% { transform: translate(-0.5px, 0.5px); }
   40% { transform: translate(0, 0); }
 }
+/* Vinheta da troca de modo: a caixa entra, bate, solta ondas e sai */
+.cortina { animation: cortina-in 0.22s ease-out both; }
+.cortina-caixa { animation: caixa-entrar 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.cortina-falante { animation: bater 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) 0.3s infinite; filter: drop-shadow(0 0 40px rgb(139 61 255 / 0.55)); }
+.cortina-onda {
+  position: absolute; inset: 12%; border-radius: 9999px; border: 3px solid var(--eletrico);
+  opacity: 0; animation: onda 1s ease-out 0.3s infinite;
+}
+.cortina-onda-2 { animation-delay: 0.8s; }
+.cortina-eq i { display: block; width: 6px; height: 100%; border-radius: 3px; background: var(--roxo); transform-origin: bottom; animation: eq 0.55s ease-in-out infinite alternate; }
+.cortina-sair { animation: cortina-out 0.38s ease-in both; }
+.cortina-sair .cortina-caixa { animation: caixa-sair 0.38s cubic-bezier(0.55, 0, 1, 0.45) both; }
+@keyframes cortina-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cortina-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes caixa-entrar { from { transform: scale(0.4) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes caixa-sair { to { transform: translateY(-40px) scale(1.35); opacity: 0; } }
+@keyframes eq { from { transform: scaleY(0.25); } to { transform: scaleY(1); } }
+
 @media (prefers-reduced-motion: reduce) {
   .subwoofers .sw-cone,
   .subwoofers.tocando .sw-cone,

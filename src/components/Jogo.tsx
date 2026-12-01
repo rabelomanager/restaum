@@ -209,6 +209,14 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     <main className="flex flex-1 flex-col pb-32">
       {contagem !== null && (
         <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-fundo/90 backdrop-blur-md" role="dialog" aria-label="Contagem regressiva">
+          <Link
+            href={`/${modulo}`}
+            onClick={() => setContagem(null)}
+            className="botao-icone absolute left-3 top-3 sm:left-6 sm:top-5"
+            aria-label="Sair do jogo"
+          >
+            <Icone nome="close" />
+          </Link>
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-texto-3">Prepare os ouvidos</p>
           <p key={contagem} className="contagem-num mt-2 text-[9rem] font-extrabold leading-none tabular-nums">
             {contagem}

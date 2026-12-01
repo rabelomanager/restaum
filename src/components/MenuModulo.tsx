@@ -71,7 +71,9 @@ export function MenuModulo({ modulo, musicas }: { modulo: string; musicas: Music
 
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]">
-      {tutorialPara && <Tutorial aoFechar={() => router.push(tutorialPara)} />}
+      {tutorialPara && (
+        <Tutorial aoFechar={() => router.push(tutorialPara)} aoCancelar={() => setTutorialPara(null)} />
+      )}
       {/* Cartão principal: começar / continuar */}
       <section className="cartao p-5 sm:p-7" aria-live="polite">
         {prog === null ? (

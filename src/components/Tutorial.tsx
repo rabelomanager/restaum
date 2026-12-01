@@ -29,12 +29,16 @@ const PASSOS: { icone: string; titulo: string; texto: string }[] = [
   { icone: "swords", titulo: "Resta uma", texto: "No fim, as que você salvou se enfrentam no mata-mata até sobrar a campeã." },
 ];
 
-export function Tutorial({ aoFechar }: { aoFechar: () => void }) {
+/**
+ * `aoFechar`: "Entendi" (marca como visto e começa o jogo).
+ * `aoCancelar`: X ou Esc (volta sem começar; o tutorial aparece de novo na próxima vez).
+ */
+export function Tutorial({ aoFechar, aoCancelar }: { aoFechar: () => void; aoCancelar: () => void }) {
   const botao = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     botao.current?.focus();
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && fechar();
+    const esc = (e: KeyboardEvent) => e.key === "Escape" && aoCancelar();
     window.addEventListener("keydown", esc);
     return () => window.removeEventListener("keydown", esc);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -52,7 +56,10 @@ export function Tutorial({ aoFechar }: { aoFechar: () => void }) {
       aria-modal="true"
       aria-labelledby="titulo-tutorial"
     >
-      <div className="aparecer w-full max-w-md rounded-[28px] border border-contorno bg-sup-1 p-5 shadow-[0_20px_60px_rgb(0_0_0/0.6)] sm:p-6">
+      <div className="aparecer relative w-full max-w-md rounded-[28px] border border-contorno bg-sup-1 p-5 shadow-[0_20px_60px_rgb(0_0_0/0.6)] sm:p-6">
+        <button type="button" onClick={aoCancelar} className="botao-icone absolute right-3 top-3" aria-label="Fechar">
+          <Icone nome="close" />
+        </button>
         <p className="text-xs font-medium uppercase tracking-[0.18em] text-eletrico">Como jogar</p>
         <h2 id="titulo-tutorial" className="mt-1 text-2xl font-bold">
           Só uma música sobrevive

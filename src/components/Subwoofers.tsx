@@ -10,7 +10,7 @@ import { usePlayer } from "@/lib/faixa";
 export function Subwoofers() {
   const { tocando } = usePlayer();
   return (
-    <div aria-hidden className={`subwoofers pointer-events-none fixed inset-0 z-0 overflow-hidden ${tocando ? "tocando" : ""}`}>
+    <div aria-hidden className={`subwoofers pointer-events-none fixed inset-x-0 top-0 z-0 h-lvh overflow-hidden transform-gpu ${tocando ? "tocando" : ""}`}>
       <svg width="0" height="0" className="absolute">
         <defs>
           <radialGradient id="sw-cone" cx="45%" cy="40%" r="65%">
