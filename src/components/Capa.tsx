@@ -1,7 +1,7 @@
 "use client";
 
 import type { Musica } from "@/lib/tipos";
-import { alternarPrevia, useFaixa, usePlayer } from "@/lib/faixa";
+import { alternarPrevia, capaNoTamanho, useFaixa, usePlayer } from "@/lib/faixa";
 import { Icone } from "./Icone";
 
 /** Capa do álbum (via Deezer) com botão de prévia que alimenta o player fixo. */
@@ -26,7 +26,21 @@ export function Capa({
     <div className={`group/capa relative shrink-0 overflow-hidden bg-sup-3 ${dim} ${className}`}>
       {faixa?.capa ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={faixa.capa} alt="" className="h-full w-full object-cover" loading="lazy" />
+        <img
+          src={capaNoTamanho(faixa.capa, tamanho === "sm" ? 120 : 250)}
+          srcSet={
+            tamanho === "sm"
+              ? `${capaNoTamanho(faixa.capa, 120)} 1x, ${capaNoTamanho(faixa.capa, 250)} 2x`
+              : `${capaNoTamanho(faixa.capa, 250)} 250w, ${capaNoTamanho(faixa.capa, 500)} 500w`
+          }
+          sizes={tamanho === "sm" ? undefined : "(min-width: 1024px) 220px, 45vw"}
+          alt=""
+          width={tamanho === "sm" ? 48 : 250}
+          height={tamanho === "sm" ? 48 : 250}
+          decoding="async"
+          className="h-full w-full object-cover"
+          loading="lazy"
+        />
       ) : (
         <div className={`flex h-full w-full items-center justify-center ${faixa ? "" : "animate-pulse"}`}>
           <Icone nome="album" tamanho={tamanho === "sm" ? 20 : 40} className="text-texto-3/60" />

@@ -52,6 +52,13 @@ uma música aparecer em dois, defina o estilo dela em `scripts/estilo-unico.mjs`
   responde ao próprio site.
 - Cabeçalhos de segurança (CSP, HSTS, anti-iframe) ficam em `next.config.ts`.
 
+## Vídeos do YouTube
+
+Os IDs dos vídeos ficam guardados no Supabase (`0007_youtube_videos.sql`): cada música é buscada na
+API no máximo uma vez. A tarefa diária `/api/cron/youtube` (ver `vercel.json`) busca ~90 músicas por
+dia até completar o catálogo. Variáveis só no Vercel: `YOUTUBE_API_KEY`, `SUPABASE_SECRET_KEY` (para
+gravar os IDs) e `CRON_SECRET` (senha aleatória que protege a tarefa).
+
 ## Configuração dos serviços
 
 Copie `.env.example` para `.env.local` e preencha.

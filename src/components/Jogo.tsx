@@ -2,10 +2,10 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
-import { carregarFaixa, pausarPrevia } from "@/lib/faixa";
+import { carregarFaixa, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
 import {
   anosSelecionados,
   definirAnoAtual,
@@ -30,6 +30,12 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   const [escolhas, setEscolhas] = useState<Record<number, string>>({});
   const [decadas, setDecadas] = useState<number[] | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
+  // Revelação: no modo normal as músicas aparecem uma por vez, já tocando.
+  const [contagem, setContagem] = useState<number | null>(null);
+  const [revelados, setRevelados] = useState(0);
+  const [revelando, setRevelando] = useState(false);
+  const [semAutoplay, setSemAutoplay] = useState(false);
+  const primeiraVez = useRef(true);
 
   // Só os anos das décadas que o jogador escolheu ao começar.
   const anosJogo = useMemo(() => anosSelecionados(anos, decadas), [anos, decadas]);
@@ -46,12 +52,68 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     setDecadas(p.decadas ?? null);
     setEscolhaDoAno(p.escolhas[ano] ?? null);
     setResultado(null);
+    const total = porAno.get(ano)?.length ?? 0;
+    if (lerPreferencia("modoRapido", false) || p.escolhas[ano]) {
+      // modo rápido ou ano já escolhido: tudo de uma vez, sem tocar
+      setRevelados(total);
+      setRevelando(false);
+      setContagem(null);
+    } else {
+      setRevelando(true);
+      setRevelados(primeiraVez.current ? 0 : 1);
+      setContagem(primeiraVez.current ? 3 : null);
+    }
+    primeiraVez.current = false;
+    // já deixa as duas primeiras prontas para tocar
+    for (const m of (porAno.get(ano) ?? []).slice(0, 2)) preCarregar(m);
     /* eslint-enable react-hooks/set-state-in-effect */
     definirAnoAtual(modulo, ano);
     window.history.replaceState(null, "", `/${modulo}/jogar?ano=${ano}`);
     // pré-carrega capas do próximo ano
     if (proximo) for (const m of porAno.get(proximo) ?? []) carregarFaixa(m);
   }, [ano, modulo, proximo, porAno]);
+
+  // contagem regressiva antes do primeiro ano
+  useEffect(() => {
+    if (contagem === null) return;
+    const t = setTimeout(() => {
+      if (contagem <= 1) {
+        setContagem(null);
+        setRevelados(1);
+      } else setContagem(contagem - 1);
+    }, 900);
+    return () => clearTimeout(t);
+  }, [contagem]);
+
+  // a cada 5 s revela a próxima
+  useEffect(() => {
+    if (!revelando || contagem !== null || revelados === 0 || revelados >= musicas.length) return;
+    const t = setTimeout(() => setRevelados((r) => r + 1), 5000);
+    return () => clearTimeout(t);
+  }, [revelando, contagem, revelados, musicas.length]);
+
+  // toca a música que acabou de aparecer e já baixa a próxima
+  useEffect(() => {
+    if (!revelando || revelados === 0) return;
+    const atual = musicas[revelados - 1];
+    if (atual)
+      carregarFaixa(atual).then((faixa) => {
+        tocarPrevia(atual, faixa).then((ok) => setSemAutoplay(!ok));
+      });
+    // as duas próximas ficam carregadas; na última, a primeira do próximo ano
+    for (const m of musicas.slice(revelados, revelados + 2)) preCarregar(m);
+    if (revelados >= musicas.length - 1 && proximo) {
+      const primeira = porAno.get(proximo)?.[0];
+      if (primeira) preCarregar(primeira);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- reage só a uma nova revelação
+  }, [revelados, revelando]);
+
+  function mostrarTodas() {
+    setContagem(null);
+    setRevelando(false);
+    setRevelados(musicas.length);
+  }
 
   function irPara(a: number | null) {
     pausarPrevia();
@@ -65,6 +127,8 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
 
   async function salvar(m: Musica) {
     pausarPrevia();
+    setRevelando(false);
+    setRevelados(musicas.length);
     const p = salvarEscolha(modulo, ano, m.id, proximo);
     setEscolhas({ ...p.escolhas });
     setEscolhaDoAno(m.id);
@@ -85,6 +149,18 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
 
   return (
     <main className="flex flex-1 flex-col pb-32">
+      {contagem !== null && (
+        <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-fundo/90 backdrop-blur-md" role="dialog" aria-label="Contagem regressiva">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-texto-3">Prepare os ouvidos</p>
+          <p key={contagem} className="contagem-num mt-2 text-[9rem] font-extrabold leading-none tabular-nums">
+            {contagem}
+          </p>
+          <p className="mt-2 text-texto-2">Começando em {ano}</p>
+          <button type="button" onClick={() => { setContagem(null); setRevelados(1); }} className="botao botao-texto mt-6">
+            Pular
+          </button>
+        </div>
+      )}
       <header className="sticky top-0 z-40 border-b border-contorno/60 bg-fundo/85 backdrop-blur-md">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-2 sm:px-4">
           <Link href={`/${modulo}`} className="botao-icone" aria-label="Sair do jogo">
@@ -120,9 +196,13 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
             onClick={() => {
               setRapido(!rapido);
               gravarPreferencia("modoRapido", !rapido);
+              if (!rapido) {
+                pausarPrevia();
+                mostrarTodas();
+              }
             }}
             className="flex items-center gap-2 rounded-full py-1.5 pl-2 pr-1 text-sm text-texto-2 hover:text-texto"
-            title="Modo rápido: pula a tela de resultado e vai direto para o próximo ano"
+            title="Modo rápido: mostra as 10 músicas de uma vez, sem tocar, e pula a tela de resultado"
           >
             <Icone nome="bolt" tamanho={20} className={rapido ? "text-eletrico" : ""} />
             <span className="hidden sm:inline">Modo rápido</span>
@@ -148,13 +228,52 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
 
       {!resultado ? (
         <section className="mx-auto w-full max-w-6xl px-4 pt-6">
-          <p className="mb-4 text-sm text-texto-2">
-            Ouça as prévias e <strong className="font-semibold text-texto">salve só uma</strong> música lançada em {ano}.
-          </p>
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-sm text-texto-2">
+              Ouça as prévias e <strong className="font-semibold text-texto">salve só uma</strong> música lançada em {ano}.
+            </p>
+            {revelando && revelados < musicas.length && (
+              <button type="button" onClick={mostrarTodas} className="botao botao-texto h-9 text-sm">
+                Mostrar todas
+              </button>
+            )}
+          </div>
+          {revelando && revelados > 0 && revelados < musicas.length && (
+            <div className="mb-4 flex items-center gap-3 text-xs text-texto-3" aria-live="polite">
+              <span className="tabular-nums">
+                {revelados} de {musicas.length}
+              </span>
+              <div className="progresso h-1 flex-1">
+                <span key={revelados} className="barra-5s" />
+              </div>
+              <span>próxima em 5 s</span>
+            </div>
+          )}
+          {semAutoplay && revelando && (
+            <p className="mb-4 rounded-xl bg-sup-2 px-4 py-2.5 text-sm text-texto-2">
+              O navegador bloqueou o som automático. Toque no play de uma capa para ouvir.
+            </p>
+          )}
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
-            {musicas.map((m, i) => (
-              <CartaoMusica key={m.id} musica={m} posicao={i + 1} salva={escolhaDoAno === m.id} aoSalvar={() => salvar(m)} />
-            ))}
+            {musicas.map((m, i) =>
+              i < revelados ? (
+                <CartaoMusica
+                  key={m.id}
+                  musica={m}
+                  posicao={i + 1}
+                  salva={escolhaDoAno === m.id}
+                  nova={revelando && i === revelados - 1}
+                  aoSalvar={() => salvar(m)}
+                />
+              ) : (
+                <li key={m.id} className="cartao flex flex-col p-2.5 sm:p-3" aria-label={`Música ${i + 1}, ainda escondida`}>
+                  <div className="flex aspect-square items-center justify-center rounded-[12px] bg-sup-2 text-5xl font-extrabold text-texto-3/40">
+                    ?
+                  </div>
+                  <p className="pt-3 text-[13px] text-texto-3 tabular-nums">#{i + 1}</p>
+                </li>
+              ),
+            )}
           </ul>
         </section>
       ) : (
@@ -172,11 +291,23 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   );
 }
 
-function CartaoMusica({ musica, posicao, salva, aoSalvar }: { musica: Musica; posicao: number; salva: boolean; aoSalvar: () => void }) {
+function CartaoMusica({
+  musica,
+  posicao,
+  salva,
+  nova = false,
+  aoSalvar,
+}: {
+  musica: Musica;
+  posicao: number;
+  salva: boolean;
+  nova?: boolean;
+  aoSalvar: () => void;
+}) {
   return (
     <li
       className={`cartao flex flex-col p-2.5 transition-colors sm:p-3 ${
-        salva ? "bg-sup-2 ring-2 ring-roxo" : "hover:bg-sup-2"
+        salva ? "bg-sup-2 ring-2 ring-roxo" : nova ? "aparecer bg-sup-2 ring-1 ring-eletrico/60" : "hover:bg-sup-2"
       }`}
     >
       <Capa musica={musica} />

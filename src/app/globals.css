@@ -275,3 +275,30 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .subwoofers.tocando .sw-cone { animation: none; }
 }
+
+/* Revelação das músicas */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+.aparecer { animation: aparecer 0.45s ease-out; }
+@keyframes barra-5s {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.barra-5s { animation: barra-5s 5s linear forwards; }
+@keyframes contagem-pop {
+  0% { opacity: 0; transform: scale(1.6); }
+  25% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0.85; transform: scale(0.94); }
+}
+.contagem-num {
+  background: linear-gradient(180deg, #fff, var(--eletrico));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: contagem-pop 0.9s ease-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .aparecer, .contagem-num { animation: none; }
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import { alternarPrevia, buscarPrevia, fecharPlayer, usePlayer } from "@/lib/faixa";
+import { alternarPrevia, buscarPrevia, capaNoTamanho, fecharPlayer, usePlayer } from "@/lib/faixa";
 import { nomeGenero } from "@/lib/generos";
 import { Icone } from "./Icone";
 
@@ -31,7 +31,7 @@ export function PlayerBar() {
       >
         {faixa.capa ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={faixa.capa} alt="" className="h-12 w-12 shrink-0 rounded-[10px] object-cover sm:h-14 sm:w-14" />
+          <img src={capaNoTamanho(faixa.capa, 120)} alt="" className="h-12 w-12 shrink-0 rounded-[10px] object-cover sm:h-14 sm:w-14" />
         ) : (
           <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-sup-3 sm:h-14 sm:w-14">
             <Icone nome="music_note" className="text-texto-3" />

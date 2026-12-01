@@ -67,6 +67,9 @@ function corDaCapa(url: string): Promise<CorPlayer | null> {
 }
 
 // ── Player global (uma prévia por vez) ────────────────────────────
+// Para a revelação tocar uma música atrás da outra sem silêncio:
+// - cada próxima música ganha o próprio tocador, já carregado (preCarregar);
+// - na troca, a atual abaixa e a nova sobe ao mesmo tempo (transição cruzada).
 export type EstadoPlayer = {
   musica: Musica | null;
   faixa: Faixa | null;
@@ -78,45 +81,124 @@ export type EstadoPlayer = {
 
 let estado: EstadoPlayer = { musica: null, faixa: null, tocando: false, progresso: 0, duracao: 30, cor: null };
 const ouvintes = new Set<() => void>();
-let audio: HTMLAudioElement | null = null;
+const VOLUME = 0.8;
+const TRANSICAO_MS = 600;
+let audio: HTMLAudioElement | null = null; // o tocador da música atual
+const prontos = new Map<string, HTMLAudioElement>(); // música -> tocador já carregado
+const ligados = new WeakSet<HTMLAudioElement>();
+const fades = new WeakMap<HTMLAudioElement, number>();
 
 function definir(parcial: Partial<EstadoPlayer>) {
   estado = { ...estado, ...parcial };
   for (const o of ouvintes) o();
 }
 
-function garantirAudio(): HTMLAudioElement {
-  if (audio) return audio;
-  audio = new Audio();
-  audio.volume = 0.8;
-  audio.addEventListener("timeupdate", () => {
-    if (!audio) return;
-    definir({ progresso: audio.duration ? audio.currentTime / audio.duration : 0, duracao: audio.duration || 30 });
+/** Os eventos só atualizam a tela se vierem do tocador atual. */
+function ligar(a: HTMLAudioElement) {
+  if (ligados.has(a)) return;
+  ligados.add(a);
+  a.addEventListener("timeupdate", () => {
+    if (a !== audio) return;
+    definir({ progresso: a.duration ? a.currentTime / a.duration : 0, duracao: a.duration || 30 });
   });
-  audio.addEventListener("ended", () => definir({ tocando: false, progresso: 1 }));
-  audio.addEventListener("pause", () => definir({ tocando: false }));
-  audio.addEventListener("play", () => definir({ tocando: true }));
-  return audio;
+  a.addEventListener("ended", () => a === audio && definir({ tocando: false, progresso: 1 }));
+  a.addEventListener("pause", () => a === audio && definir({ tocando: false }));
+  a.addEventListener("play", () => a === audio && definir({ tocando: true }));
+}
+
+function novoTocador(src: string): HTMLAudioElement {
+  const a = new Audio();
+  a.preload = "auto";
+  a.src = src;
+  a.volume = VOLUME;
+  ligar(a);
+  a.load();
+  return a;
+}
+
+function liberar(a: HTMLAudioElement) {
+  a.pause();
+  a.removeAttribute("src");
+  a.load();
+}
+
+/** Muda o volume aos poucos; `fim` roda quando termina. */
+function fade(a: HTMLAudioElement, para: number, ms: number, fim?: () => void) {
+  const anterior = fades.get(a);
+  if (anterior) clearInterval(anterior);
+  const de = a.volume;
+  const inicio = performance.now();
+  const id = window.setInterval(() => {
+    const t = Math.min(1, (performance.now() - inicio) / ms);
+    a.volume = Math.max(0, Math.min(1, de + (para - de) * t));
+    if (t >= 1) {
+      clearInterval(id);
+      fades.delete(a);
+      fim?.();
+    }
+  }, 30);
+  fades.set(a, id);
+}
+
+function tocadorPara(m: Musica, previa: string): HTMLAudioElement {
+  const pronto = prontos.get(m.id);
+  if (pronto) {
+    prontos.delete(m.id);
+    return pronto;
+  }
+  return novoTocador(previa);
+}
+
+/** Troca para outra música. Com `cruzar`, faz a transição sem silêncio. */
+async function trocarPara(musica: Musica, faixa: Faixa, cruzar: boolean): Promise<boolean> {
+  if (!faixa.previa) return false;
+  const velho = audio;
+  const novo = tocadorPara(musica, faixa.previa);
+  audio = novo;
+  definir({ musica, faixa, progresso: 0, tocando: false, cor: null });
+  if (faixa.capa)
+    corDaCapa(faixa.capa).then((cor) => {
+      if (estado.musica?.id === musica.id) definir({ cor });
+    });
+
+  novo.currentTime = 0;
+  if (velho && velho !== novo && cruzar && !velho.paused) {
+    novo.volume = 0;
+    fade(velho, 0, TRANSICAO_MS, () => liberar(velho));
+  } else {
+    if (velho && velho !== novo) liberar(velho);
+    novo.volume = VOLUME;
+  }
+  try {
+    await novo.play();
+    if (novo.volume < VOLUME) fade(novo, VOLUME, TRANSICAO_MS);
+    return true;
+  } catch {
+    if (audio === novo) definir({ tocando: false });
+    return false;
+  }
 }
 
 /** Toca a prévia da música; se já for a atual, alterna play/pausa. */
 export function alternarPrevia(musica: Musica, faixa: Faixa) {
   if (!faixa.previa) return;
-  const a = garantirAudio();
-  if (estado.musica?.id === musica.id) {
-    if (a.paused) {
-      if (a.ended) a.currentTime = 0;
-      a.play().catch(() => {});
-    } else a.pause();
+  if (estado.musica?.id === musica.id && audio) {
+    if (audio.paused) {
+      if (audio.ended) audio.currentTime = 0;
+      audio.volume = VOLUME;
+      audio.play().catch(() => {});
+    } else audio.pause();
     return;
   }
-  a.src = faixa.previa;
-  a.play().catch(() => definir({ tocando: false }));
-  definir({ musica, faixa, progresso: 0, tocando: true, cor: null });
-  if (faixa.capa)
-    corDaCapa(faixa.capa).then((cor) => {
-      if (estado.musica?.id === musica.id) definir({ cor });
-    });
+  void trocarPara(musica, faixa, false);
+}
+
+/**
+ * Toca a prévia do começo, com transição cruzada a partir da música atual.
+ * Usado na revelação automática. Devolve false se o navegador bloquear o autoplay.
+ */
+export function tocarPrevia(musica: Musica, faixa: Faixa): Promise<boolean> {
+  return trocarPara(musica, faixa, true);
 }
 
 export function pausarPrevia() {
@@ -153,4 +235,25 @@ export function usePlayer(): EstadoPlayer {
 export function useTocando(): string | null {
   const p = usePlayer();
   return p.tocando ? (p.musica?.id ?? null) : null;
+}
+
+/** Deixa capa e prévia já carregadas num tocador próprio, prontas para tocar sem espera. */
+export function preCarregar(m: Pick<Musica, "id">) {
+  if (prontos.has(m.id) || estado.musica?.id === m.id) return;
+  carregarFaixa(m).then((f) => {
+    if (f.capa) new Image().src = capaNoTamanho(f.capa, 250);
+    if (!f.previa || prontos.has(m.id) || estado.musica?.id === m.id) return;
+    prontos.set(m.id, novoTocador(f.previa));
+    // no máximo 6 prontos na memória
+    while (prontos.size > 6) {
+      const [id, a] = prontos.entries().next().value!;
+      prontos.delete(id);
+      liberar(a);
+    }
+  });
+}
+
+/** Versão menor da capa do Deezer (o endereço aceita o tamanho no caminho). */
+export function capaNoTamanho(url: string, px: number): string {
+  return url.replace(/\/\d+x\d+-/, `/${px}x${px}-`);
 }
