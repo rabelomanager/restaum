@@ -75,9 +75,9 @@ type AppleTrack = { artistName: string; trackName: string; previewUrl?: string; 
 export class FalhaBusca extends Error {}
 
 export function limpar(s: string) {
-  // remove "(Remix)", "feat. X" etc. para melhorar a busca
+  // remove "(Remix)", "[Radio Edit]", "feat. X" etc. para melhorar a busca
   return s
-    .replace(/\(.*?\)/g, " ")
+    .replace(/\(.*?\)|\[.*?\]/g, " ")
     .replace(/\b(feat\.?|featuring|ft\.?|part\.?|participação)\b.*$/i, " ")
     .replace(/["\\]/g, " ")
     .replace(/\s+/g, " ")
@@ -96,49 +96,84 @@ export const normal = (s: string) =>
     .replace(/[^a-z0-9]/g, "");
 
 // Versões diferentes da gravação original (só contam se o título do catálogo não tiver a palavra).
-const VERSOES =
-  /\b(remix|mix|live|ao vivo|ac[uú]stic[oa]|acoustic|version|vers[aã]o|edit|instrumental|karaok[eê]|cover|demo|remaster(ed)?|radio|extended|reprise|sped up|slowed|playback)\b/gi;
+const VERSOES_OUTRAS =
+  /\b(remix|mix|live|ao vivo|ac[uú]stic[oa]|acoustic|demo|extended|reprise|sped up|slowed)\b/gi;
+// Gravações de outra pessoa (karaokê, cover, "made famous by"): praticamente descartadas.
+const REGRAVACOES = /\b(instrumental|karaok[eê]|cover|playback|made famous|originally performed|tribute|in the style of)\b/gi;
+// Variações da mesma gravação (radio edit, remaster, versão do single): perdem pouco.
+const VERSOES_MESMAS = /\b(remaster(ed)?|radio edit|single version|edit|radio|version|vers[aã]o|mono|stereo)\b/gi;
+const ROMANOS: Record<string, string> = { i: "1", ii: "2", iii: "3", iv: "4", v: "5" };
+
+/** "Part I" = "Pt. 1"; tira "(feat. X)" / "[with X]" do título; tira o artigo do começo. */
+function padronizarTitulo(s: string): string {
+  return s
+    .replace(/[(\[]\s*(feat\.?|featuring|ft\.?|with|com|part\.|participação)[^)\]]*[)\]]/gi, " ")
+    .replace(/\b(part|pt)\.?\s+(i{1,3}|iv|v)\b/gi, (_, __, r: string) => `Pt. ${ROMANOS[r.toLowerCase()]}`)
+    .replace(/\bpart\b\.?/gi, "Pt.")
+    .replace(/^\s*(o|a|os|as|the|el|la)\s+/i, "")
+    .trim();
+}
 
 /**
  * Nota de 0 a 100 de quanto o título encontrado é a música do catálogo.
- * Evita pegar a "parte 2" (ex.: "Tô Feliz (Matei o Presidente) 2"), remix, ao vivo etc.
+ * Evita pegar a "parte 2" (ex.: "Tô Feliz (Matei o Presidente) 2"), remix, ao vivo, cover etc.
  * 40 ou mais = aceitável.
  */
 export function notaDoTitulo(original: string, encontrado: string): number {
-  const o = normal(original);
-  const c = normal(encontrado);
-  const oL = normal(limpar(original));
-  const cL = normal(limpar(encontrado));
+  const po = padronizarTitulo(original);
+  const pe = padronizarTitulo(encontrado);
+  const o = normal(po);
+  const c = normal(pe);
+  const oL = normal(limpar(po));
+  const cL = normal(limpar(pe));
+  if (!o || !c) return 0;
   let nota: number;
   if (c === o) nota = 100;
   else if (cL === oL || c === oL || cL === o) nota = 85;
-  else if (c.startsWith(o) || o.startsWith(c) || cL.startsWith(oL) || oL.startsWith(cL)) nota = 50;
+  else if (c.startsWith(o) || o.startsWith(c) || (oL && cL && (cL.startsWith(oL) || oL.startsWith(cL)))) nota = 50;
   else return 0;
   const minusculo = original.toLowerCase();
-  const versoes = (encontrado.match(VERSOES) ?? []).filter((v) => !minusculo.includes(v.toLowerCase()));
-  nota -= 35 * versoes.length;
-  // número que a original não tem: "2", "Pt. 2", "Vol. 3"
-  const numerosO: string[] = original.match(/\d+/g) ?? [];
-  if ((encontrado.match(/\d+/g) ?? []).some((n) => !numerosO.includes(n))) nota -= 60;
+  const novas = (re: RegExp) => (pe.match(re) ?? []).filter((v) => !minusculo.includes(v.toLowerCase())).length;
+  nota -= 35 * novas(VERSOES_OUTRAS);
+  nota -= 60 * novas(REGRAVACOES);
+  nota -= 5 * novas(VERSOES_MESMAS);
+  // número que a original não tem ("2", "Pt. 2", "Vol. 3"); anos de remaster não contam
+  const numerosO: string[] = po.match(/\d+/g) ?? [];
+  const numerosE: string[] = pe.replace(/\b(19|20)\d\d\b(?=[^)\]]*remaster)/gi, " ").match(/\d+/g) ?? [];
+  if (numerosE.some((n) => !numerosO.includes(n))) nota -= 60;
   return Math.max(0, nota);
 }
 
-/** O artista encontrado é o do catálogo? (compara o artista principal) */
+// Artistas que mudaram de nome ou aparecem com outro nome nos serviços.
+const APELIDOS: Record<string, string> = {
+  jojotodynho: "jojomaronttinni",
+  ladyantebellum: "ladya",
+  tomjobim: "antoniocarlosjobim",
+  puffdaddy: "diddy",
+  pdiddy: "diddy",
+  princeandtherevolution: "prince",
+  therevolution: "prince",
+  wham: "georgemichael",
+};
+const apelido = (p: string) => APELIDOS[p] ?? p;
+
+/** O artista encontrado é o do catálogo? */
 export function mesmoArtista(original: string, encontrado: string): boolean {
   original = ajustarArtista(original);
   encontrado = ajustarArtista(encontrado);
   // nome inteiro (sem participações): "Jorge & Mateus" = "Jorge & Mateus", "Future feat. Drake" = "Future"
-  const o = normal(limpar(original));
-  const e = normal(limpar(encontrado));
+  const o = apelido(normal(limpar(original)));
+  const e = apelido(normal(limpar(encontrado)));
   if (!o || !e) return false;
   if (o === e || e.includes(o)) return true;
   // senão, todos os nomes do crédito menor têm que estar no outro:
   // "Lady Gaga & Bruno Mars" x "Bruno Mars" bate; "Jorge & Mateus" x "Jorge Veiga" não;
-  // "Henrique & Juliano" x "Henrique e Diego" não.
-  const po = partesDoArtista(original);
-  const pe = partesDoArtista(encontrado);
-  const comuns = po.filter((p) => p.length >= 4 && pe.includes(p)).length;
-  return comuns > 0 && comuns >= Math.min(po.length, pe.length);
+  // "Henrique & Juliano" x "Henrique e Diego" não. As participações do catálogo também
+  // valem ("Wham! feat. George Michael" x "George Michael").
+  const po = partesDoArtista(original, true);
+  const pe = partesDoArtista(encontrado, false);
+  const comuns = pe.filter((p) => p.length >= 4 && po.includes(p)).length;
+  return comuns > 0 && comuns >= Math.min(partesDoArtista(original, false).length, pe.length);
 }
 
 /** "The Black Eyed Peas" = "Black Eyed Peas"; "P!nk" = "Pink". */
@@ -146,11 +181,16 @@ function ajustarArtista(a: string): string {
   return a.replace(/!/g, "i").replace(/(^|[,&]\s*)the\s+/gi, "$1");
 }
 
-/** Nomes de um crédito: "Zé Neto & Cristiano, Anitta" -> ["zeneto", "cristiano", "anitta"]. */
-function partesDoArtista(a: string): string[] {
-  return limpar(a)
+/**
+ * Nomes de um crédito: "Zé Neto & Cristiano, Anitta" -> ["zeneto", "cristiano", "anitta"].
+ * `comParticipacoes`: inclui quem vem depois de "feat." ("Future feat. Drake" -> future, drake).
+ */
+function partesDoArtista(a: string, comParticipacoes: boolean): string[] {
+  const base = comParticipacoes ? a.replace(/\b(feat\.?|featuring|ft\.?|part\.?|participação)\b/gi, ",") : limpar(a);
+  return base
+    .replace(/[()]/g, " ")
     .split(/\s*(?:&|,|\/|\+| e | x | com | and | y )\s*/i)
-    .map(normal)
+    .map((p) => apelido(normal(p)))
     .filter(Boolean);
 }
 
@@ -176,7 +216,7 @@ export async function procurarNaApple(
   const a = artistaParaBusca(m.artista);
   const t = limpar(m.titulo);
   const url =
-    `https://itunes.apple.com/search?media=music&entity=song&limit=10&country=${pais}` +
+    `https://itunes.apple.com/search?media=music&entity=song&limit=25&country=${pais}` +
     `&term=${encodeURIComponent(`${a} ${t}`)}`;
   const r = await fetch(url, { signal: AbortSignal.timeout(5000) });
   if (r.status === 403 || r.status === 429) throw new FalhaBusca(`Apple HTTP ${r.status}`);
