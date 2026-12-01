@@ -117,7 +117,7 @@ export function Transicao() {
   if (!destino) return null;
   return (
     <div
-      className={`transicao fixed inset-0 z-[80] flex flex-col items-center justify-center bg-fundo/90 ${saindo ? "transicao-sair" : ""}`}
+      className={`transicao fixed inset-0 z-[80] flex flex-col items-center justify-center bg-fundo ${saindo ? "transicao-sair" : ""}`}
       role="status"
       aria-live="polite"
     >

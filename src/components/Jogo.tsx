@@ -7,6 +7,7 @@ import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
 import {
   carregarFaixa,
+  definirProxima,
   encerrarPrevia,
   fecharPlayer,
   pausarPrevia,
@@ -132,6 +133,21 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
       clearTimeout(pausa);
     };
   }, [revelando, contagem, revelados, musicas, semPrevia]);
+
+  // botão "próxima" do player: na revelação, revela e toca a seguinte na hora;
+  // com todas à mostra, toca a seguinte da lista
+  const atualId = player.musica?.id;
+  useEffect(() => {
+    if (contagem !== null || resultado) return;
+    let acao: (() => void) | null = null;
+    if (revelando && revelados < musicas.length) acao = () => setRevelados((r) => Math.min(r + 1, musicas.length));
+    else {
+      const i = musicas.findIndex((m) => m.id === atualId);
+      const proxima = i >= 0 && i + 1 < revelados ? musicas[i + 1] : undefined;
+      if (proxima) acao = () => void carregarFaixa(proxima).then((f) => tocarPrevia(proxima, f));
+    }
+    return definirProxima(acao);
+  }, [contagem, resultado, revelando, revelados, musicas, atualId]);
 
   // sair da partida fecha o player
   useEffect(() => () => fecharPlayer(), []);

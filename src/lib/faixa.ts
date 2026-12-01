@@ -95,9 +95,10 @@ export type EstadoPlayer = {
   progresso: number; // 0..1
   duracao: number; // segundos
   cor: CorPlayer | null;
+  temProxima: boolean; // a tela atual sabe qual é a próxima prévia (botão "próxima" no player)
 };
 
-let estado: EstadoPlayer = { musica: null, faixa: null, tocando: false, progresso: 0, duracao: 30, cor: null };
+let estado: EstadoPlayer = { musica: null, faixa: null, tocando: false, progresso: 0, duracao: 30, cor: null, temProxima: false };
 const ouvintes = new Set<() => void>();
 const VOLUME = 0.8;
 const TRANSICAO_MS = 600;
@@ -294,6 +295,26 @@ export function buscarPrevia(fracao: number) {
   if (audio?.duration) audio.currentTime = Math.max(0, Math.min(1, fracao)) * audio.duration;
 }
 
+// ── Próxima prévia ────────────────────────────────────────────────
+// A tela que está tocando (jogo, mata-mata) diz o que é "próxima"; o player só chama.
+let acaoProxima: (() => void) | null = null;
+
+/** A tela registra o que fazer no botão "próxima" (null = sem próxima). Devolve quem desfaz. */
+export function definirProxima(acao: (() => void) | null): () => void {
+  acaoProxima = acao;
+  if (estado.temProxima !== Boolean(acao)) definir({ temProxima: Boolean(acao) });
+  return () => {
+    if (acaoProxima === acao) {
+      acaoProxima = null;
+      definir({ temProxima: false });
+    }
+  };
+}
+
+export function irParaProxima() {
+  acaoProxima?.();
+}
+
 export function fecharPlayer() {
   audio?.pause();
   definir({ musica: null, faixa: null, tocando: false, progresso: 0, cor: null });
@@ -306,7 +327,7 @@ function assinar(cb: () => void) {
   };
 }
 
-const SERVIDOR: EstadoPlayer = { musica: null, faixa: null, tocando: false, progresso: 0, duracao: 30, cor: null };
+const SERVIDOR: EstadoPlayer = { musica: null, faixa: null, tocando: false, progresso: 0, duracao: 30, cor: null, temProxima: false };
 
 export function usePlayer(): EstadoPlayer {
   return useSyncExternalStore(
