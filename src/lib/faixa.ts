@@ -12,20 +12,35 @@ const cache = new Map<string, { quando: number; p: Promise<Faixa> }>();
 const VAZIA: Faixa = { capa: null, previa: null, link: null };
 const VALIDADE_MS = 20 * 60_000;
 
-/** `nova`: ignora o cache e pede ao servidor um link buscado na hora (o anterior falhou). */
-export function carregarFaixa(m: Pick<Musica, "id">, nova = false): Promise<Faixa> {
+// Músicas que, na última tentativa, vieram sem prévia nenhuma.
+const semPrevia = new Set<string>();
+
+/**
+ * `nova`: ignora o cache e pede ao servidor um link buscado na hora (o anterior falhou).
+ * `soApple`: pula o Deezer (a prévia dele veio quebrada, curta demais).
+ */
+export function carregarFaixa(m: Pick<Musica, "id">, nova = false, soApple = false): Promise<Faixa> {
   const guardada = cache.get(m.id);
   if (guardada && !nova && Date.now() - guardada.quando < VALIDADE_MS) return guardada.p;
-  const url = `/api/faixa?id=${encodeURIComponent(m.id)}${nova ? `&fresca=1&t=${Date.now()}` : ""}`;
-  const p = fetch(url, nova ? { cache: "no-store" } : undefined)
+  const extra = nova ? `&fresca=1${soApple ? "&fonte=apple" : ""}&t=${Date.now()}` : "";
+  const p = fetch(`/api/faixa?id=${encodeURIComponent(m.id)}${extra}`, nova ? { cache: "no-store" } : undefined)
     .then((r) => (r.ok ? (r.json() as Promise<Faixa>) : VAZIA))
     .catch(() => VAZIA);
   cache.set(m.id, { quando: Date.now(), p });
-  // sem prévia: na próxima vez tenta de novo (pode ter sido limite momentâneo do Deezer)
   p.then((f) => {
-    if (!f.previa && cache.get(m.id)?.p === p) cache.delete(m.id);
+    if (f.previa) semPrevia.delete(m.id);
+    else {
+      semPrevia.add(m.id);
+      // na próxima vez tenta de novo (pode ter sido limite momentâneo do Deezer)
+      if (cache.get(m.id)?.p === p) cache.delete(m.id);
+    }
   });
   return p;
+}
+
+/** Falso se a última busca desta música voltou sem prévia nenhuma. */
+export function temPrevia(id: string): boolean {
+  return !semPrevia.has(id);
 }
 
 export function useFaixa(m: Musica | undefined): Faixa | null {
@@ -116,8 +131,21 @@ function ligar(a: HTMLAudioElement) {
       if (f.previa && estado.musica?.id === m.id) void trocarPara(m, f, false, true);
     });
   });
+  // Prévia quebrada (o Deezer às vezes entrega um arquivo de ~1 s em vez de 30 s):
+  // troca pela da Apple e continua tocando.
+  a.addEventListener("loadedmetadata", () => verificarCurta(a));
+}
+
+function verificarCurta(a: HTMLAudioElement) {
+  const m = estado.musica;
+  if (a !== audio || !m || !Number.isFinite(a.duration) || a.duration >= 15 || curtas.has(m.id)) return;
+  curtas.add(m.id);
+  carregarFaixa(m, true, true).then((f) => {
+    if (f.previa && f.previa !== a.src && estado.musica?.id === m.id) void trocarPara(m, f, false, true);
+  });
 }
 const retentadas = new Set<string>();
+const curtas = new Set<string>();
 
 function novoTocador(src: string): HTMLAudioElement {
   const a = new Audio();
@@ -177,6 +205,8 @@ async function trocarPara(musica: Musica, faixa: Faixa, cruzar: boolean, linkNov
   const velho = audio;
   const novo = tocadorPara(musica, faixa.previa, linkNovo);
   audio = novo;
+  // tocador pré-carregado já tem a duração: confere se a prévia não veio quebrada
+  if (novo.readyState >= 1) queueMicrotask(() => verificarCurta(novo));
   definir({ musica, faixa, progresso: 0, tocando: false, cor: null });
   if (faixa.capa)
     corDaCapa(faixa.capa).then((cor) => {
@@ -225,6 +255,29 @@ export function tocarPrevia(musica: Musica, faixa: Faixa): Promise<boolean> {
 
 export function pausarPrevia() {
   audio?.pause();
+}
+
+/**
+ * Chama `fim` quando a prévia desta música tiver tocado `segundos` de áudio de verdade
+ * (pelo tempo do próprio áudio, então carregamento lento e som bloqueado não contam), ou acabar.
+ * Devolve uma função que cancela.
+ */
+export function quandoTocar(musicaId: string, segundos: number, fim: () => void): () => void {
+  let feito = false;
+  const id = window.setInterval(() => {
+    const a = audio;
+    if (feito || !a || estado.musica?.id !== musicaId) return;
+    // "ended" só conta se a prévia for inteira (a curta/quebrada é trocada pela da Apple)
+    if (a.currentTime >= segundos || (a.ended && a.duration >= 15)) {
+      feito = true;
+      clearInterval(id);
+      fim();
+    }
+  }, 100);
+  return () => {
+    feito = true;
+    clearInterval(id);
+  };
 }
 
 /** Abaixa e pausa a prévia, só se ela ainda for a desta música (fim do tempo na revelação). */

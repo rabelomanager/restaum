@@ -46,8 +46,19 @@ async function comRetentativa<T>(f: () => Promise<T>): Promise<T> {
   }
 }
 
+/** Prévia inteira? O Deezer às vezes entrega um arquivo de ~1 s (15 KB) em vez de 30 s (~480 KB). */
+async function previaInteira(url: string): Promise<boolean> {
+  try {
+    const r = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(3000) });
+    const tamanho = Number(r.headers.get("content-length") ?? 0);
+    return !r.ok || !tamanho || tamanho > 150_000; // na dúvida, aceita
+  } catch {
+    return true;
+  }
+}
+
 async function buscarDeezer(q: string): Promise<DeezerTrack | null> {
-  const r = await fetch(`https://api.deezer.com/search?limit=1&q=${encodeURIComponent(q)}`, {
+  const r = await fetch(`https://api.deezer.com/search?limit=3&q=${encodeURIComponent(q)}`, {
     headers: { Accept: "application/json" },
     signal: AbortSignal.timeout(5000),
   });
@@ -55,7 +66,9 @@ async function buscarDeezer(q: string): Promise<DeezerTrack | null> {
   const j = (await r.json()) as { data?: DeezerTrack[]; error?: unknown };
   // O Deezer avisa excesso de chamadas com status 200 e { error } no corpo.
   if (j.error) throw new FalhaBusca("erro do Deezer");
-  return j.data?.[0] ?? null;
+  // fica com o primeiro resultado que tenha a prévia inteira
+  for (const faixa of (j.data ?? []).filter((x) => x.preview)) if (await previaInteira(faixa.preview)) return faixa;
+  return null;
 }
 
 async function viaDeezer(m: Musica): Promise<Corpo> {
@@ -77,12 +90,22 @@ export async function GET(req: Request) {
   const params = new URL(req.url).searchParams;
   const chave = params.get("id") ?? "";
   const fresca = params.get("fresca") === "1"; // a guardada falhou no navegador
+  const soApple = params.get("fonte") === "apple"; // a do Deezer veio quebrada no navegador
   const musica = getMusica(chave);
   if (!musica) return Response.json({ erro: "música não encontrada" }, { status: 404 });
 
   if (!fresca) {
     const guardada = (await previasGuardadas()).get(chave);
     if (guardada?.previa) return Response.json(guardada, { headers: CABECALHOS_GUARDADA });
+  }
+
+  if (soApple) {
+    try {
+      const apple = await comRetentativa(() => buscarNaApple(musica, false));
+      return Response.json(apple, { headers: { "Cache-Control": "no-store" } });
+    } catch {
+      return Response.json(VAZIO, { headers: { "Cache-Control": "no-store" } });
+    }
   }
 
   const emCache = cache.get(chave);

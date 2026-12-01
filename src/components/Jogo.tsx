@@ -5,7 +5,17 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { agruparPorAno, type Musica } from "@/lib/tipos";
 import { nomeGenero } from "@/lib/generos";
-import { carregarFaixa, encerrarPrevia, fecharPlayer, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
+import {
+  carregarFaixa,
+  encerrarPrevia,
+  fecharPlayer,
+  pausarPrevia,
+  preCarregar,
+  quandoTocar,
+  temPrevia,
+  tocarPrevia,
+  usePlayer,
+} from "@/lib/faixa";
 import {
   anosSelecionados,
   definirAnoAtual,
@@ -18,7 +28,7 @@ import { modoOnline, totaisDoAno, votar, type Totais } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 
-const TOCA_MS = 10_000; // quanto cada música toca na revelação
+const TOCA_S = 10; // segundos de áudio que cada música toca na revelação
 const PAUSA_MS = 700; // silêncio antes da próxima
 const FADE_MS = 250; // a música que sai abaixa nesse tempo (encerrarPrevia)
 
@@ -39,8 +49,9 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
   const [revelados, setRevelados] = useState(0);
   const [revelando, setRevelando] = useState(false);
   const [semAutoplay, setSemAutoplay] = useState(false);
-  // número da revelação cujo som já começou: os 10 s só contam a partir daí
-  const [comecou, setComecou] = useState(0);
+  // revelação cuja música não tem prévia nenhuma: segue sem esperar o som
+  const [semPrevia, setSemPrevia] = useState(0);
+  const player = usePlayer();
   const primeiraVez = useRef(true);
 
   // Só os anos das décadas que o jogador escolheu ao começar.
@@ -58,7 +69,7 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     setDecadas(p.decadas ?? null);
     setEscolhaDoAno(p.escolhas[ano] ?? null);
     setResultado(null);
-    setComecou(0);
+    setSemPrevia(0);
     const total = porAno.get(ano)?.length ?? 0;
     if (lerPreferencia("modoRapido", false) || p.escolhas[ano]) {
       // modo rápido ou ano já escolhido: tudo de uma vez, sem tocar
@@ -92,21 +103,33 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     return () => clearTimeout(t);
   }, [contagem]);
 
-  // cada música toca 10 s (contados de quando o som começa), para, e 0,7 s depois aparece a próxima
+  // cada música toca 10 s de áudio de verdade (carregamento lento não conta), para,
+  // e 0,7 s depois aparece a próxima
   useEffect(() => {
-    if (!revelando || contagem !== null || revelados === 0 || comecou !== revelados) return;
+    if (!revelando || contagem !== null || revelados === 0) return;
     const atual = musicas[revelados - 1];
+    if (!atual) return;
     let pausa: number | undefined;
-    const t = window.setTimeout(() => {
-      if (atual) encerrarPrevia(atual.id);
+    let feito = false;
+    const seguir = () => {
+      if (feito) return;
+      feito = true;
+      cancelar();
+      clearTimeout(seguranca);
+      encerrarPrevia(atual.id);
       if (revelados < musicas.length) pausa = window.setTimeout(() => setRevelados((r) => r + 1), FADE_MS + PAUSA_MS);
       else setRevelando(false);
-    }, TOCA_MS);
+    };
+    const cancelar = quandoTocar(atual.id, TOCA_S, seguir);
+    // sem prévia: segue logo; e o jogo nunca fica preso numa música que não carrega
+    const seguranca = window.setTimeout(seguir, semPrevia === revelados ? 2500 : 30_000);
     return () => {
-      clearTimeout(t);
+      feito = true;
+      cancelar();
+      clearTimeout(seguranca);
       clearTimeout(pausa);
     };
-  }, [revelando, contagem, revelados, musicas, comecou]);
+  }, [revelando, contagem, revelados, musicas, semPrevia]);
 
   // sair da partida fecha o player
   useEffect(() => () => fecharPlayer(), []);
@@ -117,15 +140,14 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     const atual = musicas[revelados - 1];
     const n = revelados;
     let vivo = true;
-    // se o som demorar demais (busca lenta, sem prévia), segue o jogo assim mesmo
-    const limite = window.setTimeout(() => vivo && setComecou(n), 6000);
     if (atual)
       carregarFaixa(atual).then((faixa) => {
         if (!vivo) return;
         tocarPrevia(atual, faixa).then((ok) => {
           if (!vivo) return;
-          setSemAutoplay(!ok);
-          setComecou(n);
+          // sem prévia de jeito nenhum não é "som bloqueado"
+          if (!ok && !temPrevia(atual.id)) setSemPrevia(n);
+          else setSemAutoplay(!ok);
         });
       });
     // as duas próximas ficam carregadas; na última, a primeira do próximo ano
@@ -136,7 +158,6 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
     }
     return () => {
       vivo = false;
-      clearTimeout(limite);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- reage só a uma nova revelação
   }, [revelados, revelando]);
@@ -281,7 +302,11 @@ export function Jogo({ modulo, musicas: todas, anoInicial }: { modulo: string; m
                 {revelados} de {musicas.length}
               </span>
               <div className="progresso h-1 flex-1">
-                {comecou === revelados && <span key={revelados} className="barra-revelar" />}
+                <span
+                  style={{
+                    width: `${player.musica?.id === musicas[revelados - 1]?.id ? Math.min(1, (player.progresso * player.duracao) / TOCA_S) * 100 : 0}%`,
+                  }}
+                />
               </div>
             </div>
           )}

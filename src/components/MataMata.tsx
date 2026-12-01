@@ -3,7 +3,17 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Musica } from "@/lib/tipos";
-import { carregarFaixa, encerrarPrevia, fecharPlayer, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
+import {
+  carregarFaixa,
+  encerrarPrevia,
+  fecharPlayer,
+  pausarPrevia,
+  preCarregar,
+  quandoTocar,
+  temPrevia,
+  tocarPrevia,
+  usePlayer,
+} from "@/lib/faixa";
 import { nomeGenero } from "@/lib/generos";
 import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMata as MM } from "@/lib/progresso";
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
@@ -11,7 +21,7 @@ import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
 
-const TOCA_MS = 10_000; // cada música do duelo toca 10 s
+const TOCA_S = 10; // segundos de áudio que cada música do duelo toca
 const PAUSA_MS = 700; // silêncio entre as duas
 const FADE_MS = 250; // a que sai abaixa nesse tempo (encerrarPrevia)
 
@@ -46,6 +56,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   // qual lado do duelo está tocando (0 = esquerda, 1 = direita)
   const [lado, setLado] = useState<0 | 1 | null>(null);
   const [semAutoplay, setSemAutoplay] = useState(false);
+  const player = usePlayer();
 
   useEffect(() => {
     const ids = Object.entries(lerProgresso(modulo).escolhas)
@@ -74,30 +85,31 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     for (const id of ids) preCarregar({ id });
     let vivo = true;
     const timers: number[] = [];
+    const cancelamentos: (() => void)[] = [];
     const tocar = (i: 0 | 1) => {
       const m = porId.get(ids[i]);
       if (!vivo || !m) return;
       setLado(i);
-      // os 10 s contam de quando o som começa (ou depois de 6 s, se a prévia não vier)
-      let contando = false;
-      const contar = () => {
-        if (!vivo || contando) return;
-        contando = true;
-        timers.push(
-          window.setTimeout(() => {
-            encerrarPrevia(m.id);
-            if (i === 0) timers.push(window.setTimeout(() => tocar(1), FADE_MS + PAUSA_MS));
-            else timers.push(window.setTimeout(() => vivo && setLado(null), FADE_MS));
-          }, TOCA_MS),
-        );
+      // 10 s de áudio tocando de verdade (carregamento lento não conta)
+      let feito = false;
+      const seguir = () => {
+        if (!vivo || feito) return;
+        feito = true;
+        cancelar();
+        encerrarPrevia(m.id);
+        if (i === 0) timers.push(window.setTimeout(() => tocar(1), FADE_MS + PAUSA_MS));
+        else timers.push(window.setTimeout(() => vivo && setLado(null), FADE_MS));
       };
-      timers.push(window.setTimeout(contar, 6000));
+      const cancelar = quandoTocar(m.id, TOCA_S, seguir);
+      cancelamentos.push(cancelar);
+      // nunca fica preso numa música que não carrega
+      timers.push(window.setTimeout(seguir, 30_000));
       carregarFaixa(m).then((f) => {
         if (!vivo) return;
         tocarPrevia(m, f).then((ok) => {
           if (!vivo) return;
-          setSemAutoplay(!ok);
-          contar();
+          if (!ok && !temPrevia(m.id)) timers.push(window.setTimeout(seguir, 2500));
+          else setSemAutoplay(!ok);
         });
       });
     };
@@ -105,6 +117,7 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     return () => {
       vivo = false;
       timers.forEach(clearTimeout);
+      cancelamentos.forEach((c) => c());
     };
   }, [chaveDuelo, porId]);
 
@@ -147,6 +160,10 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     gravarMataMata(modulo, n);
     setMm(n);
   }
+
+  /** Quanto dos 10 s esta música já tocou (0 a 1). */
+  const progressoDe = (id: string) =>
+    player.musica?.id === id ? Math.min(1, (player.progresso * player.duracao) / TOCA_S) : 0;
 
   if (escolhas === null) return null;
 
@@ -197,11 +214,11 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
               </button>
             )}
             <div className="mx-auto grid max-w-2xl grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 sm:gap-6">
-              <Lutador musica={getMusica(confronto.a)!} tocando={lado === 0} aoEscolher={() => escolher(confronto.a)} />
+              <Lutador musica={getMusica(confronto.a)!} tocando={lado === 0} progresso={progressoDe(confronto.a)} aoEscolher={() => escolher(confronto.a)} />
               <span className="flex h-11 w-11 items-center justify-center rounded-full bg-sup-2 text-sm font-bold text-texto-2 sm:h-14 sm:w-14 sm:text-base">
                 VS
               </span>
-              <Lutador musica={getMusica(confronto.b!)!} tocando={lado === 1} aoEscolher={() => escolher(confronto.b!)} />
+              <Lutador musica={getMusica(confronto.b!)!} tocando={lado === 1} progresso={progressoDe(confronto.b!)} aoEscolher={() => escolher(confronto.b!)} />
             </div>
           </section>
         )}
@@ -294,12 +311,22 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   );
 }
 
-function Lutador({ musica, tocando, aoEscolher }: { musica: Musica; tocando: boolean; aoEscolher: () => void }) {
+function Lutador({
+  musica,
+  tocando,
+  progresso,
+  aoEscolher,
+}: {
+  musica: Musica;
+  tocando: boolean;
+  progresso: number;
+  aoEscolher: () => void;
+}) {
   return (
     <div className={`cartao flex min-w-0 flex-col p-2.5 transition-colors sm:p-4 ${tocando ? "bg-sup-2 ring-2 ring-eletrico/70" : ""}`}>
       <Capa musica={musica} />
       <div className="progresso mt-2 h-1" aria-hidden>
-        {tocando && <span key={musica.id} className="barra-revelar" />}
+        {tocando && <span style={{ width: `${progresso * 100}%` }} />}
       </div>
       <p className="mt-3 line-clamp-2 text-base font-semibold leading-snug sm:text-lg">{musica.titulo}</p>
       <p className="line-clamp-1 text-sm text-texto-2">{musica.artista}</p>
