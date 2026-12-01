@@ -3,13 +3,17 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Musica } from "@/lib/tipos";
-import { pausarPrevia } from "@/lib/faixa";
+import { carregarFaixa, encerrarPrevia, fecharPlayer, pausarPrevia, preCarregar, tocarPrevia } from "@/lib/faixa";
 import { nomeGenero } from "@/lib/generos";
 import { gravarMataMata, lerMataMata, lerProgresso, type Confronto, type MataMata as MM } from "@/lib/progresso";
 import { modoOnline, rankingMataMata, registrarCampeao } from "@/lib/votos";
 import { Capa } from "./Capa";
 import { Icone } from "./Icone";
 import { CabecalhoTela } from "./CabecalhoTela";
+
+const TOCA_MS = 10_000; // cada música do duelo toca 10 s
+const PAUSA_MS = 700; // silêncio entre as duas
+const FADE_MS = 250; // a que sai abaixa nesse tempo (encerrarPrevia)
 
 function embaralhar<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -39,6 +43,9 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   const [mm, setMm] = useState<MM | null>(null);
   const [escolhas, setEscolhas] = useState<string[] | null>(null);
   const [ranking, setRanking] = useState<{ musica_id: string; vitorias: number }[] | null>(null);
+  // qual lado do duelo está tocando (0 = esquerda, 1 = direita)
+  const [lado, setLado] = useState<0 | 1 | null>(null);
+  const [semAutoplay, setSemAutoplay] = useState(false);
 
   useEffect(() => {
     const ids = Object.entries(lerProgresso(modulo).escolhas)
@@ -57,9 +64,43 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
     rankingMataMata(modulo).then(setRanking);
   }, [modulo, porId]);
 
+  const rodadaAtualId = mm?.rodadas[mm.rodadas.length - 1]?.find((c) => !c.vencedor);
+  const chaveDuelo = rodadaAtualId?.b ? `${rodadaAtualId.a}|${rodadaAtualId.b}` : null;
+
+  // Em cada duelo, toca 10 s da primeira, 0,7 s de silêncio e 10 s da segunda.
+  useEffect(() => {
+    if (!chaveDuelo) return;
+    const ids = chaveDuelo.split("|");
+    for (const id of ids) preCarregar({ id });
+    let vivo = true;
+    const timers: number[] = [];
+    const tocar = (i: 0 | 1) => {
+      const m = porId.get(ids[i]);
+      if (!vivo || !m) return;
+      setLado(i);
+      carregarFaixa(m).then((f) => vivo && tocarPrevia(m, f).then((ok) => vivo && setSemAutoplay(!ok)));
+      timers.push(
+        window.setTimeout(() => {
+          encerrarPrevia(m.id);
+          if (i === 0) timers.push(window.setTimeout(() => tocar(1), FADE_MS + PAUSA_MS));
+          else timers.push(window.setTimeout(() => vivo && setLado(null), FADE_MS));
+        }, TOCA_MS),
+      );
+    };
+    timers.push(window.setTimeout(() => tocar(0), 400));
+    return () => {
+      vivo = false;
+      timers.forEach(clearTimeout);
+    };
+  }, [chaveDuelo, porId]);
+
+  // sair do mata-mata fecha o player
+  useEffect(() => () => fecharPlayer(), []);
+
   async function escolher(vencedor: string) {
     if (!mm) return;
     pausarPrevia();
+    setLado(null);
     const rodadas = mm.rodadas.map((r) => r.map((c) => ({ ...c })));
     const rodada = rodadas[rodadas.length - 1];
     const c = rodada.find((x) => !x.vencedor)!;
@@ -128,12 +169,25 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
             <div className="progresso mb-6">
               <span style={{ width: `${(feitosNaRodada / Math.max(duelos.length, 1)) * 100}%` }} />
             </div>
-            <div className="mx-auto grid max-w-2xl grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-6">
-              <Lutador musica={getMusica(confronto.a)!} aoEscolher={() => escolher(confronto.a)} />
+            {semAutoplay && lado !== null && (
+              <button
+                type="button"
+                onClick={() => {
+                  const m = getMusica(lado === 0 ? confronto.a : confronto.b!);
+                  if (m) carregarFaixa(m).then((f) => tocarPrevia(m, f).then((ok) => setSemAutoplay(!ok)));
+                }}
+                className="mx-auto mb-4 flex w-full max-w-2xl items-center gap-3 rounded-2xl bg-roxo px-4 py-3 text-left text-sm font-medium text-white"
+              >
+                <Icone nome="play_arrow" cheio tamanho={24} />
+                O navegador segurou o som. Toque aqui para ouvir.
+              </button>
+            )}
+            <div className="mx-auto grid max-w-2xl grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2 sm:gap-6">
+              <Lutador musica={getMusica(confronto.a)!} tocando={lado === 0} aoEscolher={() => escolher(confronto.a)} />
               <span className="flex h-11 w-11 items-center justify-center rounded-full bg-sup-2 text-sm font-bold text-texto-2 sm:h-14 sm:w-14 sm:text-base">
                 VS
               </span>
-              <Lutador musica={getMusica(confronto.b!)!} aoEscolher={() => escolher(confronto.b!)} />
+              <Lutador musica={getMusica(confronto.b!)!} tocando={lado === 1} aoEscolher={() => escolher(confronto.b!)} />
             </div>
           </section>
         )}
@@ -226,10 +280,13 @@ export function MataMata({ modulo, musicas }: { modulo: string; musicas: Musica[
   );
 }
 
-function Lutador({ musica, aoEscolher }: { musica: Musica; aoEscolher: () => void }) {
+function Lutador({ musica, tocando, aoEscolher }: { musica: Musica; tocando: boolean; aoEscolher: () => void }) {
   return (
-    <div className="cartao flex flex-col p-2.5 sm:p-4">
+    <div className={`cartao flex min-w-0 flex-col p-2.5 transition-colors sm:p-4 ${tocando ? "bg-sup-2 ring-2 ring-eletrico/70" : ""}`}>
       <Capa musica={musica} />
+      <div className="progresso mt-2 h-1" aria-hidden>
+        {tocando && <span key={musica.id} className="barra-revelar" />}
+      </div>
       <p className="mt-3 line-clamp-2 text-base font-semibold leading-snug sm:text-lg">{musica.titulo}</p>
       <p className="line-clamp-1 text-sm text-texto-2">{musica.artista}</p>
       <p className="mt-1 text-xs text-texto-3">
