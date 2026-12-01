@@ -6,17 +6,17 @@ import type { Musica } from "./tipos";
 
 export type Faixa = { capa: string | null; previa: string | null; link: string | null };
 
-// ── Capa + prévia (via /api/faixa → Deezer, Apple de reserva) ───────────────────────
+// ── Capa + prévia (via /api/faixa: prévia guardada, ou Deezer com a Apple de reserva) ──
 // O link da prévia do Deezer é assinado e expira em cerca de 1 h, por isso o cache dura 20 min.
 const cache = new Map<string, { quando: number; p: Promise<Faixa> }>();
 const VAZIA: Faixa = { capa: null, previa: null, link: null };
 const VALIDADE_MS = 20 * 60_000;
 
-/** `nova`: ignora o cache (link expirado ou falha anterior). */
+/** `nova`: ignora o cache e pede ao servidor um link buscado na hora (o anterior falhou). */
 export function carregarFaixa(m: Pick<Musica, "id">, nova = false): Promise<Faixa> {
   const guardada = cache.get(m.id);
   if (guardada && !nova && Date.now() - guardada.quando < VALIDADE_MS) return guardada.p;
-  const url = `/api/faixa?id=${encodeURIComponent(m.id)}${nova ? `&t=${Date.now()}` : ""}`;
+  const url = `/api/faixa?id=${encodeURIComponent(m.id)}${nova ? `&fresca=1&t=${Date.now()}` : ""}`;
   const p = fetch(url, nova ? { cache: "no-store" } : undefined)
     .then((r) => (r.ok ? (r.json() as Promise<Faixa>) : VAZIA))
     .catch(() => VAZIA);

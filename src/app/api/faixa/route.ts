@@ -1,7 +1,18 @@
-// Busca capa e prévia de 30s de uma música: primeiro no Deezer, e na Apple (iTunes) como reserva.
+// Capa e prévia de 30 s de uma música.
+// 1. prévia guardada no Supabase (link da Apple, não expira, sem busca nenhuma na hora);
+// 2. se não houver, ou se o navegador avisar que ela falhou (?fresca=1): Deezer, com a Apple de reserva.
 // GET /api/faixa?id=<id da música no catálogo>
 // Só aceita músicas do catálogo: o servidor monta a busca, então a rota não vira um proxy aberto.
 import { getMusica } from "@/lib/catalogo";
+import {
+  artistaPrincipal,
+  buscarNaApple,
+  FalhaBusca,
+  limpar,
+  previasGuardadas,
+  VAZIO,
+  type Corpo,
+} from "@/lib/previas";
 import { dentroDoLimite, ipDoCliente, muitasRequisicoes, urlSegura } from "@/lib/servidor";
 import type { Musica } from "@/lib/tipos";
 
@@ -13,42 +24,16 @@ type DeezerTrack = {
   album: { cover_medium: string; cover_big: string };
 };
 
-type AppleTrack = { artistName: string; previewUrl?: string; artworkUrl100?: string; trackViewUrl?: string };
-
-type Corpo = { capa: string | null; previa: string | null; link: string | null };
-const VAZIO: Corpo = { capa: null, previa: null, link: null };
 const HOSTS_DEEZER = /(^|\.)(dzcdn\.net|deezer\.com)$/;
-const HOSTS_APPLE = /(^|\.)(mzstatic\.com|audio-ssl\.itunes\.apple\.com|music\.apple\.com)$/;
 
-// Cache em memória: evita repetir buscas (e o bloqueio por excesso de chamadas).
-// O link da prévia do Deezer é assinado e vale cerca de 1 h. Somando este cache (20 min),
+// Prévia guardada: o link não expira; 30 min de CDN para uma troca da tarefa diária chegar logo.
+const CABECALHOS_GUARDADA = { "Cache-Control": "public, s-maxage=1800, stale-while-revalidate=300" };
+
+// Busca ao vivo: o link do Deezer é assinado e vale cerca de 1 h. Somando este cache (20 min),
 // o da CDN (10 min + 5) e o do navegador (20 min), o link entregue nunca chega a vencer.
 const cache = new Map<string, { quando: number; corpo: Corpo }>();
 const VALIDADE = 20 * 60 * 1000;
-const CABECALHOS = { "Cache-Control": "public, s-maxage=600, stale-while-revalidate=300" };
-
-function limpar(s: string) {
-  // remove "(Remix)", "feat. X" etc. para melhorar a busca
-  return s
-    .replace(/\(.*?\)/g, " ")
-    .replace(/\b(feat\.?|featuring|part\.?|participação)\b.*$/i, " ")
-    .replace(/["\\]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function artistaPrincipal(a: string) {
-  return limpar(a).split(/\s*(?:&|,| e | x | com )\s*/i)[0];
-}
-
-const normal = (s: string) =>
-  s
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]/g, "");
-
-class FalhaBusca extends Error {}
+const CABECALHOS_AO_VIVO = { "Cache-Control": "public, s-maxage=600, stale-while-revalidate=300" };
 
 /** Tenta de novo uma vez, depois de uma pausa, se o serviço recusar por excesso de chamadas. */
 async function comRetentativa<T>(f: () => Promise<T>): Promise<T> {
@@ -61,7 +46,6 @@ async function comRetentativa<T>(f: () => Promise<T>): Promise<T> {
   }
 }
 
-// ── Deezer ────────────────────────────────────────────────────────
 async function buscarDeezer(q: string): Promise<DeezerTrack | null> {
   const r = await fetch(`https://api.deezer.com/search?limit=1&q=${encodeURIComponent(q)}`, {
     headers: { Accept: "application/json" },
@@ -87,39 +71,23 @@ async function viaDeezer(m: Musica): Promise<Corpo> {
   };
 }
 
-// ── Apple (iTunes Search API, pública e sem chave; o link da prévia não expira) ──
-async function viaApple(m: Musica): Promise<Corpo> {
-  const a = artistaPrincipal(m.artista);
-  const pais = m.origem === "brasil" ? "BR" : "US";
-  const url =
-    `https://itunes.apple.com/search?media=music&entity=song&limit=5&country=${pais}` +
-    `&term=${encodeURIComponent(`${a} ${limpar(m.titulo)}`)}`;
-  const r = await comRetentativa(async () => {
-    const resp = await fetch(url, { signal: AbortSignal.timeout(5000) });
-    if (resp.status === 403 || resp.status === 429) throw new FalhaBusca(`Apple HTTP ${resp.status}`);
-    return resp;
-  });
-  if (!r.ok) return VAZIO;
-  const j = (await r.json()) as { results?: AppleTrack[] };
-  const lista = (j.results ?? []).filter((x) => x.previewUrl);
-  // prefere o resultado do mesmo artista
-  const faixa = lista.find((x) => normal(x.artistName).includes(normal(a))) ?? lista[0];
-  if (!faixa) return VAZIO;
-  return {
-    capa: urlSegura(faixa.artworkUrl100?.replace(/\/\d+x\d+bb\./, "/600x600bb."), HOSTS_APPLE),
-    previa: urlSegura(faixa.previewUrl, HOSTS_APPLE),
-    link: urlSegura(faixa.trackViewUrl, HOSTS_APPLE),
-  };
-}
-
 export async function GET(req: Request) {
   if (!dentroDoLimite(`faixa:${ipDoCliente(req)}`, 120, 60_000)) return muitasRequisicoes();
 
-  const chave = new URL(req.url).searchParams.get("id") ?? "";
+  const params = new URL(req.url).searchParams;
+  const chave = params.get("id") ?? "";
+  const fresca = params.get("fresca") === "1"; // a guardada falhou no navegador
   const musica = getMusica(chave);
   if (!musica) return Response.json({ erro: "música não encontrada" }, { status: 404 });
-  const guardado = cache.get(chave);
-  if (guardado && Date.now() - guardado.quando < VALIDADE) return Response.json(guardado.corpo, { headers: CABECALHOS });
+
+  if (!fresca) {
+    const guardada = (await previasGuardadas()).get(chave);
+    if (guardada?.previa) return Response.json(guardada, { headers: CABECALHOS_GUARDADA });
+  }
+
+  const emCache = cache.get(chave);
+  if (emCache && Date.now() - emCache.quando < VALIDADE)
+    return Response.json(emCache.corpo, { headers: CABECALHOS_AO_VIVO });
 
   let corpo: Corpo = VAZIO;
   let falhou = false;
@@ -130,7 +98,7 @@ export async function GET(req: Request) {
   }
   if (!corpo.previa) {
     try {
-      const apple = await viaApple(musica);
+      const apple = await comRetentativa(() => buscarNaApple(musica, false));
       if (apple.previa) corpo = { capa: corpo.capa ?? apple.capa, previa: apple.previa, link: corpo.link ?? apple.link };
       falhou = false;
     } catch {
@@ -142,5 +110,5 @@ export async function GET(req: Request) {
   if (falhou) return Response.json(corpo, { headers: { "Cache-Control": "no-store" } });
   cache.set(chave, { quando: Date.now(), corpo });
   if (cache.size > 3000) cache.delete(cache.keys().next().value!);
-  return Response.json(corpo, { headers: CABECALHOS });
+  return Response.json(corpo, { headers: CABECALHOS_AO_VIVO });
 }

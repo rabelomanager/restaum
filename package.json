@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "catalogo:sql": "node --conditions=react-server --import tsx scripts/gerar-catalogo-sql.ts",
-    "estilos:validar": "node scripts/validar-estilos.mjs"
+    "estilos:validar": "node scripts/validar-estilos.mjs",
+    "previas:gerar": "node scripts/gerar-previas.mjs",
+    "previas:sql": "node scripts/previas-sql.mjs"
   },
   "dependencies": {
     "@material/material-color-utilities": "^0.4.0",

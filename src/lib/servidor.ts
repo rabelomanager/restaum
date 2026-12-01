@@ -1,4 +1,5 @@
 import "server-only";
+import { timingSafeEqual } from "node:crypto";
 
 // Utilidades de segurança para as rotas de API (rodam só no servidor).
 
@@ -61,4 +62,13 @@ export function urlSegura(url: unknown, hosts: RegExp): string | null {
   } catch {
     return null;
   }
+}
+
+/** Tarefas agendadas (Vercel Schedules): só com o cabeçalho Authorization: Bearer <CRON_SECRET>. */
+export function tarefaAutorizada(req: Request): boolean {
+  const segredo = process.env.CRON_SECRET;
+  if (!segredo || segredo.length < 16) return false;
+  const recebido = Buffer.from(req.headers.get("authorization") ?? "");
+  const esperado = Buffer.from(`Bearer ${segredo}`);
+  return recebido.length === esperado.length && timingSafeEqual(recebido, esperado);
 }

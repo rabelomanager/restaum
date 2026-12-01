@@ -5,6 +5,12 @@
       "schedule": "0 9 * * *",
       "path": "/api/cron/youtube",
       "requestMethod": "GET"
+    },
+    "conferir-previas": {
+      "schedule": "0 4 * * *",
+      "timezone": "America/Sao_Paulo",
+      "path": "/api/cron/previas",
+      "requestMethod": "GET"
     }
   }
 }
