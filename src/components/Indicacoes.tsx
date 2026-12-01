@@ -38,13 +38,13 @@ function ItemProduto({ p, compacto }: { p: Produto; compacto?: boolean }) {
     <a
       href={linkProduto(p.asin)}
       {...ATRIBUTOS_LINK}
-      className="group flex items-center gap-3 rounded-xl p-1.5 transition hover:bg-sup-2"
+      className="group flex min-w-0 items-center gap-3 rounded-xl p-1.5 transition hover:bg-sup-2"
     >
       <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-sup-3 text-texto-2 group-hover:text-eletrico">
         <Icone nome={p.icone} tamanho={22} />
       </span>
       <span className="min-w-0">
-        <span className="block truncate text-[13px] font-medium">{p.nome}</span>
+        <span className="line-clamp-2 block text-[13px] font-medium leading-snug">{p.nome}</span>
         {!compacto && <span className="block truncate text-[12px] text-texto-3">{p.descricao}</span>}
         <span className="block text-[12px] text-eletrico">Ver na Amazon</span>
       </span>
@@ -56,11 +56,11 @@ function ItemProduto({ p, compacto }: { p: Produto; compacto?: boolean }) {
 export function Prateleira({ variante }: { variante: "lateral" | "bloco" }) {
   const itens = variante === "lateral" ? PRODUTOS.slice(0, 3) : PRODUTOS.slice(0, 4);
   return (
-    <aside className={variante === "bloco" ? "cartao p-4" : "cartao w-[210px] p-3"} aria-label="Indicações de equipamentos de som">
+    <aside className={variante === "bloco" ? "cartao min-w-0 p-4" : "cartao w-[210px] overflow-hidden p-3"} aria-label="Indicações de equipamentos de som">
       <p className="flex items-center gap-1.5 text-sm font-semibold">
         <Icone nome="speaker" tamanho={18} className="text-eletrico" /> Monte seu som
       </p>
-      <div className={`mt-2 grid gap-1 ${variante === "bloco" ? "sm:grid-cols-2" : ""}`}>
+      <div className={`mt-2 grid grid-cols-1 gap-1 ${variante === "bloco" ? "sm:grid-cols-2" : ""}`}>
         {itens.map((p) => (
           <ItemProduto key={p.asin} p={p} compacto={variante === "lateral"} />
         ))}
