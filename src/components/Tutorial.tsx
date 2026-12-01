@@ -24,7 +24,7 @@ function marcarVisto() {
 
 const PASSOS: { icone: string; titulo: string; texto: string }[] = [
   { icone: "music_note", titulo: "10 músicas por ano", texto: "Cada ano traz 10 sucessos lançados naquele ano." },
-  { icone: "graphic_eq", titulo: "Uma de cada vez", texto: "Elas aparecem uma por vez, tocando um trecho de 10 segundos." },
+  { icone: "graphic_eq", titulo: "Uma de cada vez", texto: "Elas aparecem uma por vez, tocando um trecho de 7 segundos." },
   { icone: "check_circle", titulo: "Salve só uma", texto: "Escolha a sua favorita do ano. As outras ficam pelo caminho." },
   { icone: "swords", titulo: "Resta uma", texto: "No fim, as que você salvou se enfrentam no mata-mata até sobrar a campeã." },
 ];
